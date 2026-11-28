@@ -28,27 +28,18 @@
 
 ## 复算
 
-在本目录按仓库使用说明合并两个视图的分片。每个运行目录包含上游验证联合概率、五个事件头的最优权重、选轮曲线和逐动作验证概率。归档还提供 323 场比赛的日期与划分，以及 65,133 个开发验证目标的比赛编号、事件编号和 Wyscout 动作子类。[使用方法](../README.md#使用方法)
-
-用归档概率复算报告时执行以下命令。
+在本目录执行，训练输出指向新目录。每个运行目录包含上游验证联合概率、五个事件头的最优权重、选轮曲线和逐动作验证概率。
 
 ```bash
-python evaluate_events.py --data results --runs results/event13 --events results/event13/inputs/events_in.parquet
-```
-
-重新训练时，将输出写入新的运行目录。
-
-```bash
-data=results/event13/inputs
-runs=results/event13_rerun
+data=../scene_regularity_release/data/processed/England_nontest/model
 for view in main lag; do
   for seed in 20260715 20260716 20260717; do
     python train_events.py --data results/"$view".npz --matches "$data"/matches.parquet \
       --upstream results/joint_training/"${view}_joint_${seed}" \
-      --out "$runs"/"${view}_${seed}" --seed "$seed" --device cuda:0
+      --out results/event13/"${view}_${seed}" --seed "$seed" --device cuda:0
   done
 done
-python evaluate_events.py --data results --runs "$runs" --events "$data"/events_in.parquet
+python evaluate_events.py --data results --runs results/event13 --events "$data"/events_in.parquet
 ```
 
 运行 `python -B test_event_inputs.py` 可检查同日训练标签隔离、验证期冻结、未见球员继承位置组倾向，以及更换验证真实执行者和区域只会改变诊断结果。

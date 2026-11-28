@@ -1,0 +1,48 @@
+{
+ "league": "England",
+ "matches": {
+  "model_train": 266,
+  "model_validation": 57
+ },
+ "events": 546239,
+ "targets": {
+  "model_train": 303599,
+  "model_validation": 65133
+ },
+ "unreachable": {
+  "model_train": 672,
+  "model_validation": 158
+ },
+ "candidate_rows": 4050993,
+ "max_candidates": 11,
+ "excluded_pairs": 47348,
+ "substitutions": 1760,
+ "substitutions_without_incoming_player": 0,
+ "targets_by_unlisted_actor": 61,
+ "history_rows": 8857,
+ "without_prior_role": 0.061533250536298975,
+ "placeholder_starts": 9330,
+ "roles": [
+  "GK",
+  "backmid/centre",
+  "backmid/halfL",
+  "backmid/halfR",
+  "backmid/wideL",
+  "backmid/wideR",
+  "deep/centre",
+  "deep/halfL",
+  "deep/halfR",
+  "deep/wideL",
+  "deep/wideR",
+  "front/centre",
+  "front/halfL",
+  "front/halfR",
+  "front/wideL",
+  "front/wideR",
+  "mid/centre",
+  "mid/halfL",
+  "mid/halfR",
+  "mid/wideL",
+  "mid/wideR"
+ ]
+}

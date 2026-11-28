@@ -1,0 +1,169 @@
+{
+  "seeds": [
+    20260715,
+    20260716,
+    20260717
+  ],
+  "main": {
+    "training_matches": 266,
+    "training_cases": 302919,
+    "validation_matches": 57,
+    "validation_actions": 64975,
+    "unique_validation_player_zone_pairs": 3402,
+    "player_zone": {
+      "training_observed_prequery": {
+        "median_cases": 65,
+        "zero": 0.06594172039390069,
+        "one_or_two": 0.020117589190509672,
+        "at_least_10": 0.8471637632502422,
+        "at_least_50": 0.5762299492603635,
+        "at_least_two_types13": 0.920510103360965,
+        "at_least_two_folded_types": 0.9145976317101275,
+        "at_least_10_and_two_folded_types": 0.8461337849392085
+      },
+      "validation_unique_pairs": {
+        "median_cases": 36,
+        "zero": 0.09465020576131686,
+        "one_or_two": 0.053791887125220456,
+        "at_least_10": 0.7248677248677249,
+        "at_least_50": 0.43445032333921213,
+        "at_least_two_types13": 0.8665490887713108,
+        "at_least_two_folded_types": 0.8592004703115813,
+        "at_least_10_and_two_folded_types": 0.7245737801293356
+      },
+      "validation_predicted_mass": {
+        "median_cases": 143,
+        "zero": 0.015608040118268784,
+        "one_or_two": 0.011047714082225156,
+        "at_least_10": 0.938751208804893,
+        "at_least_50": 0.7890528214080307,
+        "at_least_two_types13": 0.9780490645574044,
+        "at_least_two_folded_types": 0.9762653631368121,
+        "at_least_10_and_two_folded_types": 0.9387315161563747
+      },
+      "validation_observed": {
+        "median_cases": 153,
+        "zero": 0.014282416313966914,
+        "one_or_two": 0.0087418237783763,
+        "at_least_10": 0.9473951519815317,
+        "at_least_50": 0.8123739899961526,
+        "at_least_two_types13": 0.9809772989611393,
+        "at_least_two_folded_types": 0.9791612158522512,
+        "at_least_10_and_two_folded_types": 0.9473489803770685
+      }
+    },
+    "player_zone_and_last_visible_token": {
+      "training_observed_prequery": {
+        "median_cases": 7,
+        "zero": 0.21159451866670634,
+        "one_or_two": 0.14648140261918205,
+        "at_least_10": 0.4679072623374568,
+        "at_least_50": 0.23920586031249286,
+        "at_least_two_types13": 0.6785411281563721,
+        "at_least_two_folded_types": 0.6488005044252757,
+        "at_least_10_and_two_folded_types": 0.46372792726768564
+      },
+      "validation_predicted_mass": {
+        "median_cases": 16,
+        "zero": 0.12579978985247506,
+        "one_or_two": 0.12855288669630016,
+        "at_least_10": 0.5658842504943767,
+        "at_least_50": 0.3538515289054862,
+        "at_least_two_types13": 0.7803087622210376,
+        "at_least_two_folded_types": 0.7564251002177109,
+        "at_least_10_and_two_folded_types": 0.5637606191419228
+      },
+      "validation_observed": {
+        "median_cases": 19,
+        "zero": 0.1109811465948442,
+        "one_or_two": 0.12135436706425551,
+        "at_least_10": 0.5865640631011929,
+        "at_least_50": 0.3765602154674876,
+        "at_least_two_types13": 0.8004001539053485,
+        "at_least_two_folded_types": 0.7770988841862257,
+        "at_least_10_and_two_folded_types": 0.5846248557137361
+      }
+    }
+  },
+  "lag": {
+    "training_matches": 266,
+    "training_cases": 302882,
+    "validation_matches": 57,
+    "validation_actions": 64966,
+    "unique_validation_player_zone_pairs": 3402,
+    "player_zone": {
+      "training_observed_prequery": {
+        "median_cases": 65,
+        "zero": 0.06593326774123255,
+        "one_or_two": 0.020162967756419993,
+        "at_least_10": 0.8471252831135554,
+        "at_least_50": 0.5762012929127512,
+        "at_least_two_types13": 0.920500392892281,
+        "at_least_two_folded_types": 0.9145409763538271,
+        "at_least_10_and_two_folded_types": 0.8460951789805926
+      },
+      "validation_unique_pairs": {
+        "median_cases": 36,
+        "zero": 0.09465020576131686,
+        "one_or_two": 0.053791887125220456,
+        "at_least_10": 0.7248677248677249,
+        "at_least_50": 0.43445032333921213,
+        "at_least_two_types13": 0.8665490887713108,
+        "at_least_two_folded_types": 0.8592004703115813,
+        "at_least_10_and_two_folded_types": 0.7245737801293356
+      },
+      "validation_predicted_mass": {
+        "median_cases": 142,
+        "zero": 0.015918100401205507,
+        "one_or_two": 0.011266100706466123,
+        "at_least_10": 0.9376527577406341,
+        "at_least_50": 0.7866753143550835,
+        "at_least_two_types13": 0.9776363456729118,
+        "at_least_two_folded_types": 0.9758288303017366,
+        "at_least_10_and_two_folded_types": 0.9376341693870869
+      },
+      "validation_observed": {
+        "median_cases": 153,
+        "zero": 0.014284394914262843,
+        "one_or_two": 0.008743034818212602,
+        "at_least_10": 0.9473878644213896,
+        "at_least_50": 0.8123633900809654,
+        "at_least_two_types13": 0.9809746636702273,
+        "at_least_two_folded_types": 0.9791583289720776,
+        "at_least_10_and_two_folded_types": 0.9473416864205891
+      }
+    },
+    "player_zone_and_last_visible_token": {
+      "training_observed_prequery": {
+        "median_cases": 5,
+        "zero": 0.23719138146208746,
+        "one_or_two": 0.16847485159236925,
+        "at_least_10": 0.4070562133107941,
+        "at_least_50": 0.19922279963814285,
+        "at_least_two_types13": 0.6387338963688827,
+        "at_least_two_folded_types": 0.6051069393361108,
+        "at_least_10_and_two_folded_types": 0.40268487397732433
+      },
+      "validation_predicted_mass": {
+        "median_cases": 9,
+        "zero": 0.14154470292743165,
+        "one_or_two": 0.15006107264404292,
+        "at_least_10": 0.4997008690117076,
+        "at_least_50": 0.2995148705948859,
+        "at_least_two_types13": 0.751203421205997,
+        "at_least_two_folded_types": 0.7236113843580816,
+        "at_least_10_and_two_folded_types": 0.4969477063469939
+      },
+      "validation_observed": {
+        "median_cases": 11,
+        "zero": 0.12264877012591201,
+        "one_or_two": 0.14409075516423975,
+        "at_least_10": 0.5212418803681925,
+        "at_least_50": 0.32115260289997843,
+        "at_least_two_types13": 0.7726195240587383,
+        "at_least_two_folded_types": 0.7460363882646307,
+        "at_least_10_and_two_folded_types": 0.5185943416556352
+      }
+    }
+  }
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "status": "completed",
+    "seed": 20260715,
+    "batches_completed": 64,
+    "forwards": 256,
+    "elapsed_seconds": 506.80242815683596,
+    "peak_allocated_bytes": 3492078080,
+    "checkpoint": "/home/li/football/paper_1/Phase_1/version_4/experiments/coverage_history_v1/coverage/rotate/seed20260715/best_guarded_core.pt",
+    "device": "cuda:0",
+    "contract": {
+      "experiment": "shared_l1_gradient_audit_v1",
+      "version": 1,
+      "seeds": [
+        20260715,
+        20260716,
+        20260717
+      ],
+      "split": "train",
+      "epoch": 24,
+      "batch_size": 256,
+      "batches": 64,
+      "sampler_seed": 20260715,
+      "repetitions": 3,
+      "dropout_seed_base": 20260930,
+      "weights": [
+        0.06666666666666667,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.016666666666666666,
+        0.13333333333333333
+      ],
+      "parameter_tensors": 75,
+      "parameters": 166631,
+      "workers": 4,
+      "prefetch": 2,
+      "optimization_steps": 0,
+      "validation_accessed": false,
+      "test_accessed": false
+    }
+  },
+  {
+    "status": "completed",
+    "seed": 20260716,
+    "batches_completed": 64,
+    "forwards": 256,
+    "elapsed_seconds": 506.23287769197486,
+    "peak_allocated_bytes": 3492078080,
+    "checkpoint": "/home/li/football/paper_1/Phase_1/version_4/experiments/coverage_history_v1/coverage/rotate/seed20260716/best_guarded_core.pt",
+    "device": "cuda:1",
+    "contract": {
+      "experiment": "shared_l1_gradient_audit_v1",
+      "version": 1,
+      "seeds": [
+        20260715,
+        20260716,
+        20260717
+      ],
+      "split": "train",
+      "epoch": 24,
+      "batch_size": 256,
+      "batches": 64,
+      "sampler_seed": 20260715,
+      "repetitions": 3,
+      "dropout_seed_base": 20260930,
+      "weights": [
+        0.06666666666666667,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.016666666666666666,
+        0.13333333333333333
+      ],
+      "parameter_tensors": 75,
+      "parameters": 166631,
+      "workers": 4,
+      "prefetch": 2,
+      "optimization_steps": 0,
+      "validation_accessed": false,
+      "test_accessed": false
+    }
+  },
+  {
+    "status": "completed",
+    "seed": 20260717,
+    "batches_completed": 64,
+    "forwards": 256,
+    "elapsed_seconds": 506.25861413101666,
+    "peak_allocated_bytes": 3492078080,
+    "checkpoint": "/home/li/football/paper_1/Phase_1/version_4/experiments/coverage_history_v1/coverage/rotate/seed20260717/best_guarded_core.pt",
+    "device": "cuda:2",
+    "contract": {
+      "experiment": "shared_l1_gradient_audit_v1",
+      "version": 1,
+      "seeds": [
+        20260715,
+        20260716,
+        20260717
+      ],
+      "split": "train",
+      "epoch": 24,
+      "batch_size": 256,
+      "batches": 64,
+      "sampler_seed": 20260715,
+      "repetitions": 3,
+      "dropout_seed_base": 20260930,
+      "weights": [
+        0.06666666666666667,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.016666666666666666,
+        0.13333333333333333
+      ],
+      "parameter_tensors": 75,
+      "parameters": 166631,
+      "workers": 4,
+      "prefetch": 2,
+      "optimization_steps": 0,
+      "validation_accessed": false,
+      "test_accessed": false
+    }
+  }
+]

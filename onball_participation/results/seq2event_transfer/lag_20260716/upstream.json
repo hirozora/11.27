@@ -1,0 +1,17 @@
+{
+  "actor_70": {
+    "epoch": 48,
+    "parameters": 77511
+  },
+  "prepare_88_seconds": 0.7001769253984094,
+  "actor_160": {
+    "epoch": 84,
+    "parameters": 77511
+  },
+  "prepare_199_seconds": 0.5725051192566752,
+  "actor_266": {
+    "epoch": 84,
+    "parameters": 77511
+  },
+  "prepare_266_seconds": 160.4178356193006
+}

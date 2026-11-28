@@ -6,6 +6,7 @@ from pathlib import Path
 
 from train import Actor, SequenceEncoder, deterministic, lr_at, rotate_orders
 from build import ACTION13_NAMES
+from event_baselines import EventBaseline, FAMILIES
 import numpy as np
 import pandas as pd
 import torch
@@ -97,25 +98,29 @@ class EventModel(SequenceEncoder):
     def context_logits(self, d, rows):
         return self.action(self.encode_context(d, rows))
 
+    def forward(self, d, rows):
+        return self.context_logits(d, rows), None
+
 
 @torch.no_grad()
 def predict(model, arm, d, valid, joint, lookup, keys, perm, diagnostics=False):
     model.eval()
     out = {}
-    offset = model.area.weight
+    if arm in ("zone", "role", "personal"):
+        offset = model.area.weight
     if arm in ("role", "personal"):
         offset = offset + model.profile(lookup[arm])
     for j in torch.arange(len(valid), device=valid.device).split(512):
         i = valid[j]
         logits = model.context_logits(d, i)
-        weights = joint[j]
         predictions = {}
         if arm in ("direct10", "context"):
             prob = logits.softmax(-1)
         elif arm == "zone":
             branch = (logits[:, None, :] + offset).softmax(-1)
-            prob = (weights.sum(1)[:, :, None] * branch).sum(1)
+            prob = (joint[j].sum(1)[:, :, None] * branch).sum(1)
         else:
+            weights = joint[j]
             key = keys[arm][j]
             branch = (logits[:, None, None, :] + offset[key]).softmax(-1)
             prob = (weights[:, :, :, None] * branch).sum((1, 2))
@@ -142,11 +147,22 @@ def predict(model, arm, d, valid, joint, lookup, keys, perm, diagnostics=False):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    for name in ("data", "matches", "upstream", "out"):
+    for name in ("data", "matches", "out"):
         parser.add_argument("--" + name, type=Path, required=True)
+    source = parser.add_mutually_exclusive_group(required=True)
+    source.add_argument("--upstream", type=Path, help="Directory of the joint-training model")
+    source.add_argument("--participants", type=Path, help="Frozen development player × zone probabilities")
+    parser.add_argument("--encoder", choices=("mlp", *FAMILIES), default="mlp")
+    parser.add_argument("--arms", nargs="+", choices=ARMS, default=ARMS)
+    parser.add_argument("--epochs", type=int, default=120)
+    parser.add_argument("--lr", type=float, default=0.0027)
     parser.add_argument("--seed", type=int, required=True)
     parser.add_argument("--device", required=True)
     args = parser.parse_args()
+    if args.epochs < 4 or args.epochs % 4 or args.lr <= 0 or not np.isfinite(args.lr):
+        parser.error("Use a positive epoch count divisible by four and a finite positive learning rate")
+    if len(set(args.arms)) != len(args.arms):
+        parser.error("Choose each arm only once")
     deterministic(args.seed)
     args.out.mkdir(parents=True, exist_ok=False)
     device = torch.device(args.device)
@@ -155,10 +171,9 @@ def main():
         player, group, slot = src["player"], src["group"], src["slot"]
         match, event, val = src["match"], src["event"], src["val"]
         action, zone = src["action13"], src["zone"]
-        d = {
-            k: torch.as_tensor(src[k], device=device)
-            for k in ("token", "wzone", "context", "age", "hist")
-        }
+        d = {k: torch.as_tensor(src[k], device=device) for k in ("token", "wzone", "context", "age")}
+        if args.upstream is not None:
+            d["hist"] = torch.as_tensor(src["hist"], device=device)
 
     def tensor(x):
         return torch.as_tensor(x, device=device)
@@ -170,15 +185,26 @@ def main():
     folded = torch.where(y >= 10, 0, y)
     group_t = tensor(group)
     vi = tensor(valid)
-    joint = participant_distribution(d, vi, group_t, args.upstream / "best.pt", device)
     b = torch.arange(len(vi), device=device)
-    joint_loss = -joint[b, d["slot"][vi], d["zone"][vi]].log()
-    with np.load(args.upstream / "validation.npz") as old:
-        np.testing.assert_array_equal(old["event"], event[valid])
-        np.testing.assert_array_equal(old["match"], match[valid])
-        np.testing.assert_allclose(
-            joint_loss.cpu().numpy(), old["scores"][:, 5], atol=1e-5, rtol=1e-5
-        )
+    if args.participants is not None:
+        with np.load(args.participants) as f:
+            for key, expected in (("match", match), ("event", event), ("player", player)):
+                np.testing.assert_array_equal(f[key], expected[valid])
+            joint = tensor(f["joint"])
+        assert joint.shape == (*player[valid].shape, 9)
+        assert torch.isfinite(joint).all() and (joint >= 0).all()
+        assert not joint[~d["mask"][vi]].any()
+        torch.testing.assert_close(joint.sum((1, 2)), torch.ones_like(joint[:, 0, 0]), atol=2e-6, rtol=0)
+        assert (joint[b, d["slot"][vi], d["zone"][vi]] > 0).all()
+    else:
+        joint = participant_distribution(d, vi, group_t, args.upstream / "best.pt", device)
+        joint_loss = -joint[b, d["slot"][vi], d["zone"][vi]].log()
+        with np.load(args.upstream / "validation.npz") as old:
+            np.testing.assert_array_equal(old["event"], event[valid])
+            np.testing.assert_array_equal(old["match"], match[valid])
+            np.testing.assert_allclose(
+                joint_loss.cpu().numpy(), old["scores"][:, 5], atol=1e-5, rtol=1e-5
+            )
     np.savez(
         args.out / "participants.npz",
         match=match[valid],
@@ -194,14 +220,20 @@ def main():
     keys = {"role": group_t[vi].long(), "personal": tensor(person_key[valid]).long()}
     perm = tensor(swap_slots(player[valid], group[valid]))
     exchangeable = (perm != torch.arange(11, device=device)).any(1).cpu().numpy()
-    orders = tensor(train[rotate_orders(match[train], args.seed, 120, 128)])
-    cfg = {"lr": 0.0027, "factor": 0.3, "milestones": [96, 108]}
-    for arm in ARMS:
+    orders = tensor(train[rotate_orders(match[train], args.seed, args.epochs, 128)])
+    cfg = {"lr": args.lr, "factor": 0.3, "milestones": [96, 108]}
+    for arm in args.arms:
         path = args.out / arm
         path.mkdir()
         deterministic(args.seed)
         target = folded if arm == "direct10" else y
-        model = EventModel(10 if arm == "direct10" else 13).to(device)
+        classes = 10 if arm == "direct10" else 13
+        if args.encoder == "mlp":
+            model = EventModel(classes).to(device)
+        else:
+            model = EventBaseline(args.encoder, classes, arm).to(device)
+            # Match dropout draws across arms after creating the different output heads.
+            deterministic(args.seed)
         optimizer = torch.optim.AdamW(model.parameters(), lr=cfg["lr"], weight_decay=0.0001)
         curve, best = [], float("inf")
         for epoch, order in enumerate(orders, 1):
@@ -209,12 +241,14 @@ def main():
             for g in optimizer.param_groups:
                 g["lr"] = lr_at(cfg, epoch)
             for i in order.split(256):
-                logits = model.context_logits(d, i)
+                logits, predicted_zone = model(d, i)
                 if arm in ("zone", "role", "personal"):
                     logits = logits + model.area(d["zone"][i])
                 if arm in profiles:
                     logits = logits + model.profile(profiles[arm][i])
                 loss = F.cross_entropy(logits, target[i])
+                if predicted_zone is not None:
+                    loss = loss + F.cross_entropy(predicted_zone, d["zone"][i])
                 optimizer.zero_grad(set_to_none=True)
                 loss.backward()
                 nn.utils.clip_grad_norm_(model.parameters(), 5)
@@ -244,6 +278,14 @@ def main():
         )
         (path / "curve.json").write_text(json.dumps(curve, allow_nan=False) + "\n")
         print(arm, "best", best, flush=True)
+    manifest = dict(
+        encoder=args.encoder, arms=list(args.arms), seed=args.seed, epochs=args.epochs,
+        lr=args.lr, data=str(args.data), matches=str(args.matches),
+        participants=str(args.participants) if args.participants is not None else None,
+        upstream=str(args.upstream) if args.upstream is not None else None,
+        train_actions=len(train), validation_actions=len(valid),
+    )
+    (args.out / "run.json").write_text(json.dumps(manifest, indent=2) + "\n")
 
 
 if __name__ == "__main__":

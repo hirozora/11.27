@@ -1,0 +1,26 @@
+{
+  "event_player": {
+    "per_seed": {
+      "20260715": false,
+      "20260716": false,
+      "20260717": false
+    },
+    "stable_local_conflict": false
+  },
+  "position_player": {
+    "per_seed": {
+      "20260715": false,
+      "20260716": false,
+      "20260717": false
+    },
+    "stable_local_conflict": false
+  },
+  "event_time": {
+    "per_seed": {
+      "20260715": false,
+      "20260716": false,
+      "20260717": false
+    },
+    "stable_local_conflict": false
+  }
+}

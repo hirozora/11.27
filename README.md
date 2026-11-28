@@ -1,10 +1,19 @@
 # 足球事件流中的球员有球参与预测
 
-给定动作球队和时刻，用此前可见的 Wyscout 事件预测下一名执行者及动作起点的九宫格。当前结果来自英超 2017/18 赛季的 266 场训练和 57 场开发验证比赛。
+给定动作球队和时刻，用此前可见的 Wyscout 事件预测下一名执行者、动作起点的九宫格和下一动作的十三类概率。当前结果来自英超 2017/18 赛季的 266 场训练和 57 场开发验证比赛。
 
 ## 最新开发结果
 
-在 57 场英超开发比赛上，相比长期个人档案，全队共享近期片段让 Seq2Event 的十三类准确率在主视图提高 2.06 个百分点，在两秒延迟视图提高 1.92 个百分点。再按候选人位置组读取历史，两种视图的增益方向不同。下一轮以共享片段版为基线，研究球员在各区域的传球习惯。[正式结果与逐比赛配对区间](onball_participation/results/seq2event_transfer/RESULTS.md)
+在 Seq2Event 上，利用预测的球员与区域、个人长期档案和全队共享的近期片段，主视图十三类准确率达到 **36.00%**，两秒延迟视图达到 **34.25%**。表中为三个随机种子的平均值，NLL 越低越好。[完整结果与逐比赛配对区间](onball_participation/results/seq2event_transfer/RESULTS.md) · [预测时点、训练和预定判据](onball_participation/SEQ2EVENT_PROTOCOL.md)
+
+| 模型 | 主视图 NLL | 主视图准确率 | 两秒延迟 NLL | 两秒延迟准确率 |
+|---|---:|---:|---:|---:|
+| Seq2Event 十三类基线 | 1.8623 | 32.90% | 1.9119 | 31.62% |
+| 加长期个人档案及球员与区域预测 | 1.8220 | 33.94% | 1.8734 | 32.33% |
+| 长期档案＋全队共享近期片段 | 1.7640 | 36.00% | 1.8304 | 34.25% |
+| 长期档案＋按候选人位置组读取近期片段 | 1.7622 | 36.11% | 1.8312 | 34.22% |
+
+共享片段在两个视图都有收益。改为按位置组读取后，主视图 NLL 再下降 0.00186，延迟视图上升 0.00079。下一轮以共享片段版为基线，研究候选球员在不同区域的传球习惯能否改善前传、回传、横传、原地的区分，并检验它对全部动作预测的影响。[方向诊断与下一轮计划](onball_participation/EXPERIMENT_PLAN.md#普通传球方向的下一轮实验)
 
 ## 当前实验
 
@@ -12,6 +21,8 @@
 - [个人区域历史的四组对照](onball_participation/results/RESULTS.md)显示，本场个人历史贡献了联合预测改善的大部分。
 - [位置监督与执行者联合训练](onball_participation/results/joint_training/RESULTS.md)在主视图将执行者 Top-1 从 31.70% 提高到 32.21%。[训练协议](onball_participation/JOINT_PROTOCOL.md)描述共享表示、梯度对照和三种子的复算方法。
 - 第三轮把普通传球细分为前向、后向、横传和原地。主视图上，以个人动作倾向替换位置组倾向，十三类事件 NLL 从 1.8044 降至 1.7981，约 85% 的改善来自区分动作大类。两种视图共训练 30 组模型，报告包含方向召回率、事件混淆及组内交换对照。[十三类事件结果](onball_participation/results/event13/RESULTS.md) · [实验协议](onball_participation/EVENT_PROTOCOL.md)
+- 上一脚传球的完整记录已交付时，开放其方向可改善下一事件预测。严格实时协议单独保留“方向未知”。[已交付传球对照](onball_participation/results/direction/event/RESULTS.md) · [球员历史与参与预测](onball_participation/results/direction/player/RESULTS.md)
+- 球队和本场状态的实验比较了参与区域与同区域内的动作选择，并检验谁执行了可见历史动作。[球队与比赛的位置效应](onball_participation/results/team_match_position/study/RESULTS.md) · [候选人的动作修正](onball_participation/results/residual_actions/RESULTS.md) · [历史动作归属](onball_participation/results/action_ownership/RESULTS.md) · [近期动作片段](onball_participation/results/player_fragments/RESULTS.md)
 
 ## 历史结果
 
@@ -21,16 +32,25 @@
 
 ## 使用方法
 
-在仓库根目录安装 `scene_regularity_release/requirements.txt` 的依赖和与运行环境匹配的 PyTorch 2.6。进入研究目录后先合并主视图和两秒延迟视图的输入分片，再使用归档的验证预测复算三轮实验。分片包含逐动作十三类标签，第三轮的输入目录另附比赛日期与验证动作子类。
+在仓库根目录安装 `scene_regularity_release/requirements.txt` 的依赖和与运行环境匹配的 PyTorch 2.6。复算最新 Seq2Event 开发结果只需 CPU。从仓库根目录解包评分输入后，评分脚本读取 24 份逐动作预测、起点坐标及每个种子的选轮校准记录，生成结果表、逐场统计和配对区间。
 
 ```bash
+cat archive_parts/seq2event_scoring/inputs.tar.part-* | tar -xf -
 cd onball_participation
+OPENBLAS_NUM_THREADS=1 python score_seq2event_transfer.py --out results/seq2event_transfer
+```
+
+在同一目录执行以下命令可复算最初三轮实验，并准备参与模型使用的两个输入视图。分片包含逐动作十三类标签，第三轮的输入目录另附比赛日期与验证动作子类。
+
+```bash
 cat results/view_parts/main.npz.part-* > results/main.npz
 cat results/view_parts/lag.npz.part-* > results/lag.npz
 python evaluate.py --results results
 python evaluate_joint.py --runs results/joint_training --first-round results
 python evaluate_events.py --data results --runs results/event13 --events results/event13/inputs/events_in.parquet
 ```
+
+归档包含四个模型、两种视图与三个种子的逐动作开发预测、模型权重、选轮记录及逐场统计。[下一轮实验计划](onball_participation/EXPERIMENT_PLAN.md#普通传球方向的下一轮实验)
 
 如需从原始记录重新建表，把 Wyscout 数据放入 `scene_regularity_release/data/raw/`，保持 `events/events_England.json`、`matches/matches_England.json` 和 `entities/{teams,players}.json` 的目录结构。从仓库根目录执行以下命令，再按实验计划建表并检验输入扰动。
 

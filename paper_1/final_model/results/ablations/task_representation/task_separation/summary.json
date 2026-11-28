@@ -1,0 +1,1714 @@
+{
+  "stage": "03",
+  "phase": "main",
+  "state": "awaiting_review",
+  "summaries": {
+    "hgt_core": {
+      "event_macro_f1": {
+        "mean": 0.6451269877676719,
+        "std": 0.003832337392182737,
+        "per_seed": [
+          0.6446033892863154,
+          0.6415833706894352,
+          0.6491942033272647
+        ]
+      },
+      "event_accuracy": {
+        "mean": 0.7864301121879226,
+        "std": 0.001135249449913162,
+        "per_seed": [
+          0.7857902178736931,
+          0.7857592552455852,
+          0.7877408634444891
+        ]
+      },
+      "event_nll": {
+        "mean": 0.5832165143462437,
+        "std": 0.000852663932279421,
+        "per_seed": [
+          0.5841835454382038,
+          0.5828932296705629,
+          0.5825727679299642
+        ]
+      },
+      "shot_f1": {
+        "mean": 0.4558270660234495,
+        "std": 0.008034546016095299,
+        "per_seed": [
+          0.4508320726172466,
+          0.46509519492293744,
+          0.4515539305301645
+        ]
+      },
+      "foul_f1": {
+        "mean": 0.46021444047799004,
+        "std": 0.02155530116439896,
+        "per_seed": [
+          0.47094535993061576,
+          0.43539990534784667,
+          0.4742980561555076
+        ]
+      },
+      "time_mae_seconds": {
+        "mean": 1.4564131658703472,
+        "std": 0.008995239938736613,
+        "per_seed": [
+          1.4462045839637938,
+          1.4631766684280718,
+          1.4598582452191762
+        ]
+      },
+      "position_distance_m": {
+        "mean": 14.096150598297427,
+        "std": 0.20505566190272925,
+        "per_seed": [
+          14.305174274184504,
+          13.895307811706234,
+          14.087969709001541
+        ]
+      },
+      "etp_loss": {
+        "mean": 0.028403195535126883,
+        "std": 0.00018708626183667522,
+        "per_seed": [
+          0.028615748157752762,
+          0.028263493091384855,
+          0.02833034535624304
+        ]
+      }
+    },
+    "hgt_shared": {
+      "event_macro_f1": {
+        "mean": 0.5793077966578695,
+        "std": 0.014531688856187303,
+        "per_seed": [
+          0.5632029962377864,
+          0.5832801804972323,
+          0.5914402132385898
+        ]
+      },
+      "event_accuracy": {
+        "mean": 0.7667447612953388,
+        "std": 0.0023478424005004455,
+        "per_seed": [
+          0.7640338111898938,
+          0.7680795945959893,
+          0.7681208781001332
+        ]
+      },
+      "event_nll": {
+        "mean": 0.6440619601946301,
+        "std": 0.004738631129335063,
+        "per_seed": [
+          0.6493139543250518,
+          0.6401066613501324,
+          0.642765264908706
+        ]
+      },
+      "shot_f1": {
+        "mean": 0.21873650957138993,
+        "std": 0.10338957484596309,
+        "per_seed": [
+          0.14641080312722105,
+          0.33715596330275227,
+          0.17264276228419656
+        ]
+      },
+      "foul_f1": {
+        "mean": 0.31734696298395393,
+        "std": 0.1303641136715609,
+        "per_seed": [
+          0.29890955740859526,
+          0.19718309859154928,
+          0.45594823295171727
+        ]
+      },
+      "time_mae_seconds": {
+        "mean": 1.5134372163554144,
+        "std": 0.0043002140468252036,
+        "per_seed": [
+          1.5181509399334596,
+          1.5124321860539849,
+          1.5097285230787987
+        ]
+      },
+      "position_distance_m": {
+        "mean": 17.508407259959966,
+        "std": 0.3006366297306052,
+        "per_seed": [
+          17.516250567437922,
+          17.203925720288698,
+          17.80504549215328
+        ]
+      },
+      "etp_loss": {
+        "mean": 0.03153152903334474,
+        "std": 0.0002625001242211706,
+        "per_seed": [
+          0.03169265333519918,
+          0.031228625849924477,
+          0.03167330791491054
+        ]
+      },
+      "team_accuracy": {
+        "mean": 0.86898679959955,
+        "std": 0.0019967361183636546,
+        "per_seed": [
+          0.8667987738799269,
+          0.870710385897555,
+          0.8694512390211682
+        ]
+      },
+      "team_macro_f1": {
+        "mean": 0.8650557103084126,
+        "std": 0.0024022859280438636,
+        "per_seed": [
+          0.8623043120768852,
+          0.8661259040907714,
+          0.866736914757581
+        ]
+      },
+      "team_ce": {
+        "mean": 0.3024629224779874,
+        "std": 0.0038769238170872126,
+        "per_seed": [
+          0.3054936827179063,
+          0.29809422717046224,
+          0.3038008575455937
+        ]
+      },
+      "player_top1": {
+        "mean": 0.4528532091607154,
+        "std": 0.0021133686819800397,
+        "per_seed": [
+          0.45350242897759074,
+          0.45049139224070384,
+          0.4545658062638519
+        ]
+      },
+      "player_top3": {
+        "mean": 0.725268083010589,
+        "std": 0.004815055287472875,
+        "per_seed": [
+          0.7264098144126799,
+          0.7199847769146388,
+          0.7294096577044483
+        ]
+      },
+      "player_top5": {
+        "mean": 0.8298409784563493,
+        "std": 0.004380190209692648,
+        "per_seed": [
+          0.8308782377040005,
+          0.8250352593521234,
+          0.833609438312924
+        ]
+      },
+      "player_mrr": {
+        "mean": 0.6147391571498347,
+        "std": 0.002930762211158754,
+        "per_seed": [
+          0.6155101639901576,
+          0.611499966907773,
+          0.6172073405515737
+        ]
+      },
+      "player_ce": {
+        "mean": 1.8180797271910807,
+        "std": 0.014479841907176008,
+        "per_seed": [
+          1.8135702374302376,
+          1.834277721270647,
+          1.8063912228723575
+        ]
+      }
+    },
+    "hgt_split": {
+      "event_macro_f1": {
+        "mean": 0.6360255977621616,
+        "std": 0.0004469142660008987,
+        "per_seed": [
+          0.6358079101374562,
+          0.6365396469973467,
+          0.6357292361516821
+        ]
+      },
+      "event_accuracy": {
+        "mean": 0.7791091707864163,
+        "std": 0.002137426598913306,
+        "per_seed": [
+          0.7791848572106801,
+          0.7812077489137278,
+          0.7769349062348412
+        ]
+      },
+      "event_nll": {
+        "mean": 0.6064779498981533,
+        "std": 0.0029258375601958317,
+        "per_seed": [
+          0.606655975159722,
+          0.6034671645720117,
+          0.6093107099627262
+        ]
+      },
+      "shot_f1": {
+        "mean": 0.4639205270187127,
+        "std": 0.01785879361474173,
+        "per_seed": [
+          0.4742268041237113,
+          0.44329896907216493,
+          0.474235807860262
+        ]
+      },
+      "foul_f1": {
+        "mean": 0.501576225973228,
+        "std": 0.02157139060152811,
+        "per_seed": [
+          0.5030791094268119,
+          0.47929269427640764,
+          0.5223568742164647
+        ]
+      },
+      "time_mae_seconds": {
+        "mean": 1.457720326473515,
+        "std": 0.004575182594972092,
+        "per_seed": [
+          1.4584953021366218,
+          1.4618585270225872,
+          1.452807150261336
+        ]
+      },
+      "position_distance_m": {
+        "mean": 15.226659644945427,
+        "std": 0.22024491302589555,
+        "per_seed": [
+          15.403707880337722,
+          14.98002713571948,
+          15.296243918779076
+        ]
+      },
+      "etp_loss": {
+        "mean": 0.029486908999721687,
+        "std": 0.0002784574092987172,
+        "per_seed": [
+          0.02957699287357877,
+          0.029174561618504163,
+          0.029709172507082122
+        ]
+      },
+      "team_accuracy": {
+        "mean": 0.8730325830056455,
+        "std": 0.005664506354089164,
+        "per_seed": [
+          0.8712264296993529,
+          0.8793799217677597,
+          0.8684913975498241
+        ]
+      },
+      "team_macro_f1": {
+        "mean": 0.8695977123960955,
+        "std": 0.00545058739370826,
+        "per_seed": [
+          0.8675408544944972,
+          0.875777442601522,
+          0.8654748400922672
+        ]
+      },
+      "team_ce": {
+        "mean": 0.2935334976818584,
+        "std": 0.005842617028831892,
+        "per_seed": [
+          0.29459918020555675,
+          0.2872313917948936,
+          0.2987699210451246
+        ]
+      },
+      "player_top1": {
+        "mean": 0.44473423030140213,
+        "std": 0.0031953185207778743,
+        "per_seed": [
+          0.44510734513868677,
+          0.4477266112964248,
+          0.4413687344690949
+        ]
+      },
+      "player_top3": {
+        "mean": 0.7211115837232382,
+        "std": 0.0014280894238546745,
+        "per_seed": [
+          0.7217981150238421,
+          0.7220667577066869,
+          0.719469878439186
+        ]
+      },
+      "player_top5": {
+        "mean": 0.827908243599215,
+        "std": 0.0017272154413211058,
+        "per_seed": [
+          0.8284940338937519,
+          0.829266381606931,
+          0.8259643152969621
+        ]
+      },
+      "player_mrr": {
+        "mean": 0.6092051013556259,
+        "std": 0.00220394096239886,
+        "per_seed": [
+          0.6097965316743154,
+          0.611052984432738,
+          0.6067657879598244
+        ]
+      },
+      "player_ce": {
+        "mean": 1.8294953458617786,
+        "std": 0.008849220022997017,
+        "per_seed": [
+          1.8232234639956426,
+          1.8256451348920937,
+          1.8396174386975994
+        ]
+      }
+    }
+  },
+  "comparisons": {
+    "hgt_shared - hgt_core": {
+      "role": "task expansion diagnostic",
+      "metrics": {
+        "event_macro_f1": {
+          "difference": -0.06581919110980232,
+          "per_seed": [
+            -0.08140039304852908,
+            -0.05830319019220287,
+            -0.05775399008867499
+          ],
+          "ci95": [
+            -0.06906675234030649,
+            -0.0625910156067472
+          ],
+          "corrected_ci": [
+            -0.07033335966272226,
+            -0.06131960620224061
+          ],
+          "improving_seeds": 0,
+          "evidence": "regression"
+        },
+        "event_accuracy": {
+          "difference": -0.01968535089258372,
+          "per_seed": [
+            -0.0217564066837993,
+            -0.01767966064959592,
+            -0.01961998534435594
+          ],
+          "ci95": [
+            -0.021119867490644425,
+            -0.01828737847416377
+          ],
+          "corrected_ci": [
+            -0.021651342451132396,
+            -0.017780848349468147
+          ],
+          "improving_seeds": 0,
+          "evidence": "regression"
+        },
+        "event_nll": {
+          "difference": 0.060845445848386435,
+          "per_seed": [
+            0.06513040888684796,
+            0.05721343167956949,
+            0.06019249697874185
+          ],
+          "ci95": [
+            0.05629728432756939,
+            0.06655305386169134
+          ],
+          "corrected_ci": [
+            0.055102163224749964,
+            0.06917681376991451
+          ],
+          "improving_seeds": 0,
+          "evidence": "regression"
+        },
+        "shot_f1": {
+          "difference": -0.23709055645205956,
+          "per_seed": [
+            -0.30442126949002557,
+            -0.12793923162018517,
+            -0.27891116824596796
+          ],
+          "ci95": [
+            -0.2573177034766094,
+            -0.2161651121029556
+          ],
+          "corrected_ci": [
+            -0.264006032273791,
+            -0.20876608098651334
+          ],
+          "improving_seeds": 0,
+          "evidence": "regression"
+        },
+        "foul_f1": {
+          "difference": -0.14286747749403605,
+          "per_seed": [
+            -0.1720358025220205,
+            -0.2382168067562974,
+            -0.018349823203790305
+          ],
+          "ci95": [
+            -0.16049166293719633,
+            -0.12518837504372793
+          ],
+          "corrected_ci": [
+            -0.16639538539369514,
+            -0.12023119770874423
+          ],
+          "improving_seeds": 0,
+          "evidence": "regression"
+        },
+        "time_mae_seconds": {
+          "difference": 0.057024050485067125,
+          "per_seed": [
+            0.07194635596966581,
+            0.04925551762591307,
+            0.0498702778596225
+          ],
+          "ci95": [
+            0.0500099181900314,
+            0.06386190785716755
+          ],
+          "corrected_ci": [
+            0.04763221319993601,
+            0.06625636702140107
+          ],
+          "improving_seeds": 0,
+          "evidence": "regression"
+        },
+        "position_distance_m": {
+          "difference": 3.4122566616625405,
+          "per_seed": [
+            3.2110762932534183,
+            3.3086179085824643,
+            3.7170757831517385
+          ],
+          "ci95": [
+            3.3208857433971817,
+            3.508339134363162
+          ],
+          "corrected_ci": [
+            3.2884246126355263,
+            3.541020874934994
+          ],
+          "improving_seeds": 0,
+          "evidence": "regression"
+        },
+        "etp_loss": {
+          "difference": 0.003128333498217848,
+          "per_seed": [
+            0.00307690517744642,
+            0.0029651327585396223,
+            0.0033429625586675026
+          ],
+          "ci95": [
+            0.0029713583174382514,
+            0.003298911288800988
+          ],
+          "corrected_ci": [
+            0.002915589895079413,
+            0.003366020570359211
+          ],
+          "improving_seeds": 0,
+          "evidence": "regression"
+        }
+      },
+      "interpretation": "没有一致的核心改善证据；不显著不等于等效。"
+    },
+    "hgt_split - hgt_shared": {
+      "role": "incremental mechanism ablation",
+      "metrics": {
+        "event_macro_f1": {
+          "difference": 0.05671780110429218,
+          "per_seed": [
+            0.07260491389966983,
+            0.05325946650011437,
+            0.044289022913092335
+          ],
+          "ci95": [
+            0.05339791265397032,
+            0.060135401367427094
+          ],
+          "corrected_ci": [
+            0.052262226725075765,
+            0.061184214901272495
+          ],
+          "improving_seeds": 3,
+          "evidence": "improvement"
+        },
+        "event_accuracy": {
+          "difference": 0.012364409491077607,
+          "per_seed": [
+            0.015151046020786318,
+            0.013128154317738505,
+            0.008814028134707996
+          ],
+          "ci95": [
+            0.011161469996786615,
+            0.013625324448464038
+          ],
+          "corrected_ci": [
+            0.01077902243673293,
+            0.014086989312337555
+          ],
+          "improving_seeds": 3,
+          "evidence": "improvement"
+        },
+        "event_nll": {
+          "difference": -0.03758401029647677,
+          "per_seed": [
+            -0.04265797916532976,
+            -0.03663949677812073,
+            -0.03345455494597982
+          ],
+          "ci95": [
+            -0.041720077797566056,
+            -0.03449837011520038
+          ],
+          "corrected_ci": [
+            -0.043260764402751124,
+            -0.033759067844779556
+          ],
+          "improving_seeds": 3,
+          "evidence": "improvement"
+        },
+        "shot_f1": {
+          "difference": 0.24518401744732277,
+          "per_seed": [
+            0.3278160009964903,
+            0.10614300576941266,
+            0.3015930455760654
+          ],
+          "ci95": [
+            0.22679177885905089,
+            0.26360498638093266
+          ],
+          "corrected_ci": [
+            0.22045817100951665,
+            0.27043195659526453
+          ],
+          "improving_seeds": 3,
+          "evidence": "improvement"
+        },
+        "foul_f1": {
+          "difference": 0.18422926298927414,
+          "per_seed": [
+            0.20416955201821663,
+            0.2821095956848584,
+            0.06640864126474744
+          ],
+          "ci95": [
+            0.16705069183417992,
+            0.20154212826066153
+          ],
+          "corrected_ci": [
+            0.16132705276771875,
+            0.2076347493195959
+          ],
+          "improving_seeds": 3,
+          "evidence": "improvement"
+        },
+        "time_mae_seconds": {
+          "difference": -0.05571688988189938,
+          "per_seed": [
+            -0.0596556377968378,
+            -0.050573659031397655,
+            -0.05692137281746268
+          ],
+          "ci95": [
+            -0.06116442481086831,
+            -0.05022249248722439
+          ],
+          "corrected_ci": [
+            -0.06297111167831355,
+            -0.04823851021445121
+          ],
+          "improving_seeds": 3,
+          "evidence": "improvement"
+        },
+        "position_distance_m": {
+          "difference": -2.2817476150145404,
+          "per_seed": [
+            -2.1125426871002,
+            -2.223898584569218,
+            -2.5088015733742033
+          ],
+          "ci95": [
+            -2.346544142873852,
+            -2.219110458395778
+          ],
+          "corrected_ci": [
+            -2.3664422950429587,
+            -2.1984569679344794
+          ],
+          "improving_seeds": 3,
+          "evidence": "improvement"
+        },
+        "etp_loss": {
+          "difference": -0.002044620033623048,
+          "per_seed": [
+            -0.0021156604616204104,
+            -0.0020540642314203147,
+            -0.001964135407828419
+          ],
+          "ci95": [
+            -0.0021585097461374425,
+            -0.0019419207826871171
+          ],
+          "corrected_ci": [
+            -0.002203854075840859,
+            -0.0019118111310874497
+          ],
+          "improving_seeds": 3,
+          "evidence": "improvement"
+        },
+        "team_accuracy": {
+          "difference": 0.004045783406095553,
+          "per_seed": [
+            0.004427655819426057,
+            0.008669535870204692,
+            -0.0009598414713440917
+          ],
+          "ci95": [
+            0.0032936586671110093,
+            0.004805026631810091
+          ],
+          "corrected_ci": [
+            0.003016335311294363,
+            0.0050625933413422025
+          ],
+          "improving_seeds": 2,
+          "evidence": "improvement"
+        },
+        "team_macro_f1": {
+          "difference": 0.004542002087682961,
+          "per_seed": [
+            0.005236542417612067,
+            0.009651538510750624,
+            -0.001262074665313806
+          ],
+          "ci95": [
+            0.0037792526025980703,
+            0.005289157158001198
+          ],
+          "corrected_ci": [
+            0.003512261920883659,
+            0.0055570472331167185
+          ],
+          "improving_seeds": 2,
+          "evidence": "improvement"
+        },
+        "team_ce": {
+          "difference": -0.00892942479612909,
+          "per_seed": [
+            -0.010894502512349524,
+            -0.010862835375568647,
+            -0.0050309365004690965
+          ],
+          "ci95": [
+            -0.01015336170321786,
+            -0.0078023177693664885
+          ],
+          "corrected_ci": [
+            -0.010611300874544198,
+            -0.007437230898947032
+          ],
+          "improving_seeds": 3,
+          "evidence": "improvement"
+        },
+        "player_top1": {
+          "difference": -0.008118978859313323,
+          "per_seed": [
+            -0.008395083838903972,
+            -0.0027647809442790106,
+            -0.013197071794756987
+          ],
+          "ci95": [
+            -0.009446092171269368,
+            -0.006800825017210397
+          ],
+          "corrected_ci": [
+            -0.009897378890527686,
+            -0.006298621921845889
+          ],
+          "improving_seeds": 0,
+          "evidence": "regression"
+        },
+        "player_top3": {
+          "difference": -0.004156499287350697,
+          "per_seed": [
+            -0.0046116993888378754,
+            0.0020819807920481326,
+            -0.00993977926526235
+          ],
+          "ci95": [
+            -0.005667125985648791,
+            -0.0026772913295866575
+          ],
+          "corrected_ci": [
+            -0.006125427915027823,
+            -0.0020871713029884087
+          ],
+          "improving_seeds": 1,
+          "evidence": "regression"
+        },
+        "player_top5": {
+          "difference": -0.0019327348571342995,
+          "per_seed": [
+            -0.0023842038102486196,
+            0.0042311222548075955,
+            -0.007645123015961874
+          ],
+          "ci95": [
+            -0.0030499245848486134,
+            -0.0008084785504361557
+          ],
+          "corrected_ci": [
+            -0.0034288629488208127,
+            -0.0004293540903300986
+          ],
+          "improving_seeds": 1,
+          "evidence": "regression"
+        },
+        "player_mrr": {
+          "difference": -0.00553405579420881,
+          "per_seed": [
+            -0.00571363231584221,
+            -0.0004469824750349405,
+            -0.010441552591749281
+          ],
+          "ci95": [
+            -0.006390735792963772,
+            -0.004661093455889379
+          ],
+          "corrected_ci": [
+            -0.006721144147886627,
+            -0.00433895731668301
+          ],
+          "improving_seeds": 0,
+          "evidence": "regression"
+        },
+        "player_ce": {
+          "difference": 0.011415618670697883,
+          "per_seed": [
+            0.009653226565405015,
+            -0.008632586378553242,
+            0.03322621582524188
+          ],
+          "ci95": [
+            0.008801067005406499,
+            0.014136047013952224
+          ],
+          "corrected_ci": [
+            0.007813129076625114,
+            0.01503910686427163
+          ],
+          "improving_seeds": 1,
+          "evidence": "regression"
+        }
+      },
+      "interpretation": "三项核心均值共同改善；各项证据见区间，不能据此宣称三项均确定改善。"
+    }
+  },
+  "artifacts": {
+    "hgt_core": {
+      "20260715": {
+        "kind": "backbone",
+        "spec": {
+          "model_id": "hgt_core",
+          "backbone": "hgt_core",
+          "content": false,
+          "gradient_scale": 1.0
+        },
+        "seed": 20260715,
+        "checkpoint": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/02_core_prediction/main/hgt_core/seed20260715/best.pt",
+        "initial": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/02_core_prediction/main/hgt_core/seed20260715/initial.pt",
+        "predictions": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/02_core_prediction/main/hgt_core/seed20260715/validation.parquet",
+        "statistics": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/02_core_prediction/main/hgt_core/seed20260715/validation_statistics.pt",
+        "metrics": {
+          "event_macro_f1": 0.6446033892863154,
+          "event_accuracy": 0.7857902178736931,
+          "event_nll": 0.5841835454382038,
+          "shot_f1": 0.4508320726172466,
+          "foul_f1": 0.47094535993061576,
+          "time_mae_seconds": 1.4462045839637938,
+          "position_distance_m": 14.305174274184504,
+          "etp_loss": 0.028615748157752762,
+          "classes": {
+            "Duel": {
+              "precision": 0.8200283838921412,
+              "recall": 0.6899253731343283,
+              "f1": 0.749371808381292,
+              "support": 26800
+            },
+            "Foul": {
+              "precision": 0.48830935251798563,
+              "recall": 0.4547738693467337,
+              "f1": 0.47094535993061576,
+              "support": 1194
+            },
+            "Free Kick": {
+              "precision": 0.9702067998597967,
+              "recall": 0.998196898665705,
+              "f1": 0.9840028439388553,
+              "support": 5546
+            },
+            "Goalkeeper leaving line": {
+              "precision": 0.7609756097560976,
+              "recall": 0.7878787878787878,
+              "f1": 0.7741935483870968,
+              "support": 198
+            },
+            "Interruption": {
+              "precision": 0.8920387432081266,
+              "recall": 0.8799813563271964,
+              "f1": 0.8859690286250587,
+              "support": 4291
+            },
+            "Offside": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 253
+            },
+            "Others on the ball": {
+              "precision": 0.7138798701298701,
+              "recall": 0.22531061867554758,
+              "f1": 0.34251776847434523,
+              "support": 7807
+            },
+            "Pass": {
+              "precision": 0.7569128692196289,
+              "recall": 0.9162572622566507,
+              "f1": 0.8289974824091408,
+              "support": 49055
+            },
+            "Save attempt": {
+              "precision": 0.9958677685950413,
+              "recall": 0.9251439539347409,
+              "f1": 0.9592039800995025,
+              "support": 521
+            },
+            "Shot": {
+              "precision": 0.5904887714663144,
+              "recall": 0.3646003262642741,
+              "f1": 0.4508320726172466,
+              "support": 1226
+            }
+          }
+        },
+        "selected_epoch": 24,
+        "budget_boundary": true,
+        "learning_rate": 0.0009,
+        "steps": 3192,
+        "parameters": 374239,
+        "seconds": 4606.680495592998,
+        "peak_cuda_bytes": 2988409856
+      },
+      "20260716": {
+        "kind": "backbone",
+        "spec": {
+          "model_id": "hgt_core",
+          "backbone": "hgt_core",
+          "content": false,
+          "gradient_scale": 1.0
+        },
+        "seed": 20260716,
+        "checkpoint": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/02_core_prediction/main/hgt_core/seed20260716/best.pt",
+        "initial": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/02_core_prediction/main/hgt_core/seed20260716/initial.pt",
+        "predictions": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/02_core_prediction/main/hgt_core/seed20260716/validation.parquet",
+        "statistics": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/02_core_prediction/main/hgt_core/seed20260716/validation_statistics.pt",
+        "metrics": {
+          "event_macro_f1": 0.6415833706894352,
+          "event_accuracy": 0.7857592552455852,
+          "event_nll": 0.5828932296705629,
+          "shot_f1": 0.46509519492293744,
+          "foul_f1": 0.43539990534784667,
+          "time_mae_seconds": 1.4631766684280718,
+          "position_distance_m": 13.895307811706234,
+          "etp_loss": 0.028263493091384855,
+          "classes": {
+            "Duel": {
+              "precision": 0.8870623731987723,
+              "recall": 0.6362686567164179,
+              "f1": 0.7410207939508506,
+              "support": 26800
+            },
+            "Foul": {
+              "precision": 0.500544069640914,
+              "recall": 0.3852596314907873,
+              "f1": 0.43539990534784667,
+              "support": 1194
+            },
+            "Free Kick": {
+              "precision": 0.9702067998597967,
+              "recall": 0.998196898665705,
+              "f1": 0.9840028439388553,
+              "support": 5546
+            },
+            "Goalkeeper leaving line": {
+              "precision": 0.775,
+              "recall": 0.7828282828282829,
+              "f1": 0.7788944723618091,
+              "support": 198
+            },
+            "Interruption": {
+              "precision": 0.8411790585129785,
+              "recall": 0.8911675600093218,
+              "f1": 0.8654520764965487,
+              "support": 4291
+            },
+            "Offside": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 253
+            },
+            "Others on the ball": {
+              "precision": 0.7072407045009784,
+              "recall": 0.23145894709875753,
+              "f1": 0.34877436788264815,
+              "support": 7807
+            },
+            "Pass": {
+              "precision": 0.7434880359723783,
+              "recall": 0.9437773927224544,
+              "f1": 0.831744891084662,
+              "support": 49055
+            },
+            "Save attempt": {
+              "precision": 0.9939024390243902,
+              "recall": 0.9385796545105566,
+              "f1": 0.9654491609081934,
+              "support": 521
+            },
+            "Shot": {
+              "precision": 0.523469387755102,
+              "recall": 0.4184339314845024,
+              "f1": 0.46509519492293744,
+              "support": 1226
+            }
+          }
+        },
+        "selected_epoch": 24,
+        "budget_boundary": true,
+        "learning_rate": 0.0009,
+        "steps": 3192,
+        "parameters": 374239,
+        "seconds": 4199.215331294108,
+        "peak_cuda_bytes": 2984962048
+      },
+      "20260717": {
+        "kind": "backbone",
+        "spec": {
+          "model_id": "hgt_core",
+          "backbone": "hgt_core",
+          "content": false,
+          "gradient_scale": 1.0
+        },
+        "seed": 20260717,
+        "checkpoint": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/02_core_prediction/main/hgt_core/seed20260717/best.pt",
+        "initial": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/02_core_prediction/main/hgt_core/seed20260717/initial.pt",
+        "predictions": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/02_core_prediction/main/hgt_core/seed20260717/validation.parquet",
+        "statistics": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/02_core_prediction/main/hgt_core/seed20260717/validation_statistics.pt",
+        "metrics": {
+          "event_macro_f1": 0.6491942033272647,
+          "event_accuracy": 0.7877408634444891,
+          "event_nll": 0.5825727679299642,
+          "shot_f1": 0.4515539305301645,
+          "foul_f1": 0.4742980561555076,
+          "time_mae_seconds": 1.4598582452191762,
+          "position_distance_m": 14.087969709001541,
+          "etp_loss": 0.02833034535624304,
+          "classes": {
+            "Duel": {
+              "precision": 0.8540226047975583,
+              "recall": 0.6682089552238806,
+              "f1": 0.7497749586551948,
+              "support": 26800
+            },
+            "Foul": {
+              "precision": 0.4897413024085638,
+              "recall": 0.45979899497487436,
+              "f1": 0.4742980561555076,
+              "support": 1194
+            },
+            "Free Kick": {
+              "precision": 0.970036796916068,
+              "recall": 0.998196898665705,
+              "f1": 0.9839154003376878,
+              "support": 5546
+            },
+            "Goalkeeper leaving line": {
+              "precision": 0.824468085106383,
+              "recall": 0.7828282828282829,
+              "f1": 0.8031088082901554,
+              "support": 198
+            },
+            "Interruption": {
+              "precision": 0.8329718004338394,
+              "recall": 0.8948962945700303,
+              "f1": 0.8628244017526121,
+              "support": 4291
+            },
+            "Offside": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 253
+            },
+            "Others on the ball": {
+              "precision": 0.6687876758204957,
+              "recall": 0.2557960804406302,
+              "f1": 0.37005466506068746,
+              "support": 7807
+            },
+            "Pass": {
+              "precision": 0.7577853515102914,
+              "recall": 0.924635613087351,
+              "f1": 0.832936985244833,
+              "support": 49055
+            },
+            "Save attempt": {
+              "precision": 0.991869918699187,
+              "recall": 0.9366602687140115,
+              "f1": 0.9634748272458046,
+              "support": 521
+            },
+            "Shot": {
+              "precision": 0.5135135135135135,
+              "recall": 0.4029363784665579,
+              "f1": 0.4515539305301645,
+              "support": 1226
+            }
+          }
+        },
+        "selected_epoch": 24,
+        "budget_boundary": true,
+        "learning_rate": 0.0009,
+        "steps": 3192,
+        "parameters": 374239,
+        "seconds": 4190.760195295094,
+        "peak_cuda_bytes": 2984436736
+      }
+    },
+    "hgt_shared": {
+      "20260715": {
+        "kind": "backbone",
+        "spec": {
+          "model_id": "hgt_shared",
+          "backbone": "hgt_shared",
+          "content": false,
+          "gradient_scale": 1.0
+        },
+        "seed": 20260715,
+        "checkpoint": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/03_task_separation/main/hgt_shared/seed20260715/best.pt",
+        "initial": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/03_task_separation/main/hgt_shared/seed20260715/initial.pt",
+        "predictions": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/03_task_separation/main/hgt_shared/seed20260715/validation.parquet",
+        "statistics": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/03_task_separation/main/hgt_shared/seed20260715/validation_statistics.pt",
+        "metrics": {
+          "event_macro_f1": 0.5632029962377864,
+          "event_accuracy": 0.7640338111898938,
+          "event_nll": 0.6493139543250518,
+          "shot_f1": 0.14641080312722105,
+          "foul_f1": 0.29890955740859526,
+          "time_mae_seconds": 1.5181509399334596,
+          "position_distance_m": 17.516250567437922,
+          "etp_loss": 0.03169265333519918,
+          "team_accuracy": 0.8667987738799269,
+          "team_macro_f1": 0.8623043120768852,
+          "team_ce": 0.3054936827179063,
+          "player_top1": 0.45350242897759074,
+          "player_top3": 0.7264098144126799,
+          "player_top5": 0.8308782377040005,
+          "player_mrr": 0.6155101639901576,
+          "player_ce": 1.8135702374302376,
+          "classes": {
+            "Duel": {
+              "precision": 0.8475798644724104,
+              "recall": 0.6533955223880596,
+              "f1": 0.7379266750948167,
+              "support": 26800
+            },
+            "Foul": {
+              "precision": 0.6383561643835617,
+              "recall": 0.19514237855946398,
+              "f1": 0.29890955740859526,
+              "support": 1194
+            },
+            "Free Kick": {
+              "precision": 0.9691768826619965,
+              "recall": 0.997836278398846,
+              "f1": 0.9832977967306326,
+              "support": 5546
+            },
+            "Goalkeeper leaving line": {
+              "precision": 0.774869109947644,
+              "recall": 0.7474747474747475,
+              "f1": 0.7609254498714653,
+              "support": 198
+            },
+            "Interruption": {
+              "precision": 0.7671552298467689,
+              "recall": 0.5367047308319739,
+              "f1": 0.631564513917455,
+              "support": 4291
+            },
+            "Offside": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 253
+            },
+            "Others on the ball": {
+              "precision": 0.7520161290322581,
+              "recall": 0.1911105418214423,
+              "f1": 0.3047696864467368,
+              "support": 7807
+            },
+            "Pass": {
+              "precision": 0.7187845046109824,
+              "recall": 0.9422077260218122,
+              "f1": 0.8154695742691297,
+              "support": 49055
+            },
+            "Save attempt": {
+              "precision": 0.9777777777777777,
+              "recall": 0.9289827255278311,
+              "f1": 0.952755905511811,
+              "support": 521
+            },
+            "Shot": {
+              "precision": 0.569060773480663,
+              "recall": 0.08401305057096248,
+              "f1": 0.14641080312722105,
+              "support": 1226
+            }
+          }
+        },
+        "selected_epoch": 24,
+        "budget_boundary": true,
+        "learning_rate": 0.0009,
+        "steps": 3192,
+        "parameters": 382690,
+        "seconds": 3996.6579578220844,
+        "peak_cuda_bytes": 2999430144
+      },
+      "20260716": {
+        "kind": "backbone",
+        "spec": {
+          "model_id": "hgt_shared",
+          "backbone": "hgt_shared",
+          "content": false,
+          "gradient_scale": 1.0
+        },
+        "seed": 20260716,
+        "checkpoint": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/03_task_separation/main/hgt_shared/seed20260716/best.pt",
+        "initial": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/03_task_separation/main/hgt_shared/seed20260716/initial.pt",
+        "predictions": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/03_task_separation/main/hgt_shared/seed20260716/validation.parquet",
+        "statistics": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/03_task_separation/main/hgt_shared/seed20260716/validation_statistics.pt",
+        "metrics": {
+          "event_macro_f1": 0.5832801804972323,
+          "event_accuracy": 0.7680795945959893,
+          "event_nll": 0.6401066613501324,
+          "shot_f1": 0.33715596330275227,
+          "foul_f1": 0.19718309859154928,
+          "time_mae_seconds": 1.5124321860539849,
+          "position_distance_m": 17.203925720288698,
+          "etp_loss": 0.031228625849924477,
+          "team_accuracy": 0.870710385897555,
+          "team_macro_f1": 0.8661259040907714,
+          "team_ce": 0.29809422717046224,
+          "player_top1": 0.45049139224070384,
+          "player_top3": 0.7199847769146388,
+          "player_top5": 0.8250352593521234,
+          "player_mrr": 0.611499966907773,
+          "player_ce": 1.834277721270647,
+          "classes": {
+            "Duel": {
+              "precision": 0.8632926706321201,
+              "recall": 0.6390298507462686,
+              "f1": 0.7344225738668039,
+              "support": 26800
+            },
+            "Foul": {
+              "precision": 0.6194690265486725,
+              "recall": 0.11725293132328309,
+              "f1": 0.19718309859154928,
+              "support": 1194
+            },
+            "Free Kick": {
+              "precision": 0.9671443551205872,
+              "recall": 0.997836278398846,
+              "f1": 0.982250621228257,
+              "support": 5546
+            },
+            "Goalkeeper leaving line": {
+              "precision": 0.7736842105263158,
+              "recall": 0.7424242424242424,
+              "f1": 0.7577319587628866,
+              "support": 198
+            },
+            "Interruption": {
+              "precision": 0.7031473533619457,
+              "recall": 0.6872523887205779,
+              "f1": 0.6951090159104302,
+              "support": 4291
+            },
+            "Offside": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 253
+            },
+            "Others on the ball": {
+              "precision": 0.6588067166845302,
+              "recall": 0.23619828359164852,
+              "f1": 0.34772770130115027,
+              "support": 7807
+            },
+            "Pass": {
+              "precision": 0.7295600483183928,
+              "recall": 0.935704821119152,
+              "f1": 0.8198730028310902,
+              "support": 49055
+            },
+            "Save attempt": {
+              "precision": 0.9938524590163934,
+              "recall": 0.9309021113243762,
+              "f1": 0.9613478691774033,
+              "support": 521
+            },
+            "Shot": {
+              "precision": 0.5675675675675675,
+              "recall": 0.2398042414355628,
+              "f1": 0.33715596330275227,
+              "support": 1226
+            }
+          }
+        },
+        "selected_epoch": 24,
+        "budget_boundary": true,
+        "learning_rate": 0.0009,
+        "steps": 3192,
+        "parameters": 382690,
+        "seconds": 4013.39360537217,
+        "peak_cuda_bytes": 2995689984
+      },
+      "20260717": {
+        "kind": "backbone",
+        "spec": {
+          "model_id": "hgt_shared",
+          "backbone": "hgt_shared",
+          "content": false,
+          "gradient_scale": 1.0
+        },
+        "seed": 20260717,
+        "checkpoint": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/03_task_separation/main/hgt_shared/seed20260717/best.pt",
+        "initial": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/03_task_separation/main/hgt_shared/seed20260717/initial.pt",
+        "predictions": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/03_task_separation/main/hgt_shared/seed20260717/validation.parquet",
+        "statistics": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/03_task_separation/main/hgt_shared/seed20260717/validation_statistics.pt",
+        "metrics": {
+          "event_macro_f1": 0.5914402132385898,
+          "event_accuracy": 0.7681208781001332,
+          "event_nll": 0.642765264908706,
+          "shot_f1": 0.17264276228419656,
+          "foul_f1": 0.45594823295171727,
+          "time_mae_seconds": 1.5097285230787987,
+          "position_distance_m": 17.80504549215328,
+          "etp_loss": 0.03167330791491054,
+          "team_accuracy": 0.8694512390211682,
+          "team_macro_f1": 0.866736914757581,
+          "team_ce": 0.3038008575455937,
+          "player_top1": 0.4545658062638519,
+          "player_top3": 0.7294096577044483,
+          "player_top5": 0.833609438312924,
+          "player_mrr": 0.6172073405515737,
+          "player_ce": 1.8063912228723575,
+          "classes": {
+            "Duel": {
+              "precision": 0.8427760011455301,
+              "recall": 0.6588432835820895,
+              "f1": 0.7395447215765115,
+              "support": 26800
+            },
+            "Foul": {
+              "precision": 0.561963190184049,
+              "recall": 0.38358458961474035,
+              "f1": 0.45594823295171727,
+              "support": 1194
+            },
+            "Free Kick": {
+              "precision": 0.96512641673932,
+              "recall": 0.9980165885322755,
+              "f1": 0.9812959843985463,
+              "support": 5546
+            },
+            "Goalkeeper leaving line": {
+              "precision": 0.7391304347826086,
+              "recall": 0.7727272727272727,
+              "f1": 0.7555555555555555,
+              "support": 198
+            },
+            "Interruption": {
+              "precision": 0.6617935849879991,
+              "recall": 0.7068282451642973,
+              "f1": 0.6835699797160243,
+              "support": 4291
+            },
+            "Offside": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 253
+            },
+            "Others on the ball": {
+              "precision": 0.6650664697193501,
+              "recall": 0.23069040604585628,
+              "f1": 0.3425582501188778,
+              "support": 7807
+            },
+            "Pass": {
+              "precision": 0.73900595510765,
+              "recall": 0.9208235653857915,
+              "f1": 0.8199566160520607,
+              "support": 49055
+            },
+            "Save attempt": {
+              "precision": 0.9959016393442623,
+              "recall": 0.9328214971209213,
+              "f1": 0.9633300297324083,
+              "support": 521
+            },
+            "Shot": {
+              "precision": 0.4642857142857143,
+              "recall": 0.10603588907014681,
+              "f1": 0.17264276228419656,
+              "support": 1226
+            }
+          }
+        },
+        "selected_epoch": 24,
+        "budget_boundary": true,
+        "learning_rate": 0.0009,
+        "steps": 3192,
+        "parameters": 382690,
+        "seconds": 4028.847962477943,
+        "peak_cuda_bytes": 2997722624
+      }
+    },
+    "hgt_split": {
+      "20260715": {
+        "kind": "backbone",
+        "spec": {
+          "model_id": "hgt_split",
+          "backbone": "hgt_split",
+          "content": false,
+          "gradient_scale": 1.0
+        },
+        "seed": 20260715,
+        "checkpoint": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/03_task_separation/main/hgt_split/seed20260715/best.pt",
+        "initial": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/03_task_separation/main/hgt_split/seed20260715/initial.pt",
+        "predictions": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/03_task_separation/main/hgt_split/seed20260715/validation.parquet",
+        "statistics": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/03_task_separation/main/hgt_split/seed20260715/validation_statistics.pt",
+        "metrics": {
+          "event_macro_f1": 0.6358079101374562,
+          "event_accuracy": 0.7791848572106801,
+          "event_nll": 0.606655975159722,
+          "shot_f1": 0.4742268041237113,
+          "foul_f1": 0.5030791094268119,
+          "time_mae_seconds": 1.4584953021366218,
+          "position_distance_m": 15.403707880337722,
+          "etp_loss": 0.02957699287357877,
+          "team_accuracy": 0.8712264296993529,
+          "team_macro_f1": 0.8675408544944972,
+          "team_ce": 0.29459918020555675,
+          "player_top1": 0.44510734513868677,
+          "player_top3": 0.7217981150238421,
+          "player_top5": 0.8284940338937519,
+          "player_mrr": 0.6097965316743154,
+          "player_ce": 1.8232234639956426,
+          "classes": {
+            "Duel": {
+              "precision": 0.8466364751391641,
+              "recall": 0.6696641791044776,
+              "f1": 0.7478228259510813,
+              "support": 26800
+            },
+            "Foul": {
+              "precision": 0.579062159214831,
+              "recall": 0.44472361809045224,
+              "f1": 0.5030791094268119,
+              "support": 1194
+            },
+            "Free Kick": {
+              "precision": 0.969187675070028,
+              "recall": 0.998196898665705,
+              "f1": 0.9834784153490851,
+              "support": 5546
+            },
+            "Goalkeeper leaving line": {
+              "precision": 0.8375,
+              "recall": 0.6767676767676768,
+              "f1": 0.7486033519553073,
+              "support": 198
+            },
+            "Interruption": {
+              "precision": 0.776084099868594,
+              "recall": 0.688184572360755,
+              "f1": 0.7294960474308301,
+              "support": 4291
+            },
+            "Offside": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 253
+            },
+            "Others on the ball": {
+              "precision": 0.6730707652897855,
+              "recall": 0.26924554886640195,
+              "f1": 0.38462946020128086,
+              "support": 7807
+            },
+            "Pass": {
+              "precision": 0.7478087189052673,
+              "recall": 0.9235144225868923,
+              "f1": 0.8264256266189938,
+              "support": 49055
+            },
+            "Save attempt": {
+              "precision": 0.9938398357289527,
+              "recall": 0.9289827255278311,
+              "f1": 0.9603174603174603,
+              "support": 521
+            },
+            "Shot": {
+              "precision": 0.5572687224669604,
+              "recall": 0.41272430668841764,
+              "f1": 0.4742268041237113,
+              "support": 1226
+            }
+          }
+        },
+        "selected_epoch": 24,
+        "budget_boundary": true,
+        "learning_rate": 0.0009,
+        "steps": 3192,
+        "parameters": 557705,
+        "seconds": 4700.058270931942,
+        "peak_cuda_bytes": 3508407296
+      },
+      "20260716": {
+        "kind": "backbone",
+        "spec": {
+          "model_id": "hgt_split",
+          "backbone": "hgt_split",
+          "content": false,
+          "gradient_scale": 1.0
+        },
+        "seed": 20260716,
+        "checkpoint": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/03_task_separation/main/hgt_split/seed20260716/best.pt",
+        "initial": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/03_task_separation/main/hgt_split/seed20260716/initial.pt",
+        "predictions": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/03_task_separation/main/hgt_split/seed20260716/validation.parquet",
+        "statistics": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/03_task_separation/main/hgt_split/seed20260716/validation_statistics.pt",
+        "metrics": {
+          "event_macro_f1": 0.6365396469973467,
+          "event_accuracy": 0.7812077489137278,
+          "event_nll": 0.6034671645720117,
+          "shot_f1": 0.44329896907216493,
+          "foul_f1": 0.47929269427640764,
+          "time_mae_seconds": 1.4618585270225872,
+          "position_distance_m": 14.98002713571948,
+          "etp_loss": 0.029174561618504163,
+          "team_accuracy": 0.8793799217677597,
+          "team_macro_f1": 0.875777442601522,
+          "team_ce": 0.2872313917948936,
+          "player_top1": 0.4477266112964248,
+          "player_top3": 0.7220667577066869,
+          "player_top5": 0.829266381606931,
+          "player_mrr": 0.611052984432738,
+          "player_ce": 1.8256451348920937,
+          "classes": {
+            "Duel": {
+              "precision": 0.8716120550161812,
+              "recall": 0.6431716417910448,
+              "f1": 0.740166609412573,
+              "support": 26800
+            },
+            "Foul": {
+              "precision": 0.5392670157068062,
+              "recall": 0.43132328308207707,
+              "f1": 0.47929269427640764,
+              "support": 1194
+            },
+            "Free Kick": {
+              "precision": 0.9691714836223507,
+              "recall": 0.9976559682654165,
+              "f1": 0.9832074633496224,
+              "support": 5546
+            },
+            "Goalkeeper leaving line": {
+              "precision": 0.8181818181818182,
+              "recall": 0.6818181818181818,
+              "f1": 0.743801652892562,
+              "support": 198
+            },
+            "Interruption": {
+              "precision": 0.7182686683564048,
+              "recall": 0.8585411326031228,
+              "f1": 0.7821656050955414,
+              "support": 4291
+            },
+            "Offside": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 253
+            },
+            "Others on the ball": {
+              "precision": 0.6473124461052027,
+              "recall": 0.288459075188933,
+              "f1": 0.39907850434166225,
+              "support": 7807
+            },
+            "Pass": {
+              "precision": 0.7527413281133358,
+              "recall": 0.9250025481602283,
+              "f1": 0.8300285358893685,
+              "support": 49055
+            },
+            "Save attempt": {
+              "precision": 0.9959100204498977,
+              "recall": 0.9347408829174664,
+              "f1": 0.9643564356435643,
+              "support": 521
+            },
+            "Shot": {
+              "precision": 0.5209251101321586,
+              "recall": 0.38580750407830344,
+              "f1": 0.44329896907216493,
+              "support": 1226
+            }
+          }
+        },
+        "selected_epoch": 24,
+        "budget_boundary": true,
+        "learning_rate": 0.0009,
+        "steps": 3192,
+        "parameters": 557705,
+        "seconds": 4722.488340100972,
+        "peak_cuda_bytes": 3503242752
+      },
+      "20260717": {
+        "kind": "backbone",
+        "spec": {
+          "model_id": "hgt_split",
+          "backbone": "hgt_split",
+          "content": false,
+          "gradient_scale": 1.0
+        },
+        "seed": 20260717,
+        "checkpoint": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/03_task_separation/main/hgt_split/seed20260717/best.pt",
+        "initial": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/03_task_separation/main/hgt_split/seed20260717/initial.pt",
+        "predictions": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/03_task_separation/main/hgt_split/seed20260717/validation.parquet",
+        "statistics": "/home/li/football/paper_1/Phase_1/pipeline/runs/england_stage02_20261004_02/03_task_separation/main/hgt_split/seed20260717/validation_statistics.pt",
+        "metrics": {
+          "event_macro_f1": 0.6357292361516821,
+          "event_accuracy": 0.7769349062348412,
+          "event_nll": 0.6093107099627262,
+          "shot_f1": 0.474235807860262,
+          "foul_f1": 0.5223568742164647,
+          "time_mae_seconds": 1.452807150261336,
+          "position_distance_m": 15.296243918779076,
+          "etp_loss": 0.029709172507082122,
+          "team_accuracy": 0.8684913975498241,
+          "team_macro_f1": 0.8654748400922672,
+          "team_ce": 0.2987699210451246,
+          "player_top1": 0.4413687344690949,
+          "player_top3": 0.719469878439186,
+          "player_top5": 0.8259643152969621,
+          "player_mrr": 0.6067657879598244,
+          "player_ce": 1.8396174386975994,
+          "classes": {
+            "Duel": {
+              "precision": 0.8644059454670735,
+              "recall": 0.6553358208955223,
+              "f1": 0.7454900462668195,
+              "support": 26800
+            },
+            "Foul": {
+              "precision": 0.5212677231025855,
+              "recall": 0.5234505862646566,
+              "f1": 0.5223568742164647,
+              "support": 1194
+            },
+            "Free Kick": {
+              "precision": 0.9653007846556234,
+              "recall": 0.998196898665705,
+              "f1": 0.9814732736459534,
+              "support": 5546
+            },
+            "Goalkeeper leaving line": {
+              "precision": 0.7623762376237624,
+              "recall": 0.7777777777777778,
+              "f1": 0.77,
+              "support": 198
+            },
+            "Interruption": {
+              "precision": 0.6342989985693849,
+              "recall": 0.8266138429270566,
+              "f1": 0.7177982394009916,
+              "support": 4291
+            },
+            "Offside": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 253
+            },
+            "Others on the ball": {
+              "precision": 0.6973094170403588,
+              "recall": 0.2390162674522864,
+              "f1": 0.3560049604120958,
+              "support": 7807
+            },
+            "Pass": {
+              "precision": 0.7541434610481111,
+              "recall": 0.9164407297930894,
+              "f1": 0.8274085048818869,
+              "support": 49055
+            },
+            "Save attempt": {
+              "precision": 0.9898580121703854,
+              "recall": 0.9366602687140115,
+              "f1": 0.9625246548323472,
+              "support": 521
+            },
+            "Shot": {
+              "precision": 0.5103383458646616,
+              "recall": 0.4429037520391517,
+              "f1": 0.474235807860262,
+              "support": 1226
+            }
+          }
+        },
+        "selected_epoch": 24,
+        "budget_boundary": true,
+        "learning_rate": 0.0009,
+        "steps": 3192,
+        "parameters": 557705,
+        "seconds": 4750.948529295158,
+        "peak_cuda_bytes": 3504520192
+      }
+    }
+  },
+  "statistical_family": 6,
+  "auto_accept": false
+}

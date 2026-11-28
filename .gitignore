@@ -1,0 +1,12 @@
+# Local copies assembled from the archived data parts.
+onball_participation/results/main.npz
+onball_participation/results/lag.npz
+onball_participation/results/seq2event_transfer/main.npz
+onball_participation/results/seq2event_transfer/lag.npz
+onball_participation/results/seq2event_transfer/*_2026071[567]/266/inputs.npz
+onball_participation/results/action_ownership/*_2026071[567]/88/inputs.npz
+onball_participation/results/action_ownership/*_2026071[567]/199/inputs.npz
+onball_participation/results/player_fragments/main.npz
+onball_participation/results/player_fragments/lag.npz
+scene_regularity_release/data/processed/England_nontest/model/events_in.parquet
+scene_regularity_release/data/processed/England_nontest/model/targets_meta.parquet
