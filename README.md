@@ -2,6 +2,10 @@
 
 给定动作球队和时刻，用此前可见的 Wyscout 事件预测下一名执行者及动作起点的九宫格。当前结果来自英超 2017/18 赛季的 266 场训练和 57 场开发验证比赛。
 
+## 最新开发结果
+
+在 57 场英超开发比赛上，相比长期个人档案，全队共享近期片段让 Seq2Event 的十三类准确率在主视图提高 2.06 个百分点，在两秒延迟视图提高 1.92 个百分点。再按候选人位置组读取历史，两种视图的增益方向不同。下一轮以共享片段版为基线，研究球员在各区域的传球习惯。[正式结果与逐比赛配对区间](onball_participation/results/seq2event_transfer/RESULTS.md)
+
 ## 当前实验
 
 - [研究概要](onball_participation/RESEARCH_OVERVIEW.md)与[实验计划](onball_participation/EXPERIMENT_PLAN.md)说明候选名单、历史可见性、比赛切分和评估方法。
