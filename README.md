@@ -50,7 +50,16 @@ python evaluate_joint.py --runs results/joint_training --first-round results
 python evaluate_events.py --data results --runs results/event13 --events results/event13/inputs/events_in.parquet
 ```
 
-归档包含四个模型、两种视图与三个种子的逐动作开发预测、模型权重、选轮记录及逐场统计。[下一轮实验计划](onball_participation/EXPERIMENT_PLAN.md#普通传球方向的下一轮实验)
+重训最新四组模型时，在已合并上述两种视图的基础上，再解包训练期参与概率、近期片段和非测试比赛表。以下命令从 `onball_participation` 目录运行，在一个新目录中保存单 GPU 重训结果。
+
+```bash
+cat ../archive_parts/seq2event_training/inputs.tar.part-* | tar -xf - -C ..
+model_root=../scene_regularity_release/data/processed/England_nontest
+python build_seq2event.py --model "$model_root/model" --runs results --out results/seq2event_replay
+python run_seq2event_transfer.py --model-root "$model_root" --runs results --out results/seq2event_replay --devices 0
+```
+
+各模型的训练期分支打分矩阵由重训生成。仓库保留了最新实验的权重、开发预测和复算所需输入，前序研究以结果表、汇总统计和训练记录为主。
 
 如需从原始记录重新建表，把 Wyscout 数据放入 `scene_regularity_release/data/raw/`，保持 `events/events_England.json`、`matches/matches_England.json` 和 `entities/{teams,players}.json` 的目录结构。从仓库根目录执行以下命令，再按实验计划建表并检验输入扰动。
 
