@@ -4,6 +4,12 @@
 
 ## 最新开发结果
 
+Unified-LEM 已在 57 场、65,133 个开发动作上完成两种可见条件、三个种子的四组比较。先汇总候选表示再预测的 C 组在主视图的十三类 NLL 为 1.82813，准确率为 34.00%，Macro-F1 为 16.33%。逐候选预测再汇总的 D 组 NLL 为 1.85642。两秒延迟视图也支持 C 组，NLL 较 D 组低 0.01591。[实验协议](onball_participation/LEM_PROTOCOL.md) · [成绩与比赛配对区间](onball_participation/results/lem_transfer/RESULTS.md)
+
+NMSTPP 修正了历史位置组读取对整场候选名单的依赖。重训后，完整模型相对纯基线在全部开发目标上的主视图 NLL 降低 0.12361，两秒延迟视图降低 0.10518。[泄露审计](onball_participation/results/nmstpp_leakage_audit/REPORT.md) · [修正后成绩](onball_participation/results/nmstpp_leakage_audit/refit/RESULTS.md) · [传球方向实验](onball_participation/results/pass_direction_heads/RESULTS.md)
+
+## Seq2Event 开发结果
+
 在 Seq2Event 上，利用预测的球员与区域、个人长期档案和全队共享的近期片段，主视图十三类准确率达到 **36.00%**，两秒延迟视图达到 **34.25%**。表中为三个随机种子的平均值，NLL 越低越好。[完整结果与逐比赛配对区间](onball_participation/results/seq2event_transfer/RESULTS.md) · [预测时点、训练和预定判据](onball_participation/SEQ2EVENT_PROTOCOL.md)
 
 | 模型 | 主视图 NLL | 主视图准确率 | 两秒延迟 NLL | 两秒延迟准确率 |
@@ -13,7 +19,7 @@
 | 长期档案＋全队共享近期片段 | 1.7640 | 36.00% | 1.8304 | 34.25% |
 | 长期档案＋按候选人位置组读取近期片段 | 1.7622 | 36.11% | 1.8312 | 34.22% |
 
-共享片段在两个视图都有收益。改为按位置组读取后，主视图 NLL 再下降 0.00186，延迟视图上升 0.00079。下一轮以共享片段版为基线，研究候选球员在不同区域的传球习惯能否改善前传、回传、横传、原地的区分，并检验它对全部动作预测的影响。[方向诊断与下一轮计划](onball_participation/EXPERIMENT_PLAN.md#普通传球方向的下一轮实验)
+共享片段在两个视图都有收益。改为按位置组读取后，主视图 NLL 再下降 0.00186，延迟视图上升 0.00079。后续实验以共享片段版为基线，研究候选球员在不同区域的传球习惯能否改善前传、回传、横传、原地的区分，并检验它对全部动作预测的影响。[方向诊断与下一轮计划](onball_participation/EXPERIMENT_PLAN.md#普通传球方向的下一轮实验)
 
 ## 当前实验
 
@@ -32,7 +38,14 @@
 
 ## 使用方法
 
-在仓库根目录安装 `scene_regularity_release/requirements.txt` 的依赖和与运行环境匹配的 PyTorch 2.6。复算最新 Seq2Event 开发结果只需 CPU。从仓库根目录解包评分输入后，评分脚本读取 24 份逐动作预测、起点坐标及每个种子的选轮校准记录，生成结果表、逐场统计和配对区间。
+复算 Unified-LEM 的开发成绩只需要已归档的 24 份逐动作概率。从仓库根目录运行以下命令。归档中的概率、标签、动作编号和名单覆盖标记均保留原精度。训练入口与数据准备见[实验协议](onball_participation/LEM_PROTOCOL.md)。
+
+```bash
+cat archive_parts/lem_scoring/predictions.tar.xz.part-* | tar -xJf -
+(cd onball_participation && OPENBLAS_NUM_THREADS=1 python -B score_lem_transfer.py --out results/lem_transfer)
+```
+
+在仓库根目录安装 `scene_regularity_release/requirements.txt` 的依赖和与运行环境匹配的 PyTorch 2.6。复算 Seq2Event 开发结果只需 CPU。从仓库根目录解包评分输入后，评分脚本读取 24 份逐动作预测、起点坐标及每个种子的选轮校准记录，生成结果表、逐场统计和配对区间。
 
 ```bash
 cat archive_parts/seq2event_scoring/inputs.tar.part-* | tar -xf -
@@ -50,7 +63,7 @@ python evaluate_joint.py --runs results/joint_training --first-round results
 python evaluate_events.py --data results --runs results/event13 --events results/event13/inputs/events_in.parquet
 ```
 
-重训最新四组模型时，在已合并上述两种视图的基础上，再解包训练期参与概率、近期片段和非测试比赛表。以下命令从 `onball_participation` 目录运行，在一个新目录中保存单 GPU 重训结果。
+重训 Seq2Event 四组模型时，在已合并上述两种视图的基础上，再解包训练期参与概率、近期片段和非测试比赛表。以下命令从 `onball_participation` 目录运行，在一个新目录中保存单 GPU 重训结果。
 
 ```bash
 cat ../archive_parts/seq2event_training/inputs.tar.part-* | tar -xf - -C ..

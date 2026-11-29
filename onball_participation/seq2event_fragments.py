@@ -8,7 +8,7 @@ import pandas as pd
 import torch
 from torch.nn import functional as F
 
-from build import GROUP_OF, GROUPS
+from build import GROUP_OF, GROUPS, RELEASE
 from build_model_data import history
 from train_seq2event_transfer import arguments, save_json
 from train_fragments import FragmentHead, calibration
@@ -17,17 +17,28 @@ from train_residual_actions import mix, SCHEDULE
 
 
 def step_roles(root, prefix, later, match, actors):
-    hist = pd.read_parquet(root / "model/history.parquet")
+    """Resolve each visible actor from static GK metadata and the frozen training prefix."""
     roles = json.loads((root / "model/summary.json").read_text())["roles"]
     matches = pd.read_parquet(root / "model/matches.parquet")
     m = matches[matches.match_id.isin(np.r_[prefix, later])].copy()
     m["block"] = np.where(m.match_id.isin(prefix), "model_train", "model_validation")
+    players = json.loads((RELEASE / "data/raw/entities/players.json").read_text())
+    goalkeepers = {p["wyId"] for p in players if p["role"]["code2"] == "GK"}
+    # The lookup key is the actor already recorded in the visible fragment. An
+    # eventual entry in this match's candidate table must never determine its presence.
+    by_match = [(mid, np.flatnonzero(match == mid)) for mid in later]
+    pairs = pd.DataFrame(
+        [(mid, pid) for mid, ix in by_match for pid in np.unique(actors[ix])],
+        columns=["match_id", "player_id"],
+    )
     h = history(
-        hist[hist.match_id.isin(later)][["match_id", "player_id"]],
-        pd.read_parquet(root / "player_match.parquet"),
+        pairs,
+        pd.read_parquet(
+            root / "player_match.parquet", filters=[("match_id", "in", list(prefix))]
+        ),
         m,
         roles,
-        set(hist.loc[hist.is_gk, "player_id"]),
+        goalkeepers,
     )
     groups = {
         (r.match_id, r.player_id): GROUPS.index(GROUP_OF[roles[r.prior_role]])
@@ -35,8 +46,7 @@ def step_roles(root, prefix, later, match, actors):
         if r.prior_role >= 0
     }
     out = np.empty_like(actors, dtype=np.uint8)
-    for mid in later:
-        idx = np.flatnonzero(match == mid)
+    for mid, idx in by_match:
         ids, inv = np.unique(actors[idx], return_inverse=True)
         out[idx] = np.array([groups.get((mid, p), 7) for p in ids])[inv].reshape(
             len(idx), 32
@@ -172,7 +182,7 @@ def train_head(d, match, rows, cal, arm, seed, epochs):
     return net, curve
 
 
-def run(a):
+def run(a, *, profile_control=False, fragment_arms=("shared", "role")):
     dest = a.out / f"{a.view}_{a.seed}"
     d, (first, cal, dev), match = load(a)
     assert len(dev) == {"main": 64975, "lag": 64966}[a.view]
@@ -191,7 +201,13 @@ def run(a):
             predicted=final.cpu(),
         )
 
-    for arm in ("A", "B"):
+    for arm in (("A", "Bgroup", "B") if profile_control else ("A", "B")):
+        if arm == "Bgroup":
+            group_logits = []
+            for n in (88, 199, 266):
+                group_logits.append(np.load(dest / str(n) / "Bgroup.npy", mmap_mode="r"))
+            d["logits"], personal_logits = torch.as_tensor(
+                np.concatenate(group_logits), device=a.device), d["logits"]
         curve = []
         for k in range(-32, 33):
             t = 2 ** (k / 32)
@@ -203,9 +219,11 @@ def run(a):
         scaled = probabilities(d, valid, arm, temperature)
         archive(arm, raw, scaled, scaled)
         selection[arm] = dict(temperature=temperature, grid=curve)
+        if arm == "Bgroup":
+            d["logits"] = personal_logits
     base = scaled
     base_cal = probabilities(d, tune, "B", temperature)
-    for arm in ("shared", "role"):
+    for arm in fragment_arms:
         start = time.monotonic()
         selected, curve = train_head(d, match, first, tune, arm, a.seed, 120)
         epoch = min(curve, key=lambda x: x[1])[0]

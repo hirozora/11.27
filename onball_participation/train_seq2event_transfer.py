@@ -49,6 +49,11 @@ class Forecast(nn.Module):
 
 
 class Study(Experiment):
+    forecast = Forecast
+    profile_arms = (("B", True),)
+    spatial_width = 2
+    spatial_name = "xy"
+
     def __init__(self, a):
         super().__init__(a)
         self.dest = a.out / f"{a.view}_{a.seed}"
@@ -114,7 +119,7 @@ class Study(Experiment):
 
     def normalize(self, rows):
         # Use only valid history items in the fitting prefix; accumulate in chunks.
-        sums = self.raw_cont.new_zeros(10, dtype=torch.float64)
+        sums = self.raw_cont.new_zeros(self.raw_cont.shape[-1], dtype=torch.float64)
         squares = torch.zeros_like(sums)
         count = 0
         for i in self.tensor(rows).split(2048):
@@ -178,16 +183,21 @@ class Study(Experiment):
         n = len(block["rows"])
         return float(nll / n), float(5 * ce / n + (se / max(1, coords)) ** 0.5)
 
-    def fit_base(self, rows, block, personal, recipe, epochs, replay=None, audit=False):
-        seed = self.a.seed
-        deterministic(seed)
-        net = Forecast(personal).to(self.device)
+    def loss_weights(self, rows, recipe):
         weight = torch.ones(13, device=self.device)
         if recipe == 0:
             counts = self.y[rows].bincount(minlength=13)
             assert counts.min() > 0
             weight = 1 / counts.float()
             weight /= weight.sum()
+        return weight
+
+    def fit_base(self, rows, block, personal, recipe, epochs, replay=None, audit=False):
+        seed = self.a.seed
+        deterministic(seed)
+        net = self.forecast(personal).to(self.device)
+        weight = self.loss_weights(rows, recipe)
+        if recipe == 0:
             opt = torch.optim.Adam(net.parameters(), lr=RECIPES[0], eps=1e-16)
             scheduler = torch.optim.lr_scheduler.ReduceLROnPlateau(
                 opt, factor=0.1, patience=3
@@ -308,9 +318,12 @@ class Study(Experiment):
             best, ep, recipe = min(
                 (v[1], v[0], r) for r, u in trials.items() for v in u["curve"]
             )
-            start = time.monotonic()
-            _, personal = self.fit_base(inside, tune, True, recipe, 120)
-            personal["seconds"] = time.monotonic() - start
+            profiles = {}
+            for arm, kind in self.profile_arms:
+                start = time.monotonic()
+                _, result = self.fit_base(inside, tune, kind, recipe, 120)
+                result["seconds"] = time.monotonic() - start
+                profiles[arm] = result
             final_norm = self.normalize(full)
             np.savez(
                 folder / "inputs.npz",
@@ -323,7 +336,7 @@ class Study(Experiment):
             )
             for arm, is_person, search in (
                 ("A", False, trials[recipe]),
-                ("B", True, personal),
+                *((arm, kind, profiles[arm]) for arm, kind in self.profile_arms),
             ):
                 ep = min(search["curve"], key=lambda x: (x[1], x[0]))[0]
                 start = time.monotonic()
@@ -343,18 +356,19 @@ class Study(Experiment):
                 scores = np.lib.format.open_memmap(
                     folder / f"{arm}.npy", mode="w+", dtype="float32", shape=shape
                 )
-                coords = np.empty((len(following), 2), np.float32)
+                coords = np.empty((len(following), self.spatial_width), np.float32)
                 for j, i, l, xy in self.outputs(net, block, is_person):
                     scores[j.cpu().numpy()] = l.cpu().numpy()
                     coords[j.cpu().numpy()] = xy.cpu().numpy()
                 scores.flush()
-                np.save(folder / f"{arm}_xy.npy", coords)
+                np.save(folder / f"{arm}_{self.spatial_name}.npy", coords)
             save_json(
                 folder / "selection.json",
                 dict(
                     recipe=recipe,
                     trials=trials,
-                    personal=personal,
+                    personal=profiles["B"],
+                    profile_selection=profiles,
                     refit=meta,
                     fit_norm=norm,
                     refit_norm=final_norm,
@@ -363,10 +377,12 @@ class Study(Experiment):
         save_json(self.dest / "upstream.json", self.ledger)
 
 
-def arguments():
+def arguments(*, participants=False):
     p = argparse.ArgumentParser(description=__doc__)
     for k in ("model-root", "runs", "out"):
         p.add_argument("--" + k, required=True, type=Path)
+    if participants:
+        p.add_argument("--participants", required=True, type=Path)
     p.add_argument("--seed", type=int, required=True)
     p.add_argument("--view", choices=("main", "lag"), required=True)
     p.add_argument("--device", required=True)

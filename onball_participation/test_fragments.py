@@ -1,11 +1,16 @@
+import json
+import tempfile
 import unittest
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
 import torch
 
-from build import VOCAB
+from build import GROUPS, VOCAB
 from build_fragments import fragments
+from event_schema import FINE_ROLES
+from seq2event_fragments import step_roles
 from train_fragments import FragmentHead, calibration
 
 
@@ -81,3 +86,35 @@ class Fragments(unittest.TestCase):
         self.assertAlmostEqual(
             calibration(b, torch.tensor([[0.9, 0.1], [0.3, 0.7]]), y), 0.625, places=5
         )
+
+    def test_recorded_actor_role_is_independent_of_eventual_roster(self):
+        player = 91000001
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            model = root / "model"
+            model.mkdir()
+            (model / "summary.json").write_text(json.dumps({"roles": FINE_ROLES}))
+            pd.DataFrame({"match_id": [10, 20], "date": [1, 2]}).to_parquet(
+                model / "matches.parquet"
+            )
+            # The player's later full-match position differs from his historical CB role.
+            pd.DataFrame(
+                dict(
+                    match_id=[10, 20],
+                    player_id=[player, player],
+                    n_events=[20, 80],
+                    dx=[-20.0, 20.0],
+                    mean_x=[20.0, 80.0],
+                    mean_y=[50.0, 50.0],
+                )
+            ).to_parquet(root / "player_match.parquet")
+            observed = np.zeros((1, 32), dtype=int)
+            observed[0, -1] = player
+            expected = np.full((1, 32), 7)
+            expected[0, -1] = GROUPS.index("CB")
+            for eventual_candidate in (player + 1, player):
+                pd.DataFrame(
+                    dict(match_id=[20], player_id=[eventual_candidate], is_gk=[False])
+                ).to_parquet(model / "history.parquet")
+                actual = step_roles(root, [10], [20], np.array([20]), observed)
+                np.testing.assert_array_equal(actual, expected)
