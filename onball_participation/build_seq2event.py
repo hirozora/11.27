@@ -10,7 +10,7 @@ from actor_native_inputs import initial_action, SEQ_ACTION
 UNKNOWN = 7
 
 
-def native_window(stream, queries, team, lag):
+def native_window(stream, queries, team, lag, windows=None):
     times = (stream.period * 10000 + stream.sec).to_numpy()
     assert np.all(times[1:] >= times[:-1])
     own = stream.team_id.to_numpy() == team
@@ -64,6 +64,15 @@ def native_window(stream, queries, team, lag):
             )
             history.append((ids[j], code[j], features))
         return j, x, y
+
+    if windows is not None:
+        for q, window in zip(queries.itertuples(), windows, strict=True):
+            history = []
+            tail = None
+            for j in window[window >= 0]:
+                tail = append(j, tail, history)
+            yield q.Index, history[-40:]
+        return
 
     cursor, state, history = 0, None, []
     for row in queries.sort_values(["period", "sec"], kind="stable").itertuples():

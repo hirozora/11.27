@@ -34,24 +34,3 @@ python -Bu run_lem_transfer.py --model-root ../scene_regularity_release/data/pro
 ```
 
 每组保存预训练与事件权重、选轮曲线、温度搜索、按事件编号排列的原始和校准概率。评分生成 RESULTS.md、summary.json 和逐比赛统计，封存测试不参与此流程。
-
-## 从 GitHub 归档准备训练输入
-
-按仓库首页合并两个主视图，并解包 Seq2Event 的 scoring 和 training 分片。将 Wyscout 的 matches/matches_England.json 和 entities/players.json 放在 scene_regularity_release/data/raw 下对应的位置。三个时间前缀的参与模型权重随仓库保存。266 场的核对表来自 scoring 分片，88 和 199 场的核对表可从 training 分片恢复。以下命令从 onball_participation 目录运行。
-
-```python
-from pathlib import Path
-import numpy as np
-
-root = Path("results")
-for view in ("main", "lag"):
-    with np.load(root / f"{view}.npz") as data:
-        matches = data["match"]
-    for seed in (20260715, 20260716, 20260717):
-        for n in (88, 199):
-            rel = Path(f"{view}_{seed}") / str(n) / "inputs.npz"
-            with np.load(root / "action_ownership" / rel) as src:
-                dest = root / "seq2event_transfer" / rel
-                dest.parent.mkdir(parents=True, exist_ok=True)
-                np.savez(dest, match=matches[src["rows"]], **dict(src))
-```

@@ -1,8 +1,16 @@
 # 足球事件流中的球员有球参与预测
 
-给定动作球队和时刻，用此前可见的 Wyscout 事件预测下一名执行者、动作起点的九宫格和下一动作的十三类概率。当前结果来自英超 2017/18 赛季的 266 场训练和 57 场开发验证比赛。
+用预测时刻已可见的 Wyscout 记录，预测指定球队下一次有球动作。当前正式实验同时估计等待时间、执行者、起点九区和动作十三类。当前结果来自英超 2017/18 赛季的 266 场训练和 57 场开发验证比赛。
 
-## 最新开发结果
+## 未知下一动作时刻的开发实验
+
+在本队一次有球动作发生两秒后发起预测，给定球队和查询时刻。57 场开发比赛产生 61,803 条可评分查询。原生历史主视图上，当前球员感知组合的 NLL 为 1.92436、准确率为 31.52%、Macro-F1 为 8.00%。球员增强版 Seq2Event 的对应成绩为 1.91737、31.54%、9.42%。正式运行在开发集评分后结束，最后 57 场留给定型版本。[正式协议与复现入口](onball_participation/FORMAL_PLAYER_PROTOCOL.md) · [六个基线及机制对照](onball_participation/results/formal/development.json) · [时间和参与预测](onball_participation/results/formal/participation_time.json) · [输入可见性审计](onball_participation/results/formal/audit.json)
+
+固定当前模型，在开发集回放中先把各候选球员和区域的动作分数转成概率再加权，Macro-F1 升至 9.25%，NLL 升至 1.93365。此结果来自同一检查点上改变汇总顺序。序列与图编码器的小规模选型另有独立结果。[传中、突破、解围的分支诊断](onball_participation/results/formal/BRANCH_POOLING.md) · [编码器选型结果](onball_participation/results/encoder_pilot/RESULTS.md)
+
+本次发布包含实验脚本、测试与汇总结果。重放逐候选打分需要正式协议生成的检查点、参与概率和开发输入。
+
+## 已知下一动作时刻的开发实验
 
 Unified-LEM 已在 57 场、65,133 个开发动作上完成两种可见条件、三个种子的四组比较。先汇总候选表示再预测的 C 组在主视图的十三类 NLL 为 1.82813，准确率为 34.00%，Macro-F1 为 16.33%。逐候选预测再汇总的 D 组 NLL 为 1.85642。两秒延迟视图也支持 C 组，NLL 较 D 组低 0.01591。[实验协议](onball_participation/LEM_PROTOCOL.md) · [成绩与比赛配对区间](onball_participation/results/lem_transfer/RESULTS.md)
 

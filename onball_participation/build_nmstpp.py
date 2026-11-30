@@ -17,7 +17,7 @@ def zones(xy):
     return ((xy[:, None] - CENTERS) ** 2).sum(-1).argmin(1)
 
 
-def native_window(events, queries, team, lag):
+def native_window(events, queries, team, lag, windows=None):
     period = events.period.to_numpy()
     sec = events.sec.to_numpy()
     stamp = period * 10000 + sec
@@ -68,6 +68,18 @@ def native_window(events, queries, team, lag):
         features = (gap, np.hypot(dy * 1.05, dx * 0.68), dx, dy, *goal[area[j]])
         history.append((ids[j], codes[j], area[j], features))
         return j
+
+    if windows is not None:
+        for q, window in zip(queries.itertuples(), windows, strict=True):
+            history.clear()
+            tail = None
+            for j in window[window >= 0]:
+                tail = append(j, tail)
+            known = tail is not None
+            yield q.Index, history[-40:], (q.period, q.sec / 3600,
+                min(60., q.sec - sec[tail]) / 60 if known else 0.,
+                float(known and own[tail]), float(known))
+        return
 
     cursor, last = 0, None
     for q in queries.sort_values(["period", "sec"], kind="stable").itertuples():

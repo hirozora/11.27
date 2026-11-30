@@ -1,0 +1,27 @@
+{
+  "matches": [
+    2499719,
+    2499804,
+    2499800,
+    2499915,
+    2499911,
+    2499982,
+    2499981,
+    2500040
+  ],
+  "truncated_replays": 384,
+  "forward_arms": [
+    "player",
+    "role",
+    "constant",
+    "anonymous",
+    "pilot",
+    "uniform",
+    "seq",
+    "seq_person",
+    "nm",
+    "nm_person",
+    "lem",
+    "lem_person"
+  ]
+}
