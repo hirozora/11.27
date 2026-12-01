@@ -2,7 +2,17 @@
 
 用预测时刻已可见的 Wyscout 记录，预测指定球队下一次有球动作。当前正式实验同时估计等待时间、执行者、起点九区和动作十三类。当前结果来自英超 2017/18 赛季的 266 场训练和 57 场开发验证比赛。
 
-## 未知下一动作时刻的开发实验
+## 球员感知联合模型与细粒度动作
+
+在相同的 32 条可见历史下，使用精细历史起点的联合模型在 57 场开发集主视图上取得 NLL 1.90663、准确率 31.60%、Macro-F1 10.09%。同条件的球员增强 Seq2Event 分别为 1.91901、31.46%、9.26%。这些数值来自按 Top-1 选型的开发比较。最终 57 场仍封存。[联合与分步打分](onball_participation/results/structured_dev/RESULTS.md) · [精细坐标与六个基线](onball_participation/results/structured_space_dev/RESULTS.md)
+
+随后的研究限于内部 67 场，检查了个人空间档案、传球长短、夺回球权与连续传递，以及历史事件间的空间关系。个人空间档案改善了有球位置判断，但冻结模型后的十三类 NLL 仅降低 0.000026，按比赛配对的 95% 区间跨零。[空间关系](onball_participation/results/structured_relation_internal/RESULTS.md) · [方向信号](onball_participation/results/pass_signal_internal/RESULTS.md) · [冻结回放](onball_participation/results/pass_space_replay_internal/RESULTS.md) · [球权局面与长短](onball_participation/results/pass_phase_length_internal/RESULTS.md)
+
+十九类实验把传球方向与长短等细类直接作为预测目标，保存了两种可见条件下的成绩、混淆矩阵和旧错误流向。主视图中，从粗历史换为细历史，Macro-F1 从 7.03% 升至 7.18%，NLL 从 2.38585 升至 2.39199。后续拟探索用 LLM 根据可见历史与球员参与顺序提出动作子类，再用真实传球方向和有球起点检验预测价值。LLM 标注尚处于研究设想阶段。[十九类词表和结果](onball_participation/results/fine_targets_internal) · [原生标签诊断](onball_participation/results/event_marks_internal)
+
+发布内容包括训练与评分脚本、选型记录、汇总表和已有的逐场配对统计。复算十九类实验需先按实验计划生成正式输入和空间关系回放的逐查询概率，然后建立空输出目录，在 `onball_participation` 中运行 `probe_fine_targets.py --help` 查看五个路径参数。[实验计划](onball_participation/EXPERIMENT_PLAN.md) · [传球局面复算命令](onball_participation/PASS_PHASE_LENGTH.md)
+
+## 未知下一动作时刻的早期开发实验
 
 在本队一次有球动作发生两秒后发起预测，给定球队和查询时刻。57 场开发比赛产生 61,803 条可评分查询。原生历史主视图上，当前球员感知组合的 NLL 为 1.92436、准确率为 31.52%、Macro-F1 为 8.00%。球员增强版 Seq2Event 的对应成绩为 1.91737、31.54%、9.42%。正式运行在开发集评分后结束，最后 57 场留给定型版本。[正式协议与复现入口](onball_participation/FORMAL_PLAYER_PROTOCOL.md) · [六个基线及机制对照](onball_participation/results/formal/development.json) · [时间和参与预测](onball_participation/results/formal/participation_time.json) · [输入可见性审计](onball_participation/results/formal/audit.json)
 

@@ -1,0 +1,20 @@
+leaf,parent
+forward_le12,simple_pass_forward
+forward_gt12,simple_pass_forward
+High pass,long_pass
+Launch,long_pass
+cross,cross
+through_ball,through_ball
+head_pass,head_pass
+carry,carry
+take_on,take_on
+shot,shot
+clearance_unmarked,clearance
+clearance_interception,clearance
+touch_unmarked,touch
+touch_interception,touch
+backward_le12,simple_pass_backward
+backward_gt12,simple_pass_backward
+lateral_le12,simple_pass_lateral
+lateral_gt12,simple_pass_lateral
+simple_pass_stationary,simple_pass_stationary

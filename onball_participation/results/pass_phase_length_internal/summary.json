@@ -1,0 +1,5766 @@
+{
+  "main": {
+    "all": {
+      "scores": {
+        "baseline": [
+          1.9150802408279295,
+          0.3138452024956621,
+          0.1013502870443793,
+          0.9731711849992667,
+          1.3679880613331739
+        ],
+        "role": [
+          1.915317285349233,
+          0.3135729316646362,
+          0.10105425882651298,
+          0.9735928413605527,
+          1.3679880613331739
+        ],
+        "personal_length": [
+          1.9153171957547572,
+          0.31359139070402775,
+          0.10106639914393419,
+          0.9735926819893069,
+          1.3679880613331739
+        ],
+        "personal": [
+          1.9152323999455116,
+          0.31362369402296303,
+          0.10123640038939923,
+          0.9734418466433469,
+          1.3679880613331739
+        ],
+        "role_direct": [
+          1.9153462678474247,
+          0.3135913907040278,
+          0.10112717730973053,
+          0.9736443956199031,
+          1.3679880613331739
+        ],
+        "personal_direct": [
+          1.9152544306196526,
+          0.3135775464244841,
+          0.10125496860940725,
+          0.9734810349521251,
+          1.3679880613331739
+        ]
+      },
+      "pairs": {
+        "role-baseline": {
+          "metrics": {
+            "nll13": {
+              "value": -0.00023704452130357545,
+              "ci": [
+                -0.0004540418675235247,
+                -8.20466177295923e-06
+              ]
+            },
+            "top1": {
+              "value": -0.00027227083102593364,
+              "ci": [
+                -0.000578575263887883,
+                3.219676588833841e-05
+              ]
+            },
+            "macro_f1": {
+              "value": -0.00029602821786632594,
+              "ci": [
+                -0.0005858898803967272,
+                -1.1010674184874563e-06
+              ]
+            },
+            "direction_nll": {
+              "value": -0.0004216563612859936,
+              "ci": [
+                -0.0008105913624221501,
+                -1.4393113098826294e-05
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -2.220446049250313e-16,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.00017997588323148328,
+            "ci": [
+              -0.0007113177679525521,
+              0.001059191405907663
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0008098914745424111,
+            "ci": [
+              0.000408033974831618,
+              0.0012670997157175244
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0008638842395119047,
+            "ci": [
+              0.0004549700269762658,
+              0.0013231773511400977
+            ]
+          },
+          "flow": [
+            {
+              "actual": 11774.0,
+              "correct_old": 66.33333333333334,
+              "correct_new": 82.33333333333333,
+              "as_lateral_old": 10127.333333333336,
+              "as_lateral_new": 10115.333333333338,
+              "lateral_to_correct": 22.66666666666666,
+              "lateral_to_other_wrong": 29.666666666666668,
+              "correct_to_lateral": 7.666666666666664,
+              "true_lateral_lost_to_direction": 29.333333333333336
+            },
+            {
+              "actual": 6747.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 5846.666666666668,
+              "as_lateral_new": 5855.333333333332,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 18.666666666666668,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal_length-role": {
+          "metrics": {
+            "nll13": {
+              "value": 8.959447583833935e-08,
+              "ci": [
+                -9.427762542663087e-06,
+                9.627991596755645e-06
+              ]
+            },
+            "top1": {
+              "value": 1.8459039391571785e-05,
+              "ci": [
+                -1.3876843044254017e-05,
+                5.4683841975000644e-05
+              ]
+            },
+            "macro_f1": {
+              "value": 1.2140317421208136e-05,
+              "ci": [
+                -1.9015280615478425e-05,
+                4.351716843374667e-05
+              ]
+            },
+            "direction_nll": {
+              "value": 1.5937124575593486e-07,
+              "ci": [
+                -1.680280927235378e-05,
+                1.7190843947062492e-05
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -2.220446049250313e-16,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 1.7997588323197434e-05,
+            "ci": [
+              -9.275323638776621e-05,
+              0.00014155840775004986
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0,
+            "ci": [
+              -7.233433295010618e-05,
+              7.222041671180442e-05
+            ]
+          },
+          "fb_exact_gain": {
+            "value": -1.799758832316444e-05,
+            "ci": [
+              -9.303203977640251e-05,
+              5.589425927868313e-05
+            ]
+          },
+          "flow": [
+            {
+              "actual": 11774.0,
+              "correct_old": 82.33333333333333,
+              "correct_new": 82.0,
+              "as_lateral_old": 10115.333333333338,
+              "as_lateral_new": 10115.66666666667,
+              "lateral_to_correct": 0.6666666666666666,
+              "lateral_to_other_wrong": 0.6666666666666666,
+              "correct_to_lateral": 0.6666666666666666,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 6747.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 5855.333333333332,
+              "as_lateral_new": 5854.666666666666,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.6666666666666666,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-personal_length": {
+          "metrics": {
+            "nll13": {
+              "value": 8.479580924558583e-05,
+              "ci": [
+                1.8135892148929414e-05,
+                0.00014773862444139585
+              ]
+            },
+            "top1": {
+              "value": 3.230331893527838e-05,
+              "ci": [
+                -6.436968519059893e-05,
+                0.00012328834692985622
+              ]
+            },
+            "macro_f1": {
+              "value": 0.00017000124546504014,
+              "ci": [
+                8.144958421471282e-05,
+                0.00026229222857624096
+              ]
+            },
+            "direction_nll": {
+              "value": 0.0001508353459600542,
+              "ci": [
+                3.233302620455903e-05,
+                0.0002622511043810616
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0004679372964023476,
+            "ci": [
+              0.00018200937451207634,
+              0.0007669046765677543
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0003599517664632939,
+            "ci": [
+              0.0001616342331219733,
+              0.0005804674676042975
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.00037794935478645936,
+            "ci": [
+              0.00016671066101162665,
+              0.0006012219410002629
+            ]
+          },
+          "flow": [
+            {
+              "actual": 11774.0,
+              "correct_old": 82.0,
+              "correct_new": 89.00000000000001,
+              "as_lateral_old": 10115.66666666667,
+              "as_lateral_new": 10108.333333333336,
+              "lateral_to_correct": 8.333333333333332,
+              "lateral_to_other_wrong": 4.333333333333333,
+              "correct_to_lateral": 1.6666666666666665,
+              "true_lateral_lost_to_direction": 6.666666666666667
+            },
+            {
+              "actual": 6747.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 5854.666666666666,
+              "as_lateral_new": 5853.333333333333,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 3.333333333333333,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-role": {
+          "metrics": {
+            "nll13": {
+              "value": 8.488540372142417e-05,
+              "ci": [
+                1.561890251090548e-05,
+                0.00014899640710652195
+              ]
+            },
+            "top1": {
+              "value": 5.0762358326850165e-05,
+              "ci": [
+                -4.1411698038168467e-05,
+                0.00013788017831742176
+              ]
+            },
+            "macro_f1": {
+              "value": 0.00018214156288624828,
+              "ci": [
+                8.910129319437098e-05,
+                0.00028284071791269893
+              ]
+            },
+            "direction_nll": {
+              "value": 0.00015099471720581015,
+              "ci": [
+                2.7427361777765392e-05,
+                0.0002645243812967962
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.000485934884725545,
+            "ci": [
+              0.00016829043781397093,
+              0.0008099789405473519
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.00035995176646329383,
+            "ci": [
+              0.00017888880253449804,
+              0.0005620299737399606
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0003599517664632949,
+            "ci": [
+              0.00017133618009768545,
+              0.0005700209425294119
+            ]
+          },
+          "flow": [
+            {
+              "actual": 11774.0,
+              "correct_old": 82.33333333333333,
+              "correct_new": 89.00000000000001,
+              "as_lateral_old": 10115.333333333338,
+              "as_lateral_new": 10108.333333333336,
+              "lateral_to_correct": 7.999999999999998,
+              "lateral_to_other_wrong": 4.333333333333333,
+              "correct_to_lateral": 1.3333333333333333,
+              "true_lateral_lost_to_direction": 6.333333333333334
+            },
+            {
+              "actual": 6747.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 5855.333333333332,
+              "as_lateral_new": 5853.333333333333,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 3.9999999999999996,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-baseline": {
+          "metrics": {
+            "nll13": {
+              "value": -0.00015215911758215128,
+              "ci": [
+                -0.0003816362667744988,
+                9.106578530156948e-05
+              ]
+            },
+            "top1": {
+              "value": -0.00022150847269908347,
+              "ci": [
+                -0.0005143973826832835,
+                7.454148555134099e-05
+              ]
+            },
+            "macro_f1": {
+              "value": -0.00011388665498007766,
+              "ci": [
+                -0.0003870752622786553,
+                0.00016132985105505443
+              ]
+            },
+            "direction_nll": {
+              "value": -0.00027066164408018345,
+              "ci": [
+                -0.0006807544798479836,
+                0.00016218360159301606
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0006659107679570283,
+            "ci": [
+              -0.00030345912773742546,
+              0.0016136361769843548
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0011698432410057048,
+            "ci": [
+              0.0007307728102680852,
+              0.0016640316466995787
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0012238360059751996,
+            "ci": [
+              0.000782910749273296,
+              0.0017163703522508717
+            ]
+          },
+          "flow": [
+            {
+              "actual": 11774.0,
+              "correct_old": 66.33333333333334,
+              "correct_new": 89.00000000000001,
+              "as_lateral_old": 10127.333333333336,
+              "as_lateral_new": 10108.333333333336,
+              "lateral_to_correct": 27.333333333333325,
+              "lateral_to_other_wrong": 30.33333333333333,
+              "correct_to_lateral": 5.666666666666666,
+              "true_lateral_lost_to_direction": 32.666666666666664
+            },
+            {
+              "actual": 6747.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 5846.666666666668,
+              "as_lateral_new": 5853.333333333333,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 19.666666666666668,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal_direct-role_direct": {
+          "metrics": {
+            "nll13": {
+              "value": 9.183722777206249e-05,
+              "ci": [
+                8.014356375646295e-06,
+                0.00017391878022866012
+              ]
+            },
+            "top1": {
+              "value": -1.3844279543706595e-05,
+              "ci": [
+                -0.00011204077739574437,
+                8.572581747914724e-05
+              ]
+            },
+            "macro_f1": {
+              "value": 0.0001277912996767161,
+              "ci": [
+                2.2685658244728588e-05,
+                0.00023396723332571586
+              ]
+            },
+            "direction_nll": {
+              "value": 0.00016336066777800085,
+              "ci": [
+                1.4519037406968149e-05,
+                0.0003081242065284151
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                4.440892098500626e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0005759228263413357,
+            "ci": [
+              0.00022335224602693126,
+              0.0009418916291375155
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0003779493547864587,
+            "ci": [
+              0.00016400522649099756,
+              0.000616724814768452
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.00037794935478645936,
+            "ci": [
+              0.00014624013316509037,
+              0.0006444090817945171
+            ]
+          },
+          "flow": [
+            {
+              "actual": 11774.0,
+              "correct_old": 86.99999999999999,
+              "correct_new": 94.0,
+              "as_lateral_old": 10112.333333333336,
+              "as_lateral_new": 10104.666666666668,
+              "lateral_to_correct": 8.666666666666668,
+              "lateral_to_other_wrong": 5.999999999999999,
+              "correct_to_lateral": 1.6666666666666665,
+              "true_lateral_lost_to_direction": 7.0
+            },
+            {
+              "actual": 6747.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 5854.666666666666,
+              "as_lateral_new": 5851.666666666667,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 4.666666666666666,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "role-role_direct": {
+          "metrics": {
+            "nll13": {
+              "value": 2.8982498191609807e-05,
+              "ci": [
+                1.071869873897624e-05,
+                4.718466326563142e-05
+              ]
+            },
+            "top1": {
+              "value": -1.8459039391627297e-05,
+              "ci": [
+                -9.549556787433744e-05,
+                5.904071781683978e-05
+              ]
+            },
+            "macro_f1": {
+              "value": -7.291848321755445e-05,
+              "ci": [
+                -0.00014569389438664134,
+                -2.117866369852691e-06
+              ]
+            },
+            "direction_nll": {
+              "value": 5.1554259350439224e-05,
+              "ci": [
+                1.895902988731657e-05,
+                8.426073889520047e-05
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -2.220446049250313e-16,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": -0.00019797347155497535,
+            "ci": [
+              -0.00046710691523167523,
+              7.178502896792972e-05
+            ]
+          },
+          "fb_net_rescue": {
+            "value": -0.00021597105987797633,
+            "ci": [
+              -0.0003731359107769043,
+              -7.278785211900793e-05
+            ]
+          },
+          "fb_exact_gain": {
+            "value": -0.00025196623652430525,
+            "ci": [
+              -0.0004138219220887281,
+              -0.00010702971335900298
+            ]
+          },
+          "flow": [
+            {
+              "actual": 11774.0,
+              "correct_old": 86.99999999999999,
+              "correct_new": 82.33333333333333,
+              "as_lateral_old": 10112.333333333336,
+              "as_lateral_new": 10115.333333333338,
+              "lateral_to_correct": 0.3333333333333333,
+              "lateral_to_other_wrong": 4.0,
+              "correct_to_lateral": 4.333333333333333,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 6747.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 5854.666666666666,
+              "as_lateral_new": 5855.333333333332,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 1.6666666666666665,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-personal_direct": {
+          "metrics": {
+            "nll13": {
+              "value": 2.2030674140971485e-05,
+              "ci": [
+                -1.1291109615629845e-05,
+                5.5166773430387335e-05
+              ]
+            },
+            "top1": {
+              "value": 4.6147598478929464e-05,
+              "ci": [
+                -5.340749469288502e-05,
+                0.00014462883734863566
+              ]
+            },
+            "macro_f1": {
+              "value": -1.8568220008022274e-05,
+              "ci": [
+                -0.00010339915313550482,
+                6.355487271752362e-05
+              ]
+            },
+            "direction_nll": {
+              "value": 3.9188308778248526e-05,
+              "ci": [
+                -2.014618602834972e-05,
+                9.858501954271847e-05
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -2.220446049250313e-16,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": -0.0002879614131707661,
+            "ci": [
+              -0.0006132784583100377,
+              3.5027712062524174e-05
+            ]
+          },
+          "fb_net_rescue": {
+            "value": -0.00023396864820114104,
+            "ci": [
+              -0.00040985401825954,
+              -7.22123983478497e-05
+            ]
+          },
+          "fb_exact_gain": {
+            "value": -0.0002699638248474697,
+            "ci": [
+              -0.00045894970742578034,
+              -9.326057149954898e-05
+            ]
+          },
+          "flow": [
+            {
+              "actual": 11774.0,
+              "correct_old": 94.0,
+              "correct_new": 89.00000000000001,
+              "as_lateral_old": 10104.666666666668,
+              "as_lateral_new": 10108.333333333336,
+              "lateral_to_correct": 1.0,
+              "lateral_to_other_wrong": 4.0,
+              "correct_to_lateral": 5.333333333333333,
+              "true_lateral_lost_to_direction": 1.0
+            },
+            {
+              "actual": 6747.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 5851.666666666667,
+              "as_lateral_new": 5853.333333333333,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 2.333333333333333,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "unknown": {
+      "scores": {
+        "baseline": [
+          1.9682723643145712,
+          0.2956039000879664,
+          0.09544294992980334,
+          0.9898492894649857,
+          1.4352293133736662
+        ],
+        "role": [
+          1.9682723643145712,
+          0.2956039000879664,
+          0.09544294992980334,
+          0.9898492894649857,
+          1.4352293133736662
+        ],
+        "personal_length": [
+          1.9682723643145712,
+          0.2956039000879664,
+          0.09544294992980334,
+          0.9898492894649857,
+          1.4352293133736662
+        ],
+        "personal": [
+          1.9682723643145712,
+          0.2956039000879664,
+          0.09544294992980334,
+          0.9898492894649857,
+          1.4352293133736662
+        ],
+        "role_direct": [
+          1.9682723643145712,
+          0.2956039000879664,
+          0.09544294992980334,
+          0.9898492894649857,
+          1.4352293133736662
+        ],
+        "personal_direct": [
+          1.9682723643145712,
+          0.2956039000879664,
+          0.09544294992980334,
+          0.9898492894649857,
+          1.4352293133736662
+        ]
+      },
+      "pairs": {
+        "role-baseline": {
+          "metrics": {
+            "nll13": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                2.220446049250313e-16
+              ]
+            },
+            "top1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "macro_f1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "direction_nll": {
+              "value": -0.0,
+              "ci": [
+                -2.220446049250313e-16,
+                1.1102230246251565e-16
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "flow": [
+            {
+              "actual": 7010.0,
+              "correct_old": 39.33333333333333,
+              "correct_new": 39.33333333333333,
+              "as_lateral_old": 5971.666666666666,
+              "as_lateral_new": 5971.666666666666,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 4313.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 3702.999999999999,
+              "as_lateral_new": 3702.999999999999,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal_length-role": {
+          "metrics": {
+            "nll13": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            },
+            "top1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "macro_f1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "direction_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "flow": [
+            {
+              "actual": 7010.0,
+              "correct_old": 39.33333333333333,
+              "correct_new": 39.33333333333333,
+              "as_lateral_old": 5971.666666666666,
+              "as_lateral_new": 5971.666666666666,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 4313.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 3702.999999999999,
+              "as_lateral_new": 3702.999999999999,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-personal_length": {
+          "metrics": {
+            "nll13": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            },
+            "top1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "macro_f1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "direction_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "flow": [
+            {
+              "actual": 7010.0,
+              "correct_old": 39.33333333333333,
+              "correct_new": 39.33333333333333,
+              "as_lateral_old": 5971.666666666666,
+              "as_lateral_new": 5971.666666666666,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 4313.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 3702.999999999999,
+              "as_lateral_new": 3702.999999999999,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-role": {
+          "metrics": {
+            "nll13": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            },
+            "top1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "macro_f1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "direction_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "flow": [
+            {
+              "actual": 7010.0,
+              "correct_old": 39.33333333333333,
+              "correct_new": 39.33333333333333,
+              "as_lateral_old": 5971.666666666666,
+              "as_lateral_new": 5971.666666666666,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 4313.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 3702.999999999999,
+              "as_lateral_new": 3702.999999999999,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-baseline": {
+          "metrics": {
+            "nll13": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                2.220446049250313e-16
+              ]
+            },
+            "top1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "macro_f1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "direction_nll": {
+              "value": -0.0,
+              "ci": [
+                -2.220446049250313e-16,
+                1.1102230246251565e-16
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "flow": [
+            {
+              "actual": 7010.0,
+              "correct_old": 39.33333333333333,
+              "correct_new": 39.33333333333333,
+              "as_lateral_old": 5971.666666666666,
+              "as_lateral_new": 5971.666666666666,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 4313.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 3702.999999999999,
+              "as_lateral_new": 3702.999999999999,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal_direct-role_direct": {
+          "metrics": {
+            "nll13": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            },
+            "top1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "macro_f1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "direction_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "flow": [
+            {
+              "actual": 7010.0,
+              "correct_old": 39.33333333333333,
+              "correct_new": 39.33333333333333,
+              "as_lateral_old": 5971.666666666666,
+              "as_lateral_new": 5971.666666666666,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 4313.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 3702.999999999999,
+              "as_lateral_new": 3702.999999999999,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "role-role_direct": {
+          "metrics": {
+            "nll13": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            },
+            "top1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "macro_f1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "direction_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "flow": [
+            {
+              "actual": 7010.0,
+              "correct_old": 39.33333333333333,
+              "correct_new": 39.33333333333333,
+              "as_lateral_old": 5971.666666666666,
+              "as_lateral_new": 5971.666666666666,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 4313.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 3702.999999999999,
+              "as_lateral_new": 3702.999999999999,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-personal_direct": {
+          "metrics": {
+            "nll13": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            },
+            "top1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "macro_f1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "direction_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "flow": [
+            {
+              "actual": 7010.0,
+              "correct_old": 39.33333333333333,
+              "correct_new": 39.33333333333333,
+              "as_lateral_old": 5971.666666666666,
+              "as_lateral_new": 5971.666666666666,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 4313.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 3702.999999999999,
+              "as_lateral_new": 3702.999999999999,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "regain": {
+      "scores": {
+        "baseline": [
+          2.077526106489914,
+          0.21352549889135256,
+          0.09119455489375637,
+          1.0146892940766248,
+          1.6950489889887475
+        ],
+        "role": [
+          2.0773832670260153,
+          0.20931263858093127,
+          0.09683070424855765,
+          1.0143103493812222,
+          1.6950489889887475
+        ],
+        "personal_length": [
+          2.077373636081696,
+          0.20938654841093865,
+          0.09688126451537804,
+          1.0142847990524702,
+          1.6950489889887475
+        ],
+        "personal": [
+          2.077272453939015,
+          0.20960827790096084,
+          0.09711829409319887,
+          1.0140163687798263,
+          1.6950489889887475
+        ],
+        "role_direct": [
+          2.07749388873182,
+          0.20953436807095346,
+          0.09795796191273552,
+          1.0146038222595635,
+          1.6950489889887475
+        ],
+        "personal_direct": [
+          2.0773340102572266,
+          0.20894308943089432,
+          0.09774111351870014,
+          1.014179674071084,
+          1.6950489889887475
+        ]
+      },
+      "pairs": {
+        "role-baseline": {
+          "metrics": {
+            "nll13": {
+              "value": 0.00014283946389870295,
+              "ci": [
+                -0.0016771573494506308,
+                0.0019334913945150069
+              ]
+            },
+            "top1": {
+              "value": -0.004212860310421285,
+              "ci": [
+                -0.007870614600587193,
+                -0.00044050684518938014
+              ]
+            },
+            "macro_f1": {
+              "value": 0.005636149354801279,
+              "ci": [
+                0.0035694773781836673,
+                0.007877487443116903
+              ]
+            },
+            "direction_nll": {
+              "value": 0.00037894469540256104,
+              "ci": [
+                -0.004445592948868293,
+                0.005170425446396092
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -2.220446049250313e-16,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.07904548844146142,
+            "ci": [
+              0.06620331392898925,
+              0.09220673368748596
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.025354213273676353,
+            "ci": [
+              0.017145078605604918,
+              0.0346722456841237
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.02647278150633855,
+            "ci": [
+              0.018216525313093663,
+              0.03585844166711788
+            ]
+          },
+          "flow": [
+            {
+              "actual": 626.0,
+              "correct_old": 4.333333333333333,
+              "correct_new": 27.999999999999996,
+              "as_lateral_old": 337.6666666666666,
+              "as_lateral_new": 285.3333333333334,
+              "lateral_to_correct": 22.66666666666666,
+              "lateral_to_other_wrong": 29.666666666666668,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 29.333333333333336
+            },
+            {
+              "actual": 268.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 166.0,
+              "as_lateral_new": 147.66666666666669,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 18.333333333333336,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal_length-role": {
+          "metrics": {
+            "nll13": {
+              "value": 9.630944319383161e-06,
+              "ci": [
+                -1.9461362103945223e-05,
+                3.767904435756364e-05
+              ]
+            },
+            "top1": {
+              "value": 7.390983000737927e-05,
+              "ci": [
+                -0.0003637481373207213,
+                0.0005217738130549632
+              ]
+            },
+            "macro_f1": {
+              "value": 5.0560266820390276e-05,
+              "ci": [
+                -0.00023921238299902495,
+                0.0003552244763537834
+              ]
+            },
+            "direction_nll": {
+              "value": 2.555032875206642e-05,
+              "ci": [
+                -5.127879785009337e-05,
+                0.0001010222028391683
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -2.220446049250313e-16,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0011185682326621924,
+            "ci": [
+              0.0,
+              0.002500960260178796
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0003728560775540641,
+            "ci": [
+              0.0,
+              0.0011627906976744186
+            ]
+          },
+          "fb_exact_gain": {
+            "value": -3.973952660850672e-18,
+            "ci": [
+              -0.0010869565217391304,
+              0.0011160714285714285
+            ]
+          },
+          "flow": [
+            {
+              "actual": 626.0,
+              "correct_old": 27.999999999999996,
+              "correct_new": 27.999999999999993,
+              "as_lateral_old": 285.3333333333334,
+              "as_lateral_new": 284.66666666666674,
+              "lateral_to_correct": 0.3333333333333333,
+              "lateral_to_other_wrong": 0.3333333333333333,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 268.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 147.66666666666669,
+              "as_lateral_new": 147.33333333333334,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.3333333333333333,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-personal_length": {
+          "metrics": {
+            "nll13": {
+              "value": 0.00010118214268084458,
+              "ci": [
+                -1.8428324872266086e-05,
+                0.00022152616377345554
+              ]
+            },
+            "top1": {
+              "value": 0.00022172949002219333,
+              "ci": [
+                -0.0006637241594095441,
+                0.0011042402826855202
+              ]
+            },
+            "macro_f1": {
+              "value": 0.00023702957782083256,
+              "ci": [
+                -0.0002723026566303726,
+                0.0007742316082220768
+              ]
+            },
+            "direction_nll": {
+              "value": 0.00026843027264389363,
+              "ci": [
+                -5.050655050865549e-05,
+                0.0005797305888869728
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0007457121551081495,
+            "ci": [
+              -0.0014864777432712622,
+              0.0032435070645482752
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0007457121551081282,
+            "ci": [
+              -0.001141552511415525,
+              0.002992975951777449
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0011185682326621924,
+            "ci": [
+              -0.0011600928074245898,
+              0.0036429872495446253
+            ]
+          },
+          "flow": [
+            {
+              "actual": 626.0,
+              "correct_old": 27.999999999999993,
+              "correct_new": 28.999999999999993,
+              "as_lateral_old": 284.66666666666674,
+              "as_lateral_new": 283.66666666666674,
+              "lateral_to_correct": 1.3333333333333333,
+              "lateral_to_other_wrong": 0.6666666666666666,
+              "correct_to_lateral": 0.6666666666666666,
+              "true_lateral_lost_to_direction": 1.3333333333333333
+            },
+            {
+              "actual": 268.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 147.33333333333334,
+              "as_lateral_new": 147.66666666666669,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-role": {
+          "metrics": {
+            "nll13": {
+              "value": 0.00011081308700022774,
+              "ci": [
+                -7.889898281754346e-06,
+                0.00023165650875680557
+              ]
+            },
+            "top1": {
+              "value": 0.0002956393200295726,
+              "ci": [
+                -0.0005021839581042047,
+                0.001097219099483812
+              ]
+            },
+            "macro_f1": {
+              "value": 0.00028758984464122284,
+              "ci": [
+                -0.00020307038587843545,
+                0.0008096885754222016
+              ]
+            },
+            "direction_nll": {
+              "value": 0.00029398060139596005,
+              "ci": [
+                -2.1003420840443042e-05,
+                0.0006102965131951077
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -2.220446049250313e-16,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.001864280387770342,
+            "ci": [
+              -0.0007350238882763914,
+              0.0045610034207525674
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0011185682326621924,
+            "ci": [
+              -0.0007965192387942813,
+              0.0034723127389641975
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0011185682326621885,
+            "ci": [
+              -0.001153435834325579,
+              0.003707926732086214
+            ]
+          },
+          "flow": [
+            {
+              "actual": 626.0,
+              "correct_old": 27.999999999999996,
+              "correct_new": 28.999999999999993,
+              "as_lateral_old": 285.3333333333334,
+              "as_lateral_new": 283.66666666666674,
+              "lateral_to_correct": 1.6666666666666665,
+              "lateral_to_other_wrong": 1.0,
+              "correct_to_lateral": 0.6666666666666666,
+              "true_lateral_lost_to_direction": 1.3333333333333333
+            },
+            {
+              "actual": 268.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 147.66666666666669,
+              "as_lateral_new": 147.66666666666669,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.3333333333333333,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-baseline": {
+          "metrics": {
+            "nll13": {
+              "value": 0.0002536525508989307,
+              "ci": [
+                -0.0016094224722215888,
+                0.0020815977705050484
+              ]
+            },
+            "top1": {
+              "value": -0.003917220990391712,
+              "ci": [
+                -0.007496260388660764,
+                -0.0002958328262899768
+              ]
+            },
+            "macro_f1": {
+              "value": 0.0059237391994425015,
+              "ci": [
+                0.003975519717609848,
+                0.008055069705316427
+              ]
+            },
+            "direction_nll": {
+              "value": 0.0006729252967985211,
+              "ci": [
+                -0.004289282387163076,
+                0.005550620464360872
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -2.220446049250313e-16,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.08090976882923177,
+            "ci": [
+              0.06770211071286342,
+              0.09426073736221958
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.026472781506338548,
+            "ci": [
+              0.01847659964678712,
+              0.03551609322974472
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.02759134973900074,
+            "ci": [
+              0.019475524169554417,
+              0.03677621283255085
+            ]
+          },
+          "flow": [
+            {
+              "actual": 626.0,
+              "correct_old": 4.333333333333333,
+              "correct_new": 28.999999999999993,
+              "as_lateral_old": 337.6666666666666,
+              "as_lateral_new": 283.66666666666674,
+              "lateral_to_correct": 23.66666666666666,
+              "lateral_to_other_wrong": 30.33333333333333,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 29.666666666666668
+            },
+            {
+              "actual": 268.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 166.0,
+              "as_lateral_new": 147.66666666666669,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 18.333333333333332,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal_direct-role_direct": {
+          "metrics": {
+            "nll13": {
+              "value": 0.00015987847459353333,
+              "ci": [
+                -2.0852026085727003e-05,
+                0.0003367421659696389
+              ]
+            },
+            "top1": {
+              "value": -0.0005912786400591452,
+              "ci": [
+                -0.001467507610968373,
+                0.00029715639934433307
+              ]
+            },
+            "macro_f1": {
+              "value": -0.00021684839403537937,
+              "ci": [
+                -0.0006944705905157104,
+                0.0002882146210520457
+              ]
+            },
+            "direction_nll": {
+              "value": 0.00042414818847946734,
+              "ci": [
+                -5.5232448138819973e-05,
+                0.0008950211297983457
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -4.440892098500626e-16,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.000745712155108213,
+            "ci": [
+              -0.0019290682266855702,
+              0.003667033370003648
+            ]
+          },
+          "fb_net_rescue": {
+            "value": -0.0007457121551081282,
+            "ci": [
+              -0.002291016425486302,
+              0.0007191657677094569
+            ]
+          },
+          "fb_exact_gain": {
+            "value": -0.0007457121551081415,
+            "ci": [
+              -0.002741872307089701,
+              0.0014430014430014417
+            ]
+          },
+          "flow": [
+            {
+              "actual": 626.0,
+              "correct_old": 33.00000000000001,
+              "correct_new": 32.33333333333333,
+              "as_lateral_old": 278.0000000000001,
+              "as_lateral_new": 278.33333333333337,
+              "lateral_to_correct": 0.6666666666666666,
+              "lateral_to_other_wrong": 1.6666666666666665,
+              "correct_to_lateral": 1.3333333333333333,
+              "true_lateral_lost_to_direction": 2.333333333333333
+            },
+            {
+              "actual": 268.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 145.33333333333334,
+              "as_lateral_new": 144.33333333333334,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 1.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "role-role_direct": {
+          "metrics": {
+            "nll13": {
+              "value": 0.00011062170580489195,
+              "ci": [
+                -0.00011980908580981885,
+                0.0003415425188118437
+              ]
+            },
+            "top1": {
+              "value": -0.00022172949002219333,
+              "ci": [
+                -0.0013504617041078637,
+                0.0008873163681694447
+              ]
+            },
+            "macro_f1": {
+              "value": -0.001127257664177872,
+              "ci": [
+                -0.001836025562875062,
+                -0.00047788485227232507
+              ]
+            },
+            "direction_nll": {
+              "value": 0.0002934728783412499,
+              "ci": [
+                -0.00031853073656695204,
+                0.0009025248833441801
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -2.220446049250313e-16,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": -0.01081282624906788,
+            "ci": [
+              -0.015329778781152296,
+              -0.006659256612207499
+            ]
+          },
+          "fb_net_rescue": {
+            "value": -0.004847129008202834,
+            "ci": [
+              -0.008009153318077802,
+              -0.0021573233114103793
+            ]
+          },
+          "fb_exact_gain": {
+            "value": -0.0055928411633109736,
+            "ci": [
+              -0.008832565284178185,
+              -0.0027194235721593116
+            ]
+          },
+          "flow": [
+            {
+              "actual": 626.0,
+              "correct_old": 33.00000000000001,
+              "correct_new": 27.999999999999996,
+              "as_lateral_old": 278.0000000000001,
+              "as_lateral_new": 285.3333333333334,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 4.333333333333333,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 268.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 145.33333333333334,
+              "as_lateral_new": 147.66666666666669,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-personal_direct": {
+          "metrics": {
+            "nll13": {
+              "value": 6.155631821158636e-05,
+              "ci": [
+                -0.00018591303939363701,
+                0.00031463836413290195
+              ]
+            },
+            "top1": {
+              "value": 0.0006651884700665245,
+              "ci": [
+                -0.00046448438630787846,
+                0.0018045460159820431
+              ]
+            },
+            "macro_f1": {
+              "value": -0.0006228194255012698,
+              "ci": [
+                -0.0013041398299800072,
+                4.41393940233348e-06
+              ]
+            },
+            "direction_nll": {
+              "value": 0.00016330529125774262,
+              "ci": [
+                -0.0004981543175542724,
+                0.0008291686373990498
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -2.220446049250313e-16,
+                4.440892098500626e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": -0.009694258016405752,
+            "ci": [
+              -0.014089867048042883,
+              -0.005524861878453098
+            ]
+          },
+          "fb_net_rescue": {
+            "value": -0.002982848620432513,
+            "ci": [
+              -0.005464630340424006,
+              -0.001075268817204301
+            ]
+          },
+          "fb_exact_gain": {
+            "value": -0.003728560775540644,
+            "ci": [
+              -0.006513409961685821,
+              -0.0014445257403003916
+            ]
+          },
+          "flow": [
+            {
+              "actual": 626.0,
+              "correct_old": 32.33333333333333,
+              "correct_new": 28.999999999999993,
+              "as_lateral_old": 278.33333333333337,
+              "as_lateral_new": 283.66666666666674,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.6666666666666666,
+              "correct_to_lateral": 2.6666666666666665,
+              "true_lateral_lost_to_direction": 0.3333333333333333
+            },
+            {
+              "actual": 268.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 144.33333333333334,
+              "as_lateral_new": 147.66666666666669,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "sequence": {
+      "scores": {
+        "baseline": [
+          1.776708095416349,
+          0.3701886959211631,
+          0.08003497894668277,
+          0.9406509992653668,
+          1.1688120234177315
+        ],
+        "role": [
+          1.777493212118144,
+          0.37015923519967003,
+          0.0762634325500271,
+          0.9418658793149371,
+          1.1688120234177315
+        ],
+        "personal_length": [
+          1.7774948455960136,
+          0.3702034262819096,
+          0.07630218823930053,
+          0.9418684069387545,
+          1.1688120234177315
+        ],
+        "personal": [
+          1.7772443422847803,
+          0.3702623477248958,
+          0.07679975348023571,
+          0.9414807811571695,
+          1.1688120234177315
+        ],
+        "role_direct": [
+          1.7775636774465393,
+          0.3701739655604166,
+          0.07600937576427257,
+          0.9419749165083363,
+          1.1688120234177315
+        ],
+        "personal_direct": [
+          1.7773023961386583,
+          0.3702476173641493,
+          0.07651729352772775,
+          0.9415706129856304,
+          1.1688120234177315
+        ]
+      },
+      "pairs": {
+        "role-baseline": {
+          "metrics": {
+            "nll13": {
+              "value": -0.0007851167017949301,
+              "ci": [
+                -0.0014279325365844475,
+                -0.00010337305216260335
+              ]
+            },
+            "top1": {
+              "value": -2.9460721493068665e-05,
+              "ci": [
+                -0.0006147606942095346,
+                0.0005642211775233745
+              ]
+            },
+            "macro_f1": {
+              "value": -0.0037715463966556673,
+              "ci": [
+                -0.004677817510796856,
+                -0.0029344309386407173
+              ]
+            },
+            "direction_nll": {
+              "value": -0.001214880049570377,
+              "ci": [
+                -0.002240453649527632,
+                -0.00015835231795510756
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -2.220446049250313e-16,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": -0.010681049069374327,
+            "ci": [
+              -0.01254168067246855,
+              -0.00896835273133905
+            ]
+          },
+          "fb_net_rescue": {
+            "value": -0.0012161590524534683,
+            "ci": [
+              -0.0016882988753474804,
+              -0.0007788131670759061
+            ]
+          },
+          "fb_exact_gain": {
+            "value": -0.0012161590524534672,
+            "ci": [
+              -0.0016882988753474796,
+              -0.0007788131670759055
+            ]
+          },
+          "flow": [
+            {
+              "actual": 4138.0,
+              "correct_old": 22.66666666666666,
+              "correct_new": 15.000000000000004,
+              "as_lateral_old": 3818.000000000002,
+              "as_lateral_new": 3858.333333333334,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 7.666666666666664,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 2166.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 1977.6666666666658,
+              "as_lateral_new": 2004.6666666666663,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.3333333333333333,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal_length-role": {
+          "metrics": {
+            "nll13": {
+              "value": -1.6334778696336372e-06,
+              "ci": [
+                -3.120019500075788e-05,
+                2.888595534101257e-05
+              ]
+            },
+            "top1": {
+              "value": 4.419108223957524e-05,
+              "ci": [
+                -4.467895937248223e-05,
+                0.00014763797762304686
+              ]
+            },
+            "macro_f1": {
+              "value": 3.8755689273431426e-05,
+              "ci": [
+                -6.559253200775112e-05,
+                0.0001527015802377497
+              ]
+            },
+            "direction_nll": {
+              "value": -2.5276238173610466e-06,
+              "ci": [
+                -4.801343276918668e-05,
+                4.467910703695177e-05
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -2.220446049250313e-16,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": -0.00010575296108281414,
+            "ci": [
+              -0.0003739930573200752,
+              0.00015337482131043095
+            ]
+          },
+          "fb_net_rescue": {
+            "value": -5.287648054145516e-05,
+            "ci": [
+              -0.00024791350886616665,
+              0.00011122372581227527
+            ]
+          },
+          "fb_exact_gain": {
+            "value": -5.2876480541454976e-05,
+            "ci": [
+              -0.0002479135088661663,
+              0.00011122372581227519
+            ]
+          },
+          "flow": [
+            {
+              "actual": 4138.0,
+              "correct_old": 15.000000000000004,
+              "correct_new": 14.666666666666671,
+              "as_lateral_old": 3858.333333333334,
+              "as_lateral_new": 3859.333333333334,
+              "lateral_to_correct": 0.3333333333333333,
+              "lateral_to_other_wrong": 0.3333333333333333,
+              "correct_to_lateral": 0.6666666666666666,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 2166.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 2004.6666666666663,
+              "as_lateral_new": 2004.333333333333,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.3333333333333333,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-personal_length": {
+          "metrics": {
+            "nll13": {
+              "value": 0.0002505033112332189,
+              "ci": [
+                3.430724385018458e-05,
+                0.00044970732768297996
+              ]
+            },
+            "top1": {
+              "value": 5.892144298619284e-05,
+              "ci": [
+                -0.0001988552401179719,
+                0.0003048976411573172
+              ]
+            },
+            "macro_f1": {
+              "value": 0.00049756524093518,
+              "ci": [
+                0.00020303667700273116,
+                0.0008145976488443521
+              ]
+            },
+            "direction_nll": {
+              "value": 0.0003876257815850215,
+              "ci": [
+                5.3173613153442726e-05,
+                0.0006960975112410061
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -2.220446049250313e-16,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0012690355329949238,
+            "ci": [
+              0.0004782381708757703,
+              0.0020937448083594608
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0009517766497461927,
+            "ci": [
+              0.00043114714892540965,
+              0.0015061864018460496
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0009517766497461912,
+            "ci": [
+              0.0004311471489254092,
+              0.00150618640184605
+            ]
+          },
+          "flow": [
+            {
+              "actual": 4138.0,
+              "correct_old": 14.666666666666671,
+              "correct_new": 20.66666666666666,
+              "as_lateral_old": 3859.333333333334,
+              "as_lateral_new": 3853.0000000000005,
+              "lateral_to_correct": 6.999999999999999,
+              "lateral_to_other_wrong": 3.666666666666667,
+              "correct_to_lateral": 1.0,
+              "true_lateral_lost_to_direction": 5.333333333333333
+            },
+            {
+              "actual": 2166.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 2004.333333333333,
+              "as_lateral_new": 2002.6666666666663,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 3.333333333333333,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-role": {
+          "metrics": {
+            "nll13": {
+              "value": 0.00024886983336358526,
+              "ci": [
+                2.7713460304185092e-05,
+                0.000451969649516909
+              ]
+            },
+            "top1": {
+              "value": 0.00010311252522576808,
+              "ci": [
+                -0.00014514462381990667,
+                0.00034352405134589195
+              ]
+            },
+            "macro_f1": {
+              "value": 0.0005363209302086114,
+              "ci": [
+                0.00023470143997998685,
+                0.0008780157407007897
+              ]
+            },
+            "direction_nll": {
+              "value": 0.00038509815776766043,
+              "ci": [
+                4.3091939368672405e-05,
+                0.0007035723333879667
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -2.220446049250313e-16,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0011632825719121098,
+            "ci": [
+              0.0003262030853337842,
+              0.002006465582344973
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0008989001692047375,
+            "ci": [
+              0.0004432624113475178,
+              0.001386110695667535
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0008989001692047363,
+            "ci": [
+              0.00044326241134751794,
+              0.0013861106956675356
+            ]
+          },
+          "flow": [
+            {
+              "actual": 4138.0,
+              "correct_old": 15.000000000000004,
+              "correct_new": 20.66666666666666,
+              "as_lateral_old": 3858.333333333334,
+              "as_lateral_new": 3853.0000000000005,
+              "lateral_to_correct": 6.333333333333332,
+              "lateral_to_other_wrong": 3.3333333333333335,
+              "correct_to_lateral": 0.6666666666666666,
+              "true_lateral_lost_to_direction": 4.999999999999999
+            },
+            {
+              "actual": 2166.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 2004.6666666666663,
+              "as_lateral_new": 2002.6666666666663,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 3.6666666666666665,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-baseline": {
+          "metrics": {
+            "nll13": {
+              "value": -0.0005362468684313448,
+              "ci": [
+                -0.0012424228521423163,
+                0.00020450660109083685
+              ]
+            },
+            "top1": {
+              "value": 7.365180373269942e-05,
+              "ci": [
+                -0.0005011481668087722,
+                0.0006526554308021292
+              ]
+            },
+            "macro_f1": {
+              "value": -0.003235225466447056,
+              "ci": [
+                -0.004055375451691333,
+                -0.0024704447561285535
+              ]
+            },
+            "direction_nll": {
+              "value": -0.0008297818918027167,
+              "ci": [
+                -0.0019444380455566318,
+                0.00031063994634966094
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -2.220446049250313e-16,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": -0.009517766497462218,
+            "ci": [
+              -0.011405893956679918,
+              -0.007781271737253616
+            ]
+          },
+          "fb_net_rescue": {
+            "value": -0.00031725888324873083,
+            "ci": [
+              -0.000898033654377527,
+              0.0002483919790643229
+            ]
+          },
+          "fb_exact_gain": {
+            "value": -0.00031725888324873094,
+            "ci": [
+              -0.0008980336543775267,
+              0.00024839197906432206
+            ]
+          },
+          "flow": [
+            {
+              "actual": 4138.0,
+              "correct_old": 22.66666666666666,
+              "correct_new": 20.66666666666666,
+              "as_lateral_old": 3818.000000000002,
+              "as_lateral_new": 3853.0000000000005,
+              "lateral_to_correct": 3.666666666666667,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 5.666666666666666,
+              "true_lateral_lost_to_direction": 3.0
+            },
+            {
+              "actual": 2166.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 1977.6666666666658,
+              "as_lateral_new": 2002.6666666666663,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 1.3333333333333333,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal_direct-role_direct": {
+          "metrics": {
+            "nll13": {
+              "value": 0.0002612813078810561,
+              "ci": [
+                -6.504793127171114e-06,
+                0.0005201231301541708
+              ]
+            },
+            "top1": {
+              "value": 7.365180373269942e-05,
+              "ci": [
+                -0.00020938506136177759,
+                0.000360678889279059
+              ]
+            },
+            "macro_f1": {
+              "value": 0.0005079177634551846,
+              "ci": [
+                0.0001844963924548363,
+                0.000849019779941417
+              ]
+            },
+            "direction_nll": {
+              "value": 0.00040430352270592884,
+              "ci": [
+                -9.841612893554667e-06,
+                0.0008036476402609345
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -2.220446049250313e-16,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0015862944162435106,
+            "ci": [
+              0.0006772544408679986,
+              0.002526902105084381
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0012161590524534685,
+            "ci": [
+              0.000677803525390617,
+              0.001813728538679153
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.001216159052453467,
+            "ci": [
+              0.0006778035253906169,
+              0.001813728538679153
+            ]
+          },
+          "flow": [
+            {
+              "actual": 4138.0,
+              "correct_old": 14.66666666666667,
+              "correct_new": 22.333333333333325,
+              "as_lateral_old": 3862.666666666668,
+              "as_lateral_new": 3854.666666666668,
+              "lateral_to_correct": 7.999999999999999,
+              "lateral_to_other_wrong": 4.333333333333333,
+              "correct_to_lateral": 0.3333333333333333,
+              "true_lateral_lost_to_direction": 4.666666666666666
+            },
+            {
+              "actual": 2166.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 2006.3333333333328,
+              "as_lateral_new": 2004.3333333333328,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 3.666666666666667,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "role-role_direct": {
+          "metrics": {
+            "nll13": {
+              "value": 7.0465328395386e-05,
+              "ci": [
+                2.594370258298673e-05,
+                0.00011383009018520185
+              ]
+            },
+            "top1": {
+              "value": -1.4730360746562088e-05,
+              "ci": [
+                -0.00019052769608872145,
+                0.00015160490851971742
+              ]
+            },
+            "macro_f1": {
+              "value": 0.0002540567857545334,
+              "ci": [
+                8.785066888214385e-05,
+                0.0004405904132846079
+              ]
+            },
+            "direction_nll": {
+              "value": 0.00010903719339916407,
+              "ci": [
+                3.973943505646005e-05,
+                0.00017837234344053596
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -2.220446049250313e-16,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0009517766497459043,
+            "ci": [
+              0.0005109261605212473,
+              0.0015000062510418402
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 5.287648054145516e-05,
+            "ci": [
+              0.0,
+              0.00016781480004810444
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 5.2876480541455254e-05,
+            "ci": [
+              0.0,
+              0.00016781480004810444
+            ]
+          },
+          "flow": [
+            {
+              "actual": 4138.0,
+              "correct_old": 14.66666666666667,
+              "correct_new": 15.000000000000004,
+              "as_lateral_old": 3862.666666666668,
+              "as_lateral_new": 3858.333333333334,
+              "lateral_to_correct": 0.3333333333333333,
+              "lateral_to_other_wrong": 4.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 2166.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 2006.3333333333328,
+              "as_lateral_new": 2004.6666666666663,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 1.6666666666666665,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-personal_direct": {
+          "metrics": {
+            "nll13": {
+              "value": 5.8053853877915174e-05,
+              "ci": [
+                -3.688929762485915e-05,
+                0.00015456933134145863
+              ]
+            },
+            "top1": {
+              "value": 1.4730360746506577e-05,
+              "ci": [
+                -0.00019096430395587616,
+                0.00022767190058596418
+              ]
+            },
+            "macro_f1": {
+              "value": 0.0002824599525079602,
+              "ci": [
+                8.540761333534173e-05,
+                0.00048825632776470194
+              ]
+            },
+            "direction_nll": {
+              "value": 8.983182846089566e-05,
+              "ci": [
+                -5.661514130476386e-05,
+                0.00024121694181002682
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -2.220446049250313e-16,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0005287648054145035,
+            "ci": [
+              -0.00015429955859382267,
+              0.0012444287439820005
+            ]
+          },
+          "fb_net_rescue": {
+            "value": -0.0002643824027072758,
+            "ci": [
+              -0.0006872881761311593,
+              0.00010842091885424003
+            ]
+          },
+          "fb_exact_gain": {
+            "value": -0.0002643824027072754,
+            "ci": [
+              -0.0006872881761311603,
+              0.00010842091885423968
+            ]
+          },
+          "flow": [
+            {
+              "actual": 4138.0,
+              "correct_old": 22.333333333333325,
+              "correct_new": 20.66666666666666,
+              "as_lateral_old": 3854.666666666668,
+              "as_lateral_new": 3853.0000000000005,
+              "lateral_to_correct": 1.0,
+              "lateral_to_other_wrong": 3.3333333333333335,
+              "correct_to_lateral": 2.6666666666666665,
+              "true_lateral_lost_to_direction": 0.6666666666666666
+            },
+            {
+              "actual": 2166.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 2004.3333333333328,
+              "as_lateral_new": 2002.6666666666663,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 2.333333333333333,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "lag": {
+    "all": {
+      "scores": {
+        "baseline": [
+          1.9400405153275722,
+          0.31229925794661645,
+          0.08517032908370716,
+          0.9753550279401412,
+          1.3917206346712796
+        ],
+        "role": [
+          1.9402821443838232,
+          0.31210082327315686,
+          0.08555971698943986,
+          0.9757848393024952,
+          1.39172063467128
+        ],
+        "personal_length": [
+          1.940278756123516,
+          0.31211466755270056,
+          0.08557574616277867,
+          0.9757788122426653,
+          1.39172063467128
+        ],
+        "personal": [
+          1.940234790118833,
+          0.3121377413519401,
+          0.08565664729645106,
+          0.9757006052229333,
+          1.39172063467128
+        ],
+        "role_direct": [
+          1.9403035290079709,
+          0.3120454461549821,
+          0.08565611882544101,
+          0.9758228784132758,
+          1.39172063467128
+        ],
+        "personal_direct": [
+          1.94025381202602,
+          0.3120731347140695,
+          0.08574110062591206,
+          0.9757344415171673,
+          1.39172063467128
+        ]
+      },
+      "pairs": {
+        "role-baseline": {
+          "metrics": {
+            "nll13": {
+              "value": -0.00024162905625102482,
+              "ci": [
+                -0.0004369947063143642,
+                -4.622819128238811e-05
+              ]
+            },
+            "top1": {
+              "value": -0.00019843467345959098,
+              "ci": [
+                -0.0005160254499928755,
+                0.00011877714035695412
+              ]
+            },
+            "macro_f1": {
+              "value": 0.0003893879057327021,
+              "ci": [
+                0.00012747070092264043,
+                0.0006582308365820902
+              ]
+            },
+            "direction_nll": {
+              "value": -0.0004298113623539823,
+              "ci": [
+                -0.000779422751718184,
+                -8.203734424836193e-05
+              ]
+            },
+            "folded_nll": {
+              "value": -4.440892098500626e-16,
+              "ci": [
+                -2.220446049250313e-16,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0020877202454869736,
+            "ci": [
+              0.001141012886346642,
+              0.0030548545881834807
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.001439807065853176,
+            "ci": [
+              0.0009900241482508833,
+              0.0019063754572546789
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0015837877724384935,
+            "ci": [
+              0.0011367064425133932,
+              0.002041154691529858
+            ]
+          },
+          "flow": [
+            {
+              "actual": 11774.0,
+              "correct_old": 31.33333333333334,
+              "correct_new": 60.66666666666668,
+              "as_lateral_old": 10541.666666666666,
+              "as_lateral_new": 10508.333333333332,
+              "lateral_to_correct": 31.000000000000004,
+              "lateral_to_other_wrong": 39.33333333333333,
+              "correct_to_lateral": 4.333333333333334,
+              "true_lateral_lost_to_direction": 44.666666666666686
+            },
+            {
+              "actual": 6747.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 6104.999999999998,
+              "as_lateral_new": 6099.666666666668,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 25.333333333333336,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal_length-role": {
+          "metrics": {
+            "nll13": {
+              "value": 3.3882603072132866e-06,
+              "ci": [
+                -7.658079200484336e-06,
+                1.6324208698492713e-05
+              ]
+            },
+            "top1": {
+              "value": 1.3844279543706595e-05,
+              "ci": [
+                -3.680480905037531e-05,
+                6.78471432135119e-05
+              ]
+            },
+            "macro_f1": {
+              "value": 1.602917333881626e-05,
+              "ci": [
+                -2.578088637679686e-05,
+                6.157154905259176e-05
+              ]
+            },
+            "direction_nll": {
+              "value": 6.02705982988283e-06,
+              "ci": [
+                -1.3514621068533294e-05,
+                2.9231313049840613e-05
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -2.220446049250313e-16,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": -5.3992764969297665e-05,
+            "ci": [
+              -0.0001474536831546703,
+              3.620256788984755e-05
+            ]
+          },
+          "fb_net_rescue": {
+            "value": -1.7997588323164695e-05,
+            "ci": [
+              -8.676421362494661e-05,
+              3.6932446403395977e-05
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 3.836416693267643e-19,
+            "ci": [
+              -7.211553648588578e-05,
+              7.21388493788088e-05
+            ]
+          },
+          "flow": [
+            {
+              "actual": 11774.0,
+              "correct_old": 60.66666666666668,
+              "correct_new": 60.666666666666686,
+              "as_lateral_old": 10508.333333333332,
+              "as_lateral_new": 10508.999999999996,
+              "lateral_to_correct": 0.3333333333333333,
+              "lateral_to_other_wrong": 0.3333333333333333,
+              "correct_to_lateral": 0.6666666666666666,
+              "true_lateral_lost_to_direction": 0.3333333333333333
+            },
+            {
+              "actual": 6747.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 6099.666666666668,
+              "as_lateral_new": 6100.000000000002,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-personal_length": {
+          "metrics": {
+            "nll13": {
+              "value": 4.396600468292711e-05,
+              "ci": [
+                -2.2857492272410072e-05,
+                0.00011120578203644976
+              ]
+            },
+            "top1": {
+              "value": 2.3073799239548e-05,
+              "ci": [
+                -5.941711651736153e-05,
+                0.00010655262097890582
+              ]
+            },
+            "macro_f1": {
+              "value": 8.090113367238694e-05,
+              "ci": [
+                6.4837158997181624e-06,
+                0.0001603193972288138
+              ]
+            },
+            "direction_nll": {
+              "value": 7.820701973193511e-05,
+              "ci": [
+                -4.03142474232121e-05,
+                0.00019746365427156796
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -2.220446049250313e-16,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0004139445314324606,
+            "ci": [
+              0.00010987562286456079,
+              0.0007346902999233814
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.00034195417814012917,
+            "ci": [
+              0.00014503670826065073,
+              0.0005809094685155608
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.00037794935478645784,
+            "ci": [
+              0.00017892264414929167,
+              0.0006142436796967687
+            ]
+          },
+          "flow": [
+            {
+              "actual": 11774.0,
+              "correct_old": 60.666666666666686,
+              "correct_new": 67.66666666666667,
+              "as_lateral_old": 10508.999999999996,
+              "as_lateral_new": 10502.666666666668,
+              "lateral_to_correct": 6.666666666666665,
+              "lateral_to_other_wrong": 4.0,
+              "correct_to_lateral": 0.3333333333333333,
+              "true_lateral_lost_to_direction": 3.3333333333333335
+            },
+            {
+              "actual": 6747.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 6100.000000000002,
+              "as_lateral_new": 6098.666666666668,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 3.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-role": {
+          "metrics": {
+            "nll13": {
+              "value": 4.735426499014039e-05,
+              "ci": [
+                -1.8176230926214566e-05,
+                0.00011413077891264664
+              ]
+            },
+            "top1": {
+              "value": 3.691807878325459e-05,
+              "ci": [
+                -5.109644259042867e-05,
+                0.0001290600625390048
+              ]
+            },
+            "macro_f1": {
+              "value": 9.69303070112032e-05,
+              "ci": [
+                2.8818455840158576e-05,
+                0.0001704974389264622
+              ]
+            },
+            "direction_nll": {
+              "value": 8.423407956181794e-05,
+              "ci": [
+                -3.239742392809331e-05,
+                0.00020218716557505176
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -2.220446049250313e-16,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.00035995176646316297,
+            "ci": [
+              5.6035615957481494e-05,
+              0.0006721556353502644
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.00032395658981696445,
+            "ci": [
+              0.00012781168592308434,
+              0.0005516121588819117
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0003779493547864582,
+            "ci": [
+              0.00018137455678359692,
+              0.0006069139880861934
+            ]
+          },
+          "flow": [
+            {
+              "actual": 11774.0,
+              "correct_old": 60.66666666666668,
+              "correct_new": 67.66666666666667,
+              "as_lateral_old": 10508.333333333332,
+              "as_lateral_new": 10502.666666666668,
+              "lateral_to_correct": 6.666666666666665,
+              "lateral_to_other_wrong": 3.666666666666667,
+              "correct_to_lateral": 0.6666666666666666,
+              "true_lateral_lost_to_direction": 3.0
+            },
+            {
+              "actual": 6747.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 6099.666666666668,
+              "as_lateral_new": 6098.666666666668,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 2.6666666666666665,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-baseline": {
+          "metrics": {
+            "nll13": {
+              "value": -0.00019427479126088443,
+              "ci": [
+                -0.00039582462420844624,
+                6.240846456584333e-06
+              ]
+            },
+            "top1": {
+              "value": -0.0001615165946763364,
+              "ci": [
+                -0.0004881263210956846,
+                0.00016818936243576658
+              ]
+            },
+            "macro_f1": {
+              "value": 0.0004863182127439053,
+              "ci": [
+                0.00021698596175494,
+                0.0007617842025093493
+              ]
+            },
+            "direction_nll": {
+              "value": -0.0003455772827921644,
+              "ci": [
+                -0.0007053814250886747,
+                1.114765622494678e-05
+              ]
+            },
+            "folded_nll": {
+              "value": -4.440892098500626e-16,
+              "ci": [
+                -2.220446049250313e-16,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0024476720119501368,
+            "ci": [
+              0.001449341118876061,
+              0.0034421281677469444
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0017997588323164693,
+            "ci": [
+              0.0013107716971996032,
+              0.002308383742114363
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.001961737127224952,
+            "ci": [
+              0.0014768499312979072,
+              0.002467312873875538
+            ]
+          },
+          "flow": [
+            {
+              "actual": 11774.0,
+              "correct_old": 31.33333333333334,
+              "correct_new": 67.66666666666667,
+              "as_lateral_old": 10541.666666666666,
+              "as_lateral_new": 10502.666666666668,
+              "lateral_to_correct": 34.99999999999999,
+              "lateral_to_other_wrong": 38.33333333333333,
+              "correct_to_lateral": 1.6666666666666665,
+              "true_lateral_lost_to_direction": 46.33333333333334
+            },
+            {
+              "actual": 6747.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 6104.999999999998,
+              "as_lateral_new": 6098.666666666668,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 25.666666666666664,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal_direct-role_direct": {
+          "metrics": {
+            "nll13": {
+              "value": 4.971698195088692e-05,
+              "ci": [
+                -3.336344556192916e-05,
+                0.00013466776741783977
+              ]
+            },
+            "top1": {
+              "value": 2.768855908741319e-05,
+              "ci": [
+                -7.984341332499672e-05,
+                0.000138779264228743
+              ]
+            },
+            "macro_f1": {
+              "value": 8.498180047104842e-05,
+              "ci": [
+                -4.81169024170669e-05,
+                0.00020846742780866314
+              ]
+            },
+            "direction_nll": {
+              "value": 8.843689610849026e-05,
+              "ci": [
+                -5.958206129419163e-05,
+                0.00023838250752040155
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.000467937296402544,
+            "ci": [
+              6.937269312560864e-05,
+              0.0009046723039022221
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0003779493547864586,
+            "ci": [
+              0.00011368030613791677,
+              0.0006926650141548958
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0003959469431096223,
+            "ci": [
+              0.00012908800214745246,
+              0.000713413406888423
+            ]
+          },
+          "flow": [
+            {
+              "actual": 11774.0,
+              "correct_old": 71.00000000000001,
+              "correct_new": 78.33333333333333,
+              "as_lateral_old": 10498.666666666664,
+              "as_lateral_new": 10492.333333333332,
+              "lateral_to_correct": 8.0,
+              "lateral_to_other_wrong": 5.666666666666666,
+              "correct_to_lateral": 1.0,
+              "true_lateral_lost_to_direction": 5.666666666666666
+            },
+            {
+              "actual": 6747.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 6094.333333333334,
+              "as_lateral_new": 6091.999999999999,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 4.666666666666666,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "role-role_direct": {
+          "metrics": {
+            "nll13": {
+              "value": 2.1384624147691156e-05,
+              "ci": [
+                3.948333545417127e-06,
+                3.829692005092311e-05
+              ]
+            },
+            "top1": {
+              "value": 5.537711817477087e-05,
+              "ci": [
+                -5.333128567309023e-05,
+                0.00016473950412297512
+              ]
+            },
+            "macro_f1": {
+              "value": -9.640183600115315e-05,
+              "ci": [
+                -0.0001734783497412327,
+                -1.9672101832766294e-05
+              ]
+            },
+            "direction_nll": {
+              "value": 3.803911078059663e-05,
+              "ci": [
+                7.130163009619328e-06,
+                6.815048537240908e-05
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": -0.0008098914745420185,
+            "ci": [
+              -0.0010905326974974905,
+              -0.000538964855851635
+            ]
+          },
+          "fb_net_rescue": {
+            "value": -0.0003959469431096232,
+            "ci": [
+              -0.0005911496699918444,
+              -0.0002175313998622803
+            ]
+          },
+          "fb_exact_gain": {
+            "value": -0.0005579252380181057,
+            "ci": [
+              -0.0007855390996717236,
+              -0.00034806871104797597
+            ]
+          },
+          "flow": [
+            {
+              "actual": 11774.0,
+              "correct_old": 71.00000000000001,
+              "correct_new": 60.66666666666668,
+              "as_lateral_old": 10498.666666666664,
+              "as_lateral_new": 10508.333333333332,
+              "lateral_to_correct": 0.3333333333333333,
+              "lateral_to_other_wrong": 0.6666666666666666,
+              "correct_to_lateral": 7.666666666666664,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 6747.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 6094.333333333334,
+              "as_lateral_new": 6099.666666666668,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.6666666666666666,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-personal_direct": {
+          "metrics": {
+            "nll13": {
+              "value": 1.902190718694463e-05,
+              "ci": [
+                -1.2022709237868856e-05,
+                4.99700841402495e-05
+              ]
+            },
+            "top1": {
+              "value": 6.460663787061227e-05,
+              "ci": [
+                -4.1612456398174015e-05,
+                0.00017328839395862325
+              ]
+            },
+            "macro_f1": {
+              "value": -8.445332946099837e-05,
+              "ci": [
+                -0.0001951835094038578,
+                4.308287132391313e-05
+              ]
+            },
+            "direction_nll": {
+              "value": 3.383629423392431e-05,
+              "ci": [
+                -2.1430828077767526e-05,
+                8.88908806642663e-05
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": -0.0009178770044813995,
+            "ci": [
+              -0.0012362053450015917,
+              -0.0006249391151286111
+            ]
+          },
+          "fb_net_rescue": {
+            "value": -0.00046793729640228214,
+            "ci": [
+              -0.0006902511376880485,
+              -0.0002698578277218143
+            ]
+          },
+          "fb_exact_gain": {
+            "value": -0.0005759228263412698,
+            "ci": [
+              -0.0008221266090265715,
+              -0.00034857874585472065
+            ]
+          },
+          "flow": [
+            {
+              "actual": 11774.0,
+              "correct_old": 78.33333333333333,
+              "correct_new": 67.66666666666667,
+              "as_lateral_old": 10492.333333333332,
+              "as_lateral_new": 10502.666666666668,
+              "lateral_to_correct": 0.3333333333333333,
+              "lateral_to_other_wrong": 2.333333333333333,
+              "correct_to_lateral": 9.000000000000002,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 6747.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 6091.999999999999,
+              "as_lateral_new": 6098.666666666668,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.6666666666666666,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "unknown": {
+      "scores": {
+        "baseline": [
+          2.0308330779450077,
+          0.276657088684298,
+          0.07994898850204245,
+          0.9977270203465699,
+          1.5194197263441538
+        ],
+        "role": [
+          2.0308330779450077,
+          0.276657088684298,
+          0.07994898850204245,
+          0.9977270203465699,
+          1.5194197263441538
+        ],
+        "personal_length": [
+          2.0308330779450077,
+          0.276657088684298,
+          0.07994898850204245,
+          0.9977270203465699,
+          1.5194197263441538
+        ],
+        "personal": [
+          2.0308330779450077,
+          0.276657088684298,
+          0.07994898850204245,
+          0.9977270203465699,
+          1.5194197263441538
+        ],
+        "role_direct": [
+          2.0308330779450077,
+          0.276657088684298,
+          0.07994898850204245,
+          0.9977270203465699,
+          1.5194197263441538
+        ],
+        "personal_direct": [
+          2.0308330779450077,
+          0.276657088684298,
+          0.07994898850204245,
+          0.9977270203465699,
+          1.5194197263441538
+        ]
+      },
+      "pairs": {
+        "role-baseline": {
+          "metrics": {
+            "nll13": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            },
+            "top1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "macro_f1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "direction_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                1.1102230246251565e-16
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "flow": [
+            {
+              "actual": 5168.0,
+              "correct_old": 20.000000000000004,
+              "correct_new": 20.000000000000004,
+              "as_lateral_old": 4501.666666666667,
+              "as_lateral_new": 4501.666666666667,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 3135.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 2754.0000000000005,
+              "as_lateral_new": 2754.0000000000005,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal_length-role": {
+          "metrics": {
+            "nll13": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            },
+            "top1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "macro_f1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "direction_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "flow": [
+            {
+              "actual": 5168.0,
+              "correct_old": 20.000000000000004,
+              "correct_new": 20.000000000000004,
+              "as_lateral_old": 4501.666666666667,
+              "as_lateral_new": 4501.666666666667,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 3135.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 2754.0000000000005,
+              "as_lateral_new": 2754.0000000000005,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-personal_length": {
+          "metrics": {
+            "nll13": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            },
+            "top1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "macro_f1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "direction_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "flow": [
+            {
+              "actual": 5168.0,
+              "correct_old": 20.000000000000004,
+              "correct_new": 20.000000000000004,
+              "as_lateral_old": 4501.666666666667,
+              "as_lateral_new": 4501.666666666667,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 3135.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 2754.0000000000005,
+              "as_lateral_new": 2754.0000000000005,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-role": {
+          "metrics": {
+            "nll13": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            },
+            "top1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "macro_f1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "direction_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "flow": [
+            {
+              "actual": 5168.0,
+              "correct_old": 20.000000000000004,
+              "correct_new": 20.000000000000004,
+              "as_lateral_old": 4501.666666666667,
+              "as_lateral_new": 4501.666666666667,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 3135.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 2754.0000000000005,
+              "as_lateral_new": 2754.0000000000005,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-baseline": {
+          "metrics": {
+            "nll13": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            },
+            "top1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "macro_f1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "direction_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                1.1102230246251565e-16
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "flow": [
+            {
+              "actual": 5168.0,
+              "correct_old": 20.000000000000004,
+              "correct_new": 20.000000000000004,
+              "as_lateral_old": 4501.666666666667,
+              "as_lateral_new": 4501.666666666667,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 3135.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 2754.0000000000005,
+              "as_lateral_new": 2754.0000000000005,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal_direct-role_direct": {
+          "metrics": {
+            "nll13": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            },
+            "top1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "macro_f1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "direction_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "flow": [
+            {
+              "actual": 5168.0,
+              "correct_old": 20.000000000000004,
+              "correct_new": 20.000000000000004,
+              "as_lateral_old": 4501.666666666667,
+              "as_lateral_new": 4501.666666666667,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 3135.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 2754.0000000000005,
+              "as_lateral_new": 2754.0000000000005,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "role-role_direct": {
+          "metrics": {
+            "nll13": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            },
+            "top1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "macro_f1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "direction_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "flow": [
+            {
+              "actual": 5168.0,
+              "correct_old": 20.000000000000004,
+              "correct_new": 20.000000000000004,
+              "as_lateral_old": 4501.666666666667,
+              "as_lateral_new": 4501.666666666667,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 3135.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 2754.0000000000005,
+              "as_lateral_new": 2754.0000000000005,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-personal_direct": {
+          "metrics": {
+            "nll13": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            },
+            "top1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "macro_f1": {
+              "value": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "direction_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "flow": [
+            {
+              "actual": 5168.0,
+              "correct_old": 20.000000000000004,
+              "correct_new": 20.000000000000004,
+              "as_lateral_old": 4501.666666666667,
+              "as_lateral_new": 4501.666666666667,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 3135.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 2754.0000000000005,
+              "as_lateral_new": 2754.0000000000005,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "regain": {
+      "scores": {
+        "baseline": [
+          2.0746322818257332,
+          0.22051644020939945,
+          0.0852213327748923,
+          1.0124768145204446,
+          1.669784485513165
+        ],
+        "role": [
+          2.074845325955866,
+          0.21616375507323102,
+          0.09304823738603614,
+          1.0130096128811958,
+          1.6697844855131654
+        ],
+        "personal_length": [
+          2.07483734851797,
+          0.21628139521204637,
+          0.0931186586967022,
+          1.0129896622454682,
+          1.6697844855131654
+        ],
+        "personal": [
+          2.074807989146765,
+          0.21628139521204637,
+          0.09339751198141305,
+          1.0129162379045062,
+          1.669784485513165
+        ],
+        "role_direct": [
+          2.0750046417444374,
+          0.215046173754485,
+          0.09391284951638214,
+          1.0134080429667345,
+          1.6697844855131654
+        ],
+        "personal_direct": [
+          2.074958441537149,
+          0.2153990941709311,
+          0.09445369428286667,
+          1.0132925016716319,
+          1.6697844855131654
+        ]
+      },
+      "pairs": {
+        "role-baseline": {
+          "metrics": {
+            "nll13": {
+              "value": -0.00021304413013290002,
+              "ci": [
+                -0.001883322746362248,
+                0.0014295489596877202
+              ]
+            },
+            "top1": {
+              "value": -0.004352685136168433,
+              "ci": [
+                -0.007854011915907476,
+                -0.0008936470658112553
+              ]
+            },
+            "macro_f1": {
+              "value": 0.00782690461114384,
+              "ci": [
+                0.006109201418527065,
+                0.009610911789679493
+              ]
+            },
+            "direction_nll": {
+              "value": -0.0005327983607512632,
+              "ci": [
+                -0.0046257470491303685,
+                0.003606576860799664
+              ]
+            },
+            "folded_nll": {
+              "value": -4.440892098500626e-16,
+              "ci": [
+                -2.220446049250313e-16,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.08128009062588479,
+            "ci": [
+              0.06979927009477639,
+              0.09342560553633238
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.026338147833474938,
+            "ci": [
+              0.019195338427612577,
+              0.033860739087666444
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.02860379495893515,
+            "ci": [
+              0.02147834521844352,
+              0.0360437735561342
+            ]
+          },
+          "flow": [
+            {
+              "actual": 816.0,
+              "correct_old": 3.0,
+              "correct_new": 36.66666666666667,
+              "as_lateral_old": 507.6666666666667,
+              "as_lateral_new": 437.3333333333335,
+              "lateral_to_correct": 31.000000000000004,
+              "lateral_to_other_wrong": 39.33333333333333,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 44.666666666666686
+            },
+            {
+              "actual": 361.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 251.99999999999994,
+              "as_lateral_new": 226.66666666666666,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 25.333333333333336,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal_length-role": {
+          "metrics": {
+            "nll13": {
+              "value": 7.977437896045103e-06,
+              "ci": [
+                -2.0596198135924836e-05,
+                3.461910745413688e-05
+              ]
+            },
+            "top1": {
+              "value": 0.00011764013881535029,
+              "ci": [
+                -0.00022552542085947435,
+                0.0004584402592318888
+              ]
+            },
+            "macro_f1": {
+              "value": 7.042131066606339e-05,
+              "ci": [
+                -0.00013800654202486863,
+                0.00028190264165464034
+              ]
+            },
+            "direction_nll": {
+              "value": 1.995063572768352e-05,
+              "ci": [
+                -5.123670607635189e-05,
+                8.657374557355934e-05
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0,
+            "ci": [
+              -0.0011405759908754269,
+              0.0011261261261261582
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0,
+            "ci": [
+              -0.0008539709649871904,
+              0.0008354393508855748
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.00028320589068252217,
+            "ci": [
+              -0.0005899835654807203,
+              0.0013157842286949518
+            ]
+          },
+          "flow": [
+            {
+              "actual": 816.0,
+              "correct_old": 36.66666666666667,
+              "correct_new": 37.0,
+              "as_lateral_old": 437.3333333333335,
+              "as_lateral_new": 437.33333333333354,
+              "lateral_to_correct": 0.3333333333333333,
+              "lateral_to_other_wrong": 0.3333333333333333,
+              "correct_to_lateral": 0.3333333333333333,
+              "true_lateral_lost_to_direction": 0.3333333333333333
+            },
+            {
+              "actual": 361.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 226.66666666666666,
+              "as_lateral_new": 226.66666666666666,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-personal_length": {
+          "metrics": {
+            "nll13": {
+              "value": 2.9359371205295304e-05,
+              "ci": [
+                -7.370328512807944e-05,
+                0.0001334477805883915
+              ]
+            },
+            "top1": {
+              "value": 0.0,
+              "ci": [
+                -0.0005870637570354984,
+                0.0005887383410252388
+              ]
+            },
+            "macro_f1": {
+              "value": 0.0002788532847108477,
+              "ci": [
+                -6.785319173127531e-05,
+                0.0006323799400271633
+              ]
+            },
+            "direction_nll": {
+              "value": 7.342434096191397e-05,
+              "ci": [
+                -0.00018358881771250444,
+                0.0003318308571291558
+              ]
+            },
+            "folded_nll": {
+              "value": 4.440892098500626e-16,
+              "ci": [
+                -2.220446049250313e-16,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0022656471254601774,
+            "ci": [
+              -9.990056038806329e-17,
+              0.004757906521130675
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0022656471254602095,
+            "ci": [
+              0.0005802020660687933,
+              0.0040229885057471255
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.00283205890682527,
+            "ci": [
+              0.0011195074167366346,
+              0.004652471507950839
+            ]
+          },
+          "flow": [
+            {
+              "actual": 816.0,
+              "correct_old": 37.0,
+              "correct_new": 40.33333333333334,
+              "as_lateral_old": 437.33333333333354,
+              "as_lateral_new": 435.0000000000002,
+              "lateral_to_correct": 3.0,
+              "lateral_to_other_wrong": 0.3333333333333333,
+              "correct_to_lateral": 0.3333333333333333,
+              "true_lateral_lost_to_direction": 2.333333333333333
+            },
+            {
+              "actual": 361.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 226.66666666666666,
+              "as_lateral_new": 226.33333333333334,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 1.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-role": {
+          "metrics": {
+            "nll13": {
+              "value": 3.733680910134041e-05,
+              "ci": [
+                -6.504954288968356e-05,
+                0.00014336124994308584
+              ]
+            },
+            "top1": {
+              "value": 0.00011764013881535029,
+              "ci": [
+                -0.000480240391099402,
+                0.0007215170037882105
+              ]
+            },
+            "macro_f1": {
+              "value": 0.0003492745953769111,
+              "ci": [
+                -6.590421770046456e-05,
+                0.0007497515657065063
+              ]
+            },
+            "direction_nll": {
+              "value": 9.337497668959749e-05,
+              "ci": [
+                -0.00016317954879175589,
+                0.00035844086890881026
+              ]
+            },
+            "folded_nll": {
+              "value": 4.440892098500626e-16,
+              "ci": [
+                -2.220446049250313e-16,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0022656471254601774,
+            "ci": [
+              -0.00028465698832900365,
+              0.004859919954259452
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.00226564712546021,
+            "ci": [
+              0.0005112665601570737,
+              0.004148178884278468
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.003115264797507792,
+            "ci": [
+              0.0011337868480725643,
+              0.0051194539249146695
+            ]
+          },
+          "flow": [
+            {
+              "actual": 816.0,
+              "correct_old": 36.66666666666667,
+              "correct_new": 40.33333333333334,
+              "as_lateral_old": 437.3333333333335,
+              "as_lateral_new": 435.0000000000002,
+              "lateral_to_correct": 3.3333333333333335,
+              "lateral_to_other_wrong": 0.3333333333333333,
+              "correct_to_lateral": 0.6666666666666666,
+              "true_lateral_lost_to_direction": 1.9999999999999998
+            },
+            {
+              "actual": 361.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 226.66666666666666,
+              "as_lateral_new": 226.33333333333334,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 1.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-baseline": {
+          "metrics": {
+            "nll13": {
+              "value": -0.00017570732103155962,
+              "ci": [
+                -0.0018556133921453165,
+                0.001492197754475055
+              ]
+            },
+            "top1": {
+              "value": -0.004235044997353082,
+              "ci": [
+                -0.007723825163791132,
+                -0.0007494458446341509
+              ]
+            },
+            "macro_f1": {
+              "value": 0.00817617920652075,
+              "ci": [
+                0.006433286731243682,
+                0.009996099404565629
+              ]
+            },
+            "direction_nll": {
+              "value": -0.0004394233840616657,
+              "ci": [
+                -0.004599998458124396,
+                0.0037703501242314563
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.08354573775134497,
+            "ci": [
+              0.07150505203378589,
+              0.0962383242341727
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.029170206740300193,
+            "ci": [
+              0.021432600112803162,
+              0.037195496843399116
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.031719059756442944,
+            "ci": [
+              0.024034202854754785,
+              0.03988634219958497
+            ]
+          },
+          "flow": [
+            {
+              "actual": 816.0,
+              "correct_old": 3.0,
+              "correct_new": 40.33333333333334,
+              "as_lateral_old": 507.6666666666667,
+              "as_lateral_new": 435.0000000000002,
+              "lateral_to_correct": 34.33333333333333,
+              "lateral_to_other_wrong": 38.33333333333333,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 46.33333333333334
+            },
+            {
+              "actual": 361.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 251.99999999999994,
+              "as_lateral_new": 226.33333333333334,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 25.666666666666664,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal_direct-role_direct": {
+          "metrics": {
+            "nll13": {
+              "value": 4.620020728829388e-05,
+              "ci": [
+                -0.0001106768524011481,
+                0.0002087132818446857
+              ]
+            },
+            "top1": {
+              "value": 0.00035292041644607863,
+              "ci": [
+                -0.0006524434085970456,
+                0.0014214704234040802
+              ]
+            },
+            "macro_f1": {
+              "value": 0.0005408447664845273,
+              "ci": [
+                -3.844712479524438e-05,
+                0.0011532947277886792
+              ]
+            },
+            "direction_nll": {
+              "value": 0.0001155412951026058,
+              "ci": [
+                -0.000276849246712807,
+                0.0005226436477230033
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.004814500141603106,
+            "ci": [
+              0.000824217087219424,
+              0.009252100038182567
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.002832058906825262,
+            "ci": [
+              0.0005635271260271261,
+              0.005486998167048234
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.003115264797507798,
+            "ci": [
+              0.0005771756333554128,
+              0.005853235354153909
+            ]
+          },
+          "flow": [
+            {
+              "actual": 816.0,
+              "correct_old": 47.333333333333336,
+              "correct_new": 51.000000000000014,
+              "as_lateral_old": 426.66666666666686,
+              "as_lateral_new": 422.99999999999994,
+              "lateral_to_correct": 4.0,
+              "lateral_to_other_wrong": 2.333333333333333,
+              "correct_to_lateral": 0.6666666666666666,
+              "true_lateral_lost_to_direction": 4.333333333333333
+            },
+            {
+              "actual": 361.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 220.99999999999997,
+              "as_lateral_new": 218.99999999999997,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 3.3333333333333335,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "role-role_direct": {
+          "metrics": {
+            "nll13": {
+              "value": 0.00015931578857131257,
+              "ci": [
+                -3.442045138767336e-05,
+                0.00035607409673276135
+              ]
+            },
+            "top1": {
+              "value": 0.0011175813187460082,
+              "ci": [
+                -0.000117662459567449,
+                0.002398923409981852
+              ]
+            },
+            "macro_f1": {
+              "value": -0.0008646121303459986,
+              "ci": [
+                -0.0014796590313279723,
+                -0.000264596432351008
+              ]
+            },
+            "direction_nll": {
+              "value": 0.0003984300855386369,
+              "ci": [
+                -8.773169182800799e-05,
+                0.0008810063381675725
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -0.0,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": -0.013877088643443912,
+            "ci": [
+              -0.017944583067565693,
+              -0.010027341134851646
+            ]
+          },
+          "fb_net_rescue": {
+            "value": -0.0065137354856981,
+            "ci": [
+              -0.009433962264150943,
+              -0.003875968992248062
+            ]
+          },
+          "fb_exact_gain": {
+            "value": -0.009062588501840836,
+            "ci": [
+              -0.012468827930174564,
+              -0.0059071729957805965
+            ]
+          },
+          "flow": [
+            {
+              "actual": 816.0,
+              "correct_old": 47.333333333333336,
+              "correct_new": 36.66666666666667,
+              "as_lateral_old": 426.66666666666686,
+              "as_lateral_new": 437.3333333333335,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 7.666666666666664,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 361.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 220.99999999999997,
+              "as_lateral_new": 226.66666666666666,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.3333333333333333,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-personal_direct": {
+          "metrics": {
+            "nll13": {
+              "value": 0.0001504523903843591,
+              "ci": [
+                -5.180866669720617e-05,
+                0.00035036984846028554
+              ]
+            },
+            "top1": {
+              "value": 0.0008823010411152798,
+              "ci": [
+                -0.0002958321796394783,
+                0.002050425868133659
+              ]
+            },
+            "macro_f1": {
+              "value": -0.0010561823014536148,
+              "ci": [
+                -0.0017368719389001305,
+                -0.00037922504993424263
+              ]
+            },
+            "direction_nll": {
+              "value": 0.0003762637671256286,
+              "ci": [
+                -0.00013250589931023405,
+                0.000870126340707511
+              ]
+            },
+            "folded_nll": {
+              "value": 4.440892098500626e-16,
+              "ci": [
+                -0.0,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": -0.016425941659586843,
+            "ci": [
+              -0.020977061731372204,
+              -0.01229270733407931
+            ]
+          },
+          "fb_net_rescue": {
+            "value": -0.007363353157745682,
+            "ci": [
+              -0.01069842428015505,
+              -0.004389815627743635
+            ]
+          },
+          "fb_exact_gain": {
+            "value": -0.009062588501840843,
+            "ci": [
+              -0.012687571132855189,
+              -0.005664010251091501
+            ]
+          },
+          "flow": [
+            {
+              "actual": 816.0,
+              "correct_old": 51.000000000000014,
+              "correct_new": 40.33333333333334,
+              "as_lateral_old": 422.99999999999994,
+              "as_lateral_new": 435.0000000000002,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.3333333333333333,
+              "correct_to_lateral": 8.666666666666668,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 361.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 218.99999999999997,
+              "as_lateral_new": 226.33333333333334,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "sequence": {
+      "scores": {
+        "baseline": [
+          1.8211427464075391,
+          0.3657742588085482,
+          0.06557748980892689,
+          0.9525722895710844,
+          1.2089949480106925
+        ],
+        "role": [
+          1.821643255631657,
+          0.36609260913768144,
+          0.06381218951537419,
+          0.9533511394155466,
+          1.2089949480106925
+        ],
+        "personal_length": [
+          1.8216371084096863,
+          0.3661028785031373,
+          0.06384630337870584,
+          0.9533415736320502,
+          1.2089949480106925
+        ],
+        "personal": [
+          1.8215443953595727,
+          0.3661542253304168,
+          0.06399455163100992,
+          0.9531973014764517,
+          1.2089949480106927
+        ],
+        "role_direct": [
+          1.8216630286252073,
+          0.3661644946958727,
+          0.0637506474714402,
+          0.953381908464765,
+          1.2089949480106925
+        ],
+        "personal_direct": [
+          1.821560457983303,
+          0.3661644946958727,
+          0.063789559319629,
+          0.9532222967640323,
+          1.2089949480106925
+        ]
+      },
+      "pairs": {
+        "role-baseline": {
+          "metrics": {
+            "nll13": {
+              "value": -0.0005005092241179288,
+              "ci": [
+                -0.0008875470771229799,
+                -0.00010272653274099321
+              ]
+            },
+            "top1": {
+              "value": 0.00031835032913324346,
+              "ci": [
+                -7.477356431787041e-05,
+                0.0006890762817982841
+              ]
+            },
+            "macro_f1": {
+              "value": -0.0017653002935526935,
+              "ci": [
+                -0.002213157389609522,
+                -0.0013364948452713385
+              ]
+            },
+            "direction_nll": {
+              "value": -0.0007788498444621927,
+              "ci": [
+                -0.001399248587513377,
+                -0.00015778621418872943
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -2.220446049250313e-16,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": -0.006304612321645635,
+            "ci": [
+              -0.007615618542577774,
+              -0.005103694128300338
+            ]
+          },
+          "fb_net_rescue": {
+            "value": -0.00047929801275670104,
+            "ci": [
+              -0.0008437060846679203,
+              -0.00018461084034854526
+            ]
+          },
+          "fb_exact_gain": {
+            "value": -0.0004792980127567008,
+            "ci": [
+              -0.0008437060846679204,
+              -0.0001846108403485453
+            ]
+          },
+          "flow": [
+            {
+              "actual": 5790.0,
+              "correct_old": 8.333333333333332,
+              "correct_new": 4.0,
+              "as_lateral_old": 5532.333333333334,
+              "as_lateral_new": 5569.333333333333,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 4.333333333333334,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 3251.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 3099.000000000001,
+              "as_lateral_new": 3119.0000000000005,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal_length-role": {
+          "metrics": {
+            "nll13": {
+              "value": 6.147221970786987e-06,
+              "ci": [
+                -1.8180180864690865e-05,
+                3.430762486293369e-05
+              ]
+            },
+            "top1": {
+              "value": 1.0269365455839452e-05,
+              "ci": [
+                -7.397545178122744e-05,
+                0.00010250890640691593
+              ]
+            },
+            "macro_f1": {
+              "value": 3.411386333164457e-05,
+              "ci": [
+                -7.683187255111568e-05,
+                0.0001579105094398662
+              ]
+            },
+            "direction_nll": {
+              "value": 9.565783496423563e-06,
+              "ci": [
+                -2.828433816259579e-05,
+                5.3934749651948775e-05
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -2.220446049250313e-16,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": -0.00011060723371308483,
+            "ci": [
+              -0.0002533209930549509,
+              0.0
+            ]
+          },
+          "fb_net_rescue": {
+            "value": -3.686907790436161e-05,
+            "ci": [
+              -0.00011718075029815409,
+              0.0
+            ]
+          },
+          "fb_exact_gain": {
+            "value": -3.6869077904361675e-05,
+            "ci": [
+              -0.00011718075029815404,
+              0.0
+            ]
+          },
+          "flow": [
+            {
+              "actual": 5790.0,
+              "correct_old": 4.0,
+              "correct_new": 3.666666666666666,
+              "as_lateral_old": 5569.333333333333,
+              "as_lateral_new": 5570.0,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.3333333333333333,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 3251.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 3119.0000000000005,
+              "as_lateral_new": 3119.333333333334,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-personal_length": {
+          "metrics": {
+            "nll13": {
+              "value": 9.271305011360198e-05,
+              "ci": [
+                -5.608566275039361e-05,
+                0.00024085587842078703
+              ]
+            },
+            "top1": {
+              "value": 5.134682727953033e-05,
+              "ci": [
+                -0.0001025902239000856,
+                0.0002132522568610365
+              ]
+            },
+            "macro_f1": {
+              "value": 0.000148248252304084,
+              "ci": [
+                -5.195900143661648e-05,
+                0.00035761069399557944
+              ]
+            },
+            "direction_nll": {
+              "value": 0.0001442721555985349,
+              "ci": [
+                -8.655932022050283e-05,
+                0.00037596755595584175
+              ]
+            },
+            "folded_nll": {
+              "value": -2.220446049250313e-16,
+              "ci": [
+                -2.220446049250313e-16,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0005530361685654242,
+            "ci": [
+              3.6840147093991826e-05,
+              0.0011256198824085184
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0004055598569479777,
+            "ci": [
+              3.831914636836367e-05,
+              0.0008593012178523173
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.00040555985694797775,
+            "ci": [
+              3.831914636836369e-05,
+              0.0008593012178523173
+            ]
+          },
+          "flow": [
+            {
+              "actual": 5790.0,
+              "correct_old": 3.666666666666666,
+              "correct_new": 7.333333333333333,
+              "as_lateral_old": 5570.0,
+              "as_lateral_new": 5566.0,
+              "lateral_to_correct": 3.6666666666666665,
+              "lateral_to_other_wrong": 3.666666666666667,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 1.0
+            },
+            {
+              "actual": 3251.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 3119.333333333334,
+              "as_lateral_new": 3118.3333333333344,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 1.9999999999999998,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-role": {
+          "metrics": {
+            "nll13": {
+              "value": 9.886027208438897e-05,
+              "ci": [
+                -4.670046702368591e-05,
+                0.0002459883246829275
+              ]
+            },
+            "top1": {
+              "value": 6.161619273536978e-05,
+              "ci": [
+                -0.00010029235541025721,
+                0.00022863581245094865
+              ]
+            },
+            "macro_f1": {
+              "value": 0.00018236211563572857,
+              "ci": [
+                5.351658241223301e-06,
+                0.0003732968725797473
+              ]
+            },
+            "direction_nll": {
+              "value": 0.00015383793909495846,
+              "ci": [
+                -7.213232863158557e-05,
+                0.00038148581453233127
+              ]
+            },
+            "folded_nll": {
+              "value": -2.220446049250313e-16,
+              "ci": [
+                -2.220446049250313e-16,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.00044242893485233934,
+            "ci": [
+              -3.769236485578864e-05,
+              0.0009944833823611085
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0003686907790436161,
+            "ci": [
+              3.831914636836367e-05,
+              0.0007865012562945936
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0003686907790436161,
+            "ci": [
+              3.831914636836369e-05,
+              0.0007865012562945933
+            ]
+          },
+          "flow": [
+            {
+              "actual": 5790.0,
+              "correct_old": 4.0,
+              "correct_new": 7.333333333333333,
+              "as_lateral_old": 5569.333333333333,
+              "as_lateral_new": 5566.0,
+              "lateral_to_correct": 3.333333333333333,
+              "lateral_to_other_wrong": 3.3333333333333335,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 1.0
+            },
+            {
+              "actual": 3251.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 3119.0000000000005,
+              "as_lateral_new": 3118.3333333333344,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 1.6666666666666665,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-baseline": {
+          "metrics": {
+            "nll13": {
+              "value": -0.0004016489520335398,
+              "ci": [
+                -0.0008112327325322744,
+                4.016486454843983e-06
+              ]
+            },
+            "top1": {
+              "value": 0.00037996652186861324,
+              "ci": [
+                -2.0839373555521512e-05,
+                0.000772450551173337
+              ]
+            },
+            "macro_f1": {
+              "value": -0.001582938177916965,
+              "ci": [
+                -0.0020416724785005487,
+                -0.0011360461737731737
+              ]
+            },
+            "direction_nll": {
+              "value": -0.0006250119053672343,
+              "ci": [
+                -0.0012690355957400202,
+                6.161868478959602e-06
+              ]
+            },
+            "folded_nll": {
+              "value": -2.220446049250313e-16,
+              "ci": [
+                -2.220446049250313e-16,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": -0.005862183386793295,
+            "ci": [
+              -0.007102388292859514,
+              -0.00474211800802519
+            ]
+          },
+          "fb_net_rescue": {
+            "value": -0.00011060723371308482,
+            "ci": [
+              -0.0003064429633034551,
+              7.309200200913975e-05
+            ]
+          },
+          "fb_exact_gain": {
+            "value": -0.00011060723371308474,
+            "ci": [
+              -0.000306442963303455,
+              7.309200200913973e-05
+            ]
+          },
+          "flow": [
+            {
+              "actual": 5790.0,
+              "correct_old": 8.333333333333332,
+              "correct_new": 7.333333333333333,
+              "as_lateral_old": 5532.333333333334,
+              "as_lateral_new": 5566.0,
+              "lateral_to_correct": 0.6666666666666666,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 1.6666666666666665,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 3251.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 3099.000000000001,
+              "as_lateral_new": 3118.3333333333344,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal_direct-role_direct": {
+          "metrics": {
+            "nll13": {
+              "value": 0.00010257064190444254,
+              "ci": [
+                -8.206058147335327e-05,
+                0.0002873746885895534
+              ]
+            },
+            "top1": {
+              "value": 0.0,
+              "ci": [
+                -0.00020688261623227344,
+                0.0002103432226675541
+              ]
+            },
+            "macro_f1": {
+              "value": 3.891184818879956e-05,
+              "ci": [
+                -0.000317752240260543,
+                0.0003566572181628749
+              ]
+            },
+            "direction_nll": {
+              "value": 0.00015961170073275355,
+              "ci": [
+                -0.0001280315599749726,
+                0.0004470840093740962
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -2.220446049250313e-16,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0003318217011392545,
+            "ci": [
+              -0.00019855985101097345,
+              0.0008997019860575193
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0004055598569479777,
+            "ci": [
+              3.789440046855317e-05,
+              0.000869049377696675
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.00040555985694797775,
+            "ci": [
+              3.789440046855314e-05,
+              0.0008690493776966754
+            ]
+          },
+          "flow": [
+            {
+              "actual": 5790.0,
+              "correct_old": 3.666666666666666,
+              "correct_new": 7.333333333333333,
+              "as_lateral_old": 5570.333333333333,
+              "as_lateral_new": 5567.666666666666,
+              "lateral_to_correct": 4.0,
+              "lateral_to_other_wrong": 3.3333333333333335,
+              "correct_to_lateral": 0.3333333333333333,
+              "true_lateral_lost_to_direction": 1.3333333333333333
+            },
+            {
+              "actual": 3251.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 3119.333333333334,
+              "as_lateral_new": 3119.000000000001,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 1.3333333333333333,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "role-role_direct": {
+          "metrics": {
+            "nll13": {
+              "value": 1.9772993550271067e-05,
+              "ci": [
+                -1.704136533053901e-07,
+                3.9673277212209924e-05
+              ]
+            },
+            "top1": {
+              "value": -7.188555819126474e-05,
+              "ci": [
+                -0.00018222897760832718,
+                2.9936803502252082e-05
+              ]
+            },
+            "macro_f1": {
+              "value": 6.15420439339931e-05,
+              "ci": [
+                -1.7203968664821628e-05,
+                0.00015917131461274067
+              ]
+            },
+            "direction_nll": {
+              "value": 3.0769049218393185e-05,
+              "ci": [
+                -2.6935673817785045e-07,
+                6.21422383313197e-05
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -2.220446049250313e-16,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.0001474763116173123,
+            "ci": [
+              3.5183919551030595e-05,
+              0.00030341042812266926
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 3.686907790436161e-05,
+            "ci": [
+              0.0,
+              0.00011718075029815406
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 3.6869077904361675e-05,
+            "ci": [
+              0.0,
+              0.00011718075029815401
+            ]
+          },
+          "flow": [
+            {
+              "actual": 5790.0,
+              "correct_old": 3.666666666666666,
+              "correct_new": 4.0,
+              "as_lateral_old": 5570.333333333333,
+              "as_lateral_new": 5569.333333333333,
+              "lateral_to_correct": 0.3333333333333333,
+              "lateral_to_other_wrong": 0.6666666666666666,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 3251.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 3119.333333333334,
+              "as_lateral_new": 3119.0000000000005,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.3333333333333333,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        },
+        "personal-personal_direct": {
+          "metrics": {
+            "nll13": {
+              "value": 1.6062623730217496e-05,
+              "ci": [
+                -4.507213052244996e-05,
+                7.598087841140797e-05
+              ]
+            },
+            "top1": {
+              "value": -1.0269365455894963e-05,
+              "ci": [
+                -0.00013569824134650326,
+                0.00011829351109736698
+              ]
+            },
+            "macro_f1": {
+              "value": 0.0002049923113809221,
+              "ci": [
+                -1.894265376327294e-05,
+                0.0004997034847089344
+              ]
+            },
+            "direction_nll": {
+              "value": 2.4995287580598102e-05,
+              "ci": [
+                -6.994412324938248e-05,
+                0.00011920984358557148
+              ]
+            },
+            "folded_nll": {
+              "value": -2.220446049250313e-16,
+              "ci": [
+                -2.220446049250313e-16,
+                0.0
+              ]
+            }
+          },
+          "fb_lateral_reduction": {
+            "value": 0.00025808354533039715,
+            "ci": [
+              3.5407787300586346e-05,
+              0.0005084886344808299
+            ]
+          },
+          "fb_net_rescue": {
+            "value": 0.0,
+            "ci": [
+              -0.00010962658524999268,
+              0.00010998770916551516
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0,
+            "ci": [
+              -0.00010962658524999268,
+              0.00010998770916551516
+            ]
+          },
+          "flow": [
+            {
+              "actual": 5790.0,
+              "correct_old": 7.333333333333333,
+              "correct_new": 7.333333333333333,
+              "as_lateral_old": 5567.666666666666,
+              "as_lateral_new": 5566.0,
+              "lateral_to_correct": 0.3333333333333333,
+              "lateral_to_other_wrong": 1.9999999999999998,
+              "correct_to_lateral": 0.3333333333333333,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            {
+              "actual": 3251.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 3119.000000000001,
+              "as_lateral_new": 3118.3333333333344,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.6666666666666666,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          ]
+        }
+      }
+    }
+  }
+}

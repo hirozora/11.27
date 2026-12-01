@@ -83,8 +83,10 @@ class HistoryEncoder(nn.Module):
         self.norm = nn.LayerNorm(width)
         self.final = nn.LayerNorm(width)
 
-    def forward(self, tokens, area, age, rank, actor):
+    def forward(self, tokens, area, age, rank, actor, extra=None, geometry=None, edges=None):
         x = self.token(tokens) + self.area(area) + self.order(rank) + self.age(torch.log1p(age[..., None]) / 8)
+        if extra is not None:
+            x = x + extra
         q, k, v = self.qkv(x).chunk(3, -1)
         same_actor = (actor.unsqueeze(2) == actor.unsqueeze(1)) & (actor.unsqueeze(2) > 0)
         same_area = (area.unsqueeze(2) == area.unsqueeze(1)) & (area.unsqueeze(2) < 9)
@@ -103,6 +105,8 @@ class HistoryEncoder(nn.Module):
         if self.mode.startswith("tgat"):
             basis = torch.cos(gap[..., None] * self.frequency + self.phase)
             score = score + torch.einsum("bnd,bnmd->bnm", q @ self.time_key.weight, basis)
+        if geometry is not None:
+            score = score + geometry.score(q, edges)
         weights = (score * (q.shape[-1] ** -.5)).masked_fill(~allowed, -torch.inf).softmax(2)
         def value_sum(indices, values):
             sums = weights.new_zeros((*weights.shape[:2], len(values))).scatter_add_(2, indices, weights)
@@ -112,6 +116,8 @@ class HistoryEncoder(nn.Module):
             message = message + value_sum(bins, self.time_value.weight)
         if self.mode.startswith("tgat"):
             message = message + self.time_value(torch.einsum("bnm,bnmd->bnd", weights, basis))
+        if geometry is not None:
+            message = message + geometry.message(weights, edges)
         hidden = self.norm(x + message)
         return self.final(hidden + self.post(hidden))
 

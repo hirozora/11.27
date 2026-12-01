@@ -1,0 +1,430 @@
+{
+  "metrics": [
+    "nll13",
+    "top1",
+    "macro_f1",
+    "direction_nll",
+    "folded_nll"
+  ],
+  "flow_columns": [
+    "actual",
+    "correct_old",
+    "correct_new",
+    "as_lateral_old",
+    "as_lateral_new",
+    "lateral_to_correct",
+    "lateral_to_other_wrong",
+    "correct_to_lateral",
+    "true_lateral_lost_to_direction"
+  ],
+  "results": {
+    "main": {
+      "scores": {
+        "baseline": {
+          "nll13": 1.9150802408845955,
+          "top1": 0.3138452024956621,
+          "macro_f1": 0.1013502870443793,
+          "direction_nll": 0.973171185006818,
+          "folded_nll": 1.3679880613855946
+        },
+        "personal": {
+          "nll13": 1.9150545295582582,
+          "top1": 0.31387750581459745,
+          "macro_f1": 0.10137083502991968,
+          "direction_nll": 0.9731254495295842,
+          "folded_nll": 1.3679880613855946
+        },
+        "direct_role": {
+          "nll13": 1.9206718272222283,
+          "top1": 0.3134667921881345,
+          "macro_f1": 0.09205412331056788,
+          "direction_nll": 0.9831175357428954,
+          "folded_nll": 1.3679880613855946
+        },
+        "direct_personal": {
+          "nll13": 1.9206132389813526,
+          "top1": 0.31340680031011187,
+          "macro_f1": 0.09208857842026376,
+          "direction_nll": 0.9830133185927753,
+          "folded_nll": 1.3679880613855948
+        }
+      },
+      "comparisons": {
+        "personal-baseline": {
+          "metrics": {
+            "nll13": {
+              "value": 2.5711326337329865e-05,
+              "ci": [
+                -5.12579776368871e-06,
+                5.5502615069269454e-05
+              ]
+            },
+            "top1": {
+              "value": 3.230331893533389e-05,
+              "ci": [
+                -3.177380682282544e-05,
+                9.779076878231454e-05
+              ]
+            },
+            "macro_f1": {
+              "value": 2.0547985540381175e-05,
+              "ci": [
+                -5.265942975812912e-05,
+                8.329337359671215e-05
+              ]
+            },
+            "direction_nll": {
+              "value": 4.5735477233743715e-05,
+              "ci": [
+                -9.303107965000224e-06,
+                9.751930096195403e-05
+              ]
+            },
+            "folded_nll": {
+              "value": -0.0,
+              "ci": [
+                -4.440892098500626e-16,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "net_correct_all": 2.3333333333370376,
+          "flow": {
+            "forward": {
+              "actual": 11774.0,
+              "correct_old": 66.33333333333334,
+              "correct_new": 67.00000000000001,
+              "as_lateral_old": 10127.333333333336,
+              "as_lateral_new": 10124.333333333336,
+              "lateral_to_correct": 0.6666666666666666,
+              "lateral_to_other_wrong": 4.333333333333333,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 1.9999999999999998
+            },
+            "backward": {
+              "actual": 6747.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 5846.666666666668,
+              "as_lateral_new": 5846.999999999999,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 2.6666666666666665,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          },
+          "fb_confusion_reduction": {
+            "value": 0.00014398070658532474,
+            "ci": [
+              -0.00010546618407778376,
+              0.000397933829404566
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 3.5995176646329376e-05,
+            "ci": [
+              0.0,
+              9.176163996402938e-05
+            ]
+          },
+          "fb_lateral_net_recovery": {
+            "value": 3.599517664632939e-05,
+            "ci": [
+              0.0,
+              9.176163996402943e-05
+            ]
+          }
+        },
+        "direct_personal-direct_role": {
+          "metrics": {
+            "nll13": {
+              "value": 5.858824087567882e-05,
+              "ci": [
+                2.276519272126909e-05,
+                9.431174221614102e-05
+              ]
+            },
+            "top1": {
+              "value": -5.999187802263606e-05,
+              "ci": [
+                -0.00012739939902954716,
+                4.678423443811584e-06
+              ]
+            },
+            "macro_f1": {
+              "value": 3.445510969588006e-05,
+              "ci": [
+                -8.489336050948557e-05,
+                0.00018654751321031457
+              ]
+            },
+            "direction_nll": {
+              "value": 0.00010421715012010058,
+              "ci": [
+                4.0734091393407335e-05,
+                0.00016547559578883596
+              ]
+            },
+            "folded_nll": {
+              "value": -2.220446049250313e-16,
+              "ci": [
+                -4.440892098500626e-16,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "net_correct_all": -4.333333333331048,
+          "flow": {
+            "forward": {
+              "actual": 11774.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 10575.666666666666,
+              "as_lateral_new": 10574.333333333332,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 3.666666666666667,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            "backward": {
+              "actual": 6747.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 6117.666666666666,
+              "as_lateral_new": 6115.999999999999,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 3.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          },
+          "fb_confusion_reduction": {
+            "value": 0.00016197829490848686,
+            "ci": [
+              -7.14316967452544e-05,
+              0.00039769313381520476
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_lateral_net_recovery": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "lag": {
+      "scores": {
+        "baseline": {
+          "nll13": 1.9400405153436606,
+          "top1": 0.31229925794661645,
+          "macro_f1": 0.08517032908370716,
+          "direction_nll": 0.9753550279367996,
+          "folded_nll": 1.3917206346892472
+        },
+        "personal": {
+          "nll13": 1.9400297095635572,
+          "top1": 0.31227618414737696,
+          "macro_f1": 0.0852076989286255,
+          "direction_nll": 0.9753358065437285,
+          "folded_nll": 1.391720634689247
+        },
+        "direct_role": {
+          "nll13": 1.9451153720119532,
+          "top1": 0.3118147081625872,
+          "macro_f1": 0.07598636717650868,
+          "direction_nll": 0.984382216521627,
+          "folded_nll": 1.391720634689247
+        },
+        "direct_personal": {
+          "nll13": 1.9450818131285168,
+          "top1": 0.3118839295603057,
+          "macro_f1": 0.07603393154838788,
+          "direction_nll": 0.984322521757957,
+          "folded_nll": 1.3917206346892472
+        }
+      },
+      "comparisons": {
+        "personal-baseline": {
+          "metrics": {
+            "nll13": {
+              "value": 1.0805780103373408e-05,
+              "ci": [
+                -1.642963008655074e-05,
+                3.659358498017129e-05
+              ]
+            },
+            "top1": {
+              "value": -2.3073799239492487e-05,
+              "ci": [
+                -8.302978488611141e-05,
+                3.6855994789009026e-05
+              ]
+            },
+            "macro_f1": {
+              "value": 3.736984491833906e-05,
+              "ci": [
+                -2.2924313260963904e-05,
+                0.00010822716546522169
+              ]
+            },
+            "direction_nll": {
+              "value": 1.9221393071089388e-05,
+              "ci": [
+                -2.954369209870744e-05,
+                6.419945789686299e-05
+              ]
+            },
+            "folded_nll": {
+              "value": 2.220446049250313e-16,
+              "ci": [
+                -0.0,
+                4.440892098500626e-16
+              ]
+            }
+          },
+          "net_correct_all": -1.6666666666670213,
+          "flow": {
+            "forward": {
+              "actual": 11774.0,
+              "correct_old": 31.33333333333334,
+              "correct_new": 31.333333333333336,
+              "as_lateral_old": 10541.666666666666,
+              "as_lateral_new": 10539.999999999998,
+              "lateral_to_correct": 0.3333333333333333,
+              "lateral_to_other_wrong": 3.666666666666667,
+              "correct_to_lateral": 0.3333333333333333,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            "backward": {
+              "actual": 6747.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 6104.999999999998,
+              "as_lateral_new": 6103.666666666664,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 2.333333333333333,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          },
+          "fb_confusion_reduction": {
+            "value": 0.0001619782949084838,
+            "ci": [
+              -5.270147797787026e-05,
+              0.00038242422972069594
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0,
+            "ci": [
+              -5.406910586277446e-05,
+              5.4200542005420054e-05
+            ]
+          },
+          "fb_lateral_net_recovery": {
+            "value": 0.0,
+            "ci": [
+              -5.406910586277446e-05,
+              5.4200542005420054e-05
+            ]
+          }
+        },
+        "direct_personal-direct_role": {
+          "metrics": {
+            "nll13": {
+              "value": 3.35588834363687e-05,
+              "ci": [
+                2.9042422909353327e-06,
+                6.365058641514819e-05
+              ]
+            },
+            "top1": {
+              "value": 6.922139771847746e-05,
+              "ci": [
+                1.3908389610371719e-05,
+                0.0001255320291699752
+              ]
+            },
+            "macro_f1": {
+              "value": 4.7564371879194045e-05,
+              "ci": [
+                6.323136760840593e-06,
+                9.150704403661259e-05
+              ]
+            },
+            "direction_nll": {
+              "value": 5.969476367007065e-05,
+              "ci": [
+                5.219512415241545e-06,
+                0.00011228997819205666
+              ]
+            },
+            "folded_nll": {
+              "value": -2.220446049250313e-16,
+              "ci": [
+                -4.440892098500626e-16,
+                2.220446049250313e-16
+              ]
+            }
+          },
+          "net_correct_all": 5.000000000001064,
+          "flow": {
+            "forward": {
+              "actual": 11774.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 10964.000000000002,
+              "as_lateral_new": 10965.333333333338,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 1.0,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            },
+            "backward": {
+              "actual": 6747.0,
+              "correct_old": 0.0,
+              "correct_new": 0.0,
+              "as_lateral_old": 6344.666666666665,
+              "as_lateral_new": 6345.333333333332,
+              "lateral_to_correct": 0.0,
+              "lateral_to_other_wrong": 0.6666666666666666,
+              "correct_to_lateral": 0.0,
+              "true_lateral_lost_to_direction": 0.0
+            }
+          },
+          "fb_confusion_reduction": {
+            "value": -0.00010798552993898434,
+            "ci": [
+              -0.00026280069413565465,
+              5.336528164862582e-05
+            ]
+          },
+          "fb_exact_gain": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "fb_lateral_net_recovery": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    }
+  }
+}
